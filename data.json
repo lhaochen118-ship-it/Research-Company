@@ -962,14 +962,6 @@
    "founded": "2000"
   },
   {
-   "id": "evolable",
-   "name": "Evolable Asia",
-   "group": "services",
-   "desc": "Công ty phần mềm vốn Nhật tại TP.HCM (có Hà Nội, Đà Nẵng), phát triển offshore theo mô hình Lab/đội riêng cho khách hàng Nhật.",
-   "entity": "Evolable Asia Co., Ltd.",
-   "founded": "2012"
-  },
-  {
    "id": "savvycom",
    "name": "Savvycom",
    "group": "services",
@@ -1908,11 +1900,11 @@
     "v": null,
     "lo": null,
     "hi": null,
-    "t": "Lương tốt, quản lý chủ động tăng lương, phúc lợi tốt",
+    "t": "Lương tốt, phúc lợi tốt",
     "d": "07/2025",
     "src": "https://itviec.com/companies/nab-innovation-centre-vietnam/review",
     "lab": "NL",
-    "note": ""
+    "note": "Đã bỏ cụm \"quản lý chủ động tăng lương\" (câu mẫu lặp trên nhiều trang ITviec, không phải review riêng)"
    },
    "rev_cons": {
     "v": null,
@@ -8969,6 +8961,26 @@
     "src": "https://news.sap.com/sea/2025/08/sap-plans-to-invest-more-than-e150-million-to-launch-research-development-hub-in-vietnam/",
     "lab": "CT",
     "note": ""
+   },
+   "sal_median": {
+    "v": 59.5,
+    "lo": null,
+    "hi": null,
+    "t": "~59,5",
+    "d": "2026",
+    "src": "https://www.levels.fyi/fil-ph/companies/sap/salaries/software-engineer/locations/vietnam",
+    "lab": "SN",
+    "note": "Levels.fyi SWE Việt Nam, TC trung vị ~714 tr/năm ÷12; HCMC ~773 tr/năm (64,4/tháng); qua đoạn trích tìm kiếm"
+   },
+   "sal_mid": {
+    "v": 66.2,
+    "lo": null,
+    "hi": null,
+    "t": "~66,2",
+    "d": "2026",
+    "src": "https://www.levels.fyi/fil-ph/companies/sap/salaries/software-engineer/locations/vietnam",
+    "lab": "SN",
+    "note": "Levels.fyi SAP T2 Developer VN: TC ~794,76 tr/năm (base ~750,1 + thưởng ~44,6) ÷12; ánh xạ T2→Mid; qua đoạn trích"
    }
   },
   "intel": {
@@ -9559,6 +9571,36 @@
     "src": "https://en.wikipedia.org/wiki/Renesas_Electronics",
     "lab": "UT",
     "note": "21.629 nhân viên toàn cầu (2025)"
+   },
+   "rev_itviec": {
+    "v": 3.5,
+    "lo": null,
+    "hi": null,
+    "t": "3,5",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/renesas-design-vietnam/review",
+    "lab": "SN",
+    "note": "Đoạn trích tìm kiếm ITviec; một snapshot khác ghi 107 review"
+   },
+   "rev_itviec_n": {
+    "v": 110,
+    "lo": null,
+    "hi": null,
+    "t": "110",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/renesas-design-vietnam/review",
+    "lab": "SN",
+    "note": "Đoạn trích tìm kiếm ITviec (snapshot khác: 107)"
+   },
+   "rev_salary": {
+    "v": 3.0,
+    "lo": null,
+    "hi": null,
+    "t": "3,0",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/renesas-design-vietnam/review",
+    "lab": "SN",
+    "note": "Điểm Lương & phúc lợi thấp nhất trong các hạng mục (đoạn trích ITviec)"
    }
   },
   "ericsson": {
@@ -9631,6 +9673,26 @@
     "src": "https://en.wikipedia.org/wiki/Ericsson",
     "lab": "UT",
     "note": "~89.000 nhân viên toàn cầu (2025)"
+   },
+   "rev_itviec": {
+    "v": 4.7,
+    "lo": null,
+    "hi": null,
+    "t": "4,7",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/ericsson/review",
+    "lab": "SN",
+    "note": "Chỉ 3 review (67% 5 sao, 33% 4 sao) — mẫu rất nhỏ"
+   },
+   "rev_itviec_n": {
+    "v": 3,
+    "lo": null,
+    "hi": null,
+    "t": "3",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/ericsson/review",
+    "lab": "SN",
+    "note": "Đoạn trích tìm kiếm ITviec"
    }
   },
   "amkor": {
@@ -9723,6 +9785,16 @@
     "src": "https://stockanalysis.com/stocks/amkr/financials/",
     "lab": "KT",
     "note": "~28.700 nhân viên toàn cầu (2023, Wikipedia)"
+   },
+   "sal_lead": {
+    "v": 19.3,
+    "lo": 12.9,
+    "hi": 25.8,
+    "t": "12,9–25,8",
+    "d": "10/2026",
+    "src": "https://careerviet.vn/vi/tim-viec-lam/ky-su-phan-cung-hardware-engineer-up-to-am.35C86BDC.html",
+    "lab": "TD",
+    "note": "Tin tuyển dụng Hardware Engineer (Up to AM, Trưởng nhóm/Giám sát, 5–10 năm), Bắc Ninh, CareerViet 10/2026; 500–1.000 USD quy đổi"
    }
   },
   "opswat": {
@@ -9890,11 +9962,11 @@
     "v": null,
     "lo": null,
     "hi": null,
-    "t": "Lương tốt, quản lý chủ động tăng lương, văn phòng đẹp, đào tạo kỹ năng mềm",
+    "t": "Lương tốt, văn phòng đẹp, đào tạo kỹ năng mềm",
     "d": "03/2026",
     "src": "https://itviec.com/companies/opswat-software-vietnam/review",
     "lab": "SN",
-    "note": ""
+    "note": "Đã bỏ cụm \"quản lý chủ động tăng lương\" (câu mẫu lặp trên nhiều trang ITviec, không phải review riêng)"
    },
    "rev_cons": {
     "v": null,
@@ -10124,11 +10196,31 @@
     "v": null,
     "lo": null,
     "hi": null,
-    "t": "Lương tốt, quản lý chủ động tăng lương, đào tạo kỹ thuật & kỹ năng mềm",
+    "t": "Lương tốt, đào tạo kỹ thuật & kỹ năng mềm",
     "d": "04/2025",
     "src": "https://itviec.com/nha-tuyen-dung/panasonic-vietnam-group-panasonic-r-d-center-vietnam-prdcv/danh-gia",
     "lab": "SN",
-    "note": ""
+    "note": "Đã bỏ cụm \"quản lý chủ động tăng lương\" (câu mẫu lặp trên nhiều trang ITviec, không phải review riêng)"
+   },
+   "rev_itviec": {
+    "v": 4.3,
+    "lo": null,
+    "hi": null,
+    "t": "4,3",
+    "d": "2026",
+    "src": "https://itviec.com/nha-tuyen-dung/panasonic-vietnam-group-panasonic-r-d-center-vietnam-prdcv/danh-gia",
+    "lab": "SN",
+    "note": "ITviec 84 đánh giá; phân bố 5★ 52%, 4★ 27%, 3★ 17%, 2★ 4% (đoạn trích tìm kiếm)"
+   },
+   "rev_salary": {
+    "v": 4.0,
+    "lo": null,
+    "hi": null,
+    "t": "4,0",
+    "d": "2026",
+    "src": "https://itviec.com/nha-tuyen-dung/panasonic-vietnam-group-panasonic-r-d-center-vietnam-prdcv/danh-gia",
+    "lab": "SN",
+    "note": "Mục 'Lương thưởng & phúc lợi' ITviec, theo đoạn trích tìm kiếm"
    }
   },
   "moneyforward": {
@@ -10286,11 +10378,21 @@
     "v": null,
     "lo": null,
     "hi": null,
-    "t": "Lương tốt, quản lý chủ động tăng lương",
+    "t": "Lương tốt",
     "d": "09/2025",
     "src": "https://itviec.com/companies/money-forward-vietnam-co-ltd/review",
     "lab": "SN",
-    "note": ""
+    "note": "Đã bỏ cụm \"quản lý chủ động tăng lương\" (câu mẫu lặp trên nhiều trang ITviec, không phải review riêng)"
+   },
+   "sal_median": {
+    "v": 17.9,
+    "lo": 16.5,
+    "hi": 17.9,
+    "t": "~16,5–17,9 (SE)",
+    "d": "04/2026",
+    "src": "https://www.levels.fyi/companies/money-forward/salaries/software-engineer/locations/vietnam",
+    "lab": "SN",
+    "note": "Levels.fyi TC trung vị SE Việt Nam ₫215,13 triệu/năm (FAQ: ₫198,6 triệu) ÷12; cao nhất ~1,175 tỷ/năm; mẫu nhỏ, chỉ thấy qua đoạn trích"
    }
   },
   "employmenthero": {
@@ -10468,11 +10570,21 @@
     "v": null,
     "lo": null,
     "hi": null,
-    "t": "Lương trên thị trường, remote linh hoạt, quản lý chủ động tăng lương",
+    "t": "Lương trên thị trường, remote linh hoạt",
     "d": "2025",
     "src": "https://itviec.com/companies/employment-hero/review?page=5",
     "lab": "SN",
-    "note": ""
+    "note": "Đã bỏ cụm \"quản lý chủ động tăng lương\" (câu mẫu lặp trên nhiều trang ITviec, không phải review riêng)"
+   },
+   "sal_mid": {
+    "v": 51.0,
+    "lo": 33,
+    "hi": 64.5,
+    "t": "~51 (33–64,5)",
+    "d": "2026",
+    "src": "https://nodeflair.com/companies/employment-hero/salaries/software_engineer-mid/Vietnam",
+    "lab": "SN",
+    "note": "NodeFlair SE Mid Việt Nam, người dùng tự khai ~₫51,03 triệu/tháng; chỉ thấy qua đoạn trích (NodeFlair chặn 403)"
    }
   },
   "accenture": {
@@ -10545,6 +10657,46 @@
     "src": "https://en.wikipedia.org/wiki/Accenture",
     "lab": "UT",
     "note": "~814.000 nhân viên toàn cầu, 52 quốc gia"
+   },
+   "rev_itviec": {
+    "v": 3.6,
+    "lo": null,
+    "hi": null,
+    "t": "3,6",
+    "d": "2026",
+    "src": "https://itviec.com/companies/accenture/review",
+    "lab": "SN",
+    "note": "Văn phòng 4,1 cao nhất"
+   },
+   "rev_itviec_n": {
+    "v": 22,
+    "lo": null,
+    "hi": null,
+    "t": "22",
+    "d": "2026",
+    "src": "https://itviec.com/companies/accenture/review",
+    "lab": "SN",
+    "note": ""
+   },
+   "rev_recommend": {
+    "v": 81,
+    "lo": null,
+    "hi": null,
+    "t": "81%",
+    "d": "2026",
+    "src": "https://itviec.com/companies/accenture/review",
+    "lab": "SN",
+    "note": ""
+   },
+   "rev_salary": {
+    "v": 3.0,
+    "lo": null,
+    "hi": null,
+    "t": "3,0",
+    "d": "2026",
+    "src": "https://itviec.com/companies/accenture/review",
+    "lab": "SN",
+    "note": "Hạng mục thấp nhất"
    }
   },
   "capgemini": {
@@ -10632,11 +10784,11 @@
     "v": null,
     "lo": null,
     "hi": null,
-    "t": "Ổn định, hợp người mới ra trường; quản lý chủ động tăng lương; nhiều đào tạo",
+    "t": "Ổn định, hợp người mới ra trường; nhiều đào tạo",
     "d": "2025",
     "src": "https://itviec.com/companies/capgemini-vietnam/review",
     "lab": "SN",
-    "note": ""
+    "note": "Đã bỏ cụm \"quản lý chủ động tăng lương\" (câu mẫu lặp trên nhiều trang ITviec, không phải review riêng)"
    },
    "rev_cons": {
     "v": null,
@@ -10647,6 +10799,36 @@
     "src": "https://ambitionbox.com/reviews/capgemini-reviews/network-administrator",
     "lab": "SN",
     "note": "Không riêng VN"
+   },
+   "rev_itviec": {
+    "v": 3.2,
+    "lo": null,
+    "hi": null,
+    "t": "3,2",
+    "d": "2026",
+    "src": "https://itviec.com/companies/capgemini-vietnam/review",
+    "lab": "SN",
+    "note": "71 review; văn phòng 3,7 cao nhất"
+   },
+   "rev_recommend": {
+    "v": 63,
+    "lo": null,
+    "hi": null,
+    "t": "63%",
+    "d": "2026",
+    "src": "https://itviec.com/companies/capgemini-vietnam/review",
+    "lab": "SN",
+    "note": ""
+   },
+   "rev_salary": {
+    "v": 2.7,
+    "lo": null,
+    "hi": null,
+    "t": "2,7",
+    "d": "2026",
+    "src": "https://itviec.com/companies/capgemini-vietnam/review",
+    "lab": "SN",
+    "note": "Ngang 'quản lý quan tâm' 2,7, thấp nhất"
    }
   },
   "epam": {
@@ -10761,14 +10943,14 @@
     "note": ""
    },
    "rev_itviec_n": {
-    "v": 70,
+    "v": 94,
     "lo": null,
     "hi": null,
-    "t": "~70",
+    "t": "94",
     "d": "2026",
-    "src": "https://itviec.com/companies/epam/review",
+    "src": "https://itviec.com/companies/epam-vietnam/review",
     "lab": "SN",
-    "note": ""
+    "note": "Snapshot cũ hơn (slug /epam) ~70 review"
    },
    "rev_glassdoor": {
     "v": 4.0,
@@ -10799,6 +10981,66 @@
     "src": "https://www.glassdoor.co.in/Reviews/EPAM-Systems-Reviews-E15544.htm",
     "lab": "SN",
     "note": ""
+   },
+   "rev_itviec": {
+    "v": 4.7,
+    "lo": null,
+    "hi": null,
+    "t": "4,7",
+    "d": "2026",
+    "src": "https://itviec.com/companies/epam-vietnam/review",
+    "lab": "SN",
+    "note": "Đào tạo 4,8; văn hóa 4,6"
+   },
+   "rev_recommend": {
+    "v": 95,
+    "lo": null,
+    "hi": null,
+    "t": "95%",
+    "d": "2026",
+    "src": "https://itviec.com/companies/epam-vietnam/review",
+    "lab": "SN",
+    "note": ""
+   },
+   "rev_salary": {
+    "v": 4.4,
+    "lo": null,
+    "hi": null,
+    "t": "4,4",
+    "d": "2026",
+    "src": "https://itviec.com/companies/epam-vietnam/review",
+    "lab": "SN",
+    "note": ""
+   },
+   "sal_median": {
+    "v": 44.9,
+    "lo": null,
+    "hi": null,
+    "t": "~44,9",
+    "d": "2026",
+    "src": "https://www.levels.fyi/companies/epam-systems/salaries/software-engineer/locations/vietnam",
+    "lab": "SN",
+    "note": "Levels.fyi SWE Việt Nam, trung vị TC 538,2 triệu/năm; P25–P75 313–594 triệu/năm; số liệu qua đoạn trích, trang vi-vn ghi USD lệch (~$26,7K)"
+   },
+   "sal_junior": {
+    "v": 35.5,
+    "lo": null,
+    "hi": null,
+    "t": "~35,5",
+    "d": "2026",
+    "src": "https://www.levels.fyi/companies/epam-systems/salaries/software-engineer/locations/vietnam",
+    "lab": "SN",
+    "note": "Levels.fyi L2 (Software Engineer, cấp thấp nhất có dữ liệu VN), TC 425,7 triệu/năm; qua đoạn trích"
+   },
+   "sal_senior": {
+    "v": 76.9,
+    "lo": null,
+    "hi": null,
+    "t": "~76,9",
+    "d": "2026",
+    "src": "https://www.levels.fyi/companies/epam-systems/salaries/software-engineer/locations/vietnam",
+    "lab": "SN",
+    "note": "Levels.fyi L3 (Senior SE), TC 923,3 triệu/năm; qua đoạn trích"
    }
   },
   "thoughtworks": {
@@ -10956,11 +11198,11 @@
     "v": null,
     "lo": null,
     "hi": null,
-    "t": "Quản lý chủ động tăng lương, nhiều đào tạo kỹ năng mềm, văn hóa tò mò",
+    "t": "Nhiều đào tạo kỹ năng mềm, văn hóa tò mò",
     "d": "2024–2026",
     "src": "https://itviec.com/companies/thoughtworks-vietnam/review",
     "lab": "SN",
-    "note": ""
+    "note": "Đã bỏ cụm \"quản lý chủ động tăng lương\" (câu mẫu lặp trên nhiều trang ITviec, không phải review riêng)"
    }
   },
   "luvina": {
@@ -11320,11 +11562,11 @@
     "v": null,
     "lo": null,
     "hi": null,
-    "t": "Văn hóa tốt, nhiều khóa kỹ năng mềm, quản lý chủ động tăng lương",
+    "t": "Văn hóa tốt, nhiều khóa kỹ năng mềm",
     "d": "2026",
     "src": "https://itviec.com/companies/ntq-solution/review",
     "lab": "SN",
-    "note": ""
+    "note": "Đã bỏ cụm \"quản lý chủ động tăng lương\" (câu mẫu lặp trên nhiều trang ITviec, không phải review riêng)"
    },
    "rev_cons": {
     "v": null,
@@ -11447,6 +11689,26 @@
     "src": "https://itviec.com/companies/sota-tek/review",
     "lab": "SN",
     "note": ""
+   },
+   "sal_junior": {
+    "v": 27,
+    "lo": 17,
+    "hi": 37,
+    "t": "17–37",
+    "d": "07/2024",
+    "src": "https://vn.joboko.com/viec-lam-net-developer-junior-senior-xvi5148911",
+    "lab": "TD",
+    "note": "Tin .NET Developer (Junior-Senior), 2 năm KN, Hà Nội, JobOKO 07/2024"
+   },
+   "sal_mid": {
+    "v": 27.5,
+    "lo": 20,
+    "hi": 35,
+    "t": "20–35",
+    "d": "07/2025",
+    "src": "https://vn.joboko.com/viec-lam-java-developer-fluent-in-english-xvi5844029",
+    "lab": "TD",
+    "note": "Tin Java Developer (Fluent in English), 2–5 năm KN, Hà Nội, JobOKO 07/2025"
    }
   },
   "vti": {
@@ -12045,6 +12307,36 @@
     "src": "https://vn.indeed.com/cmp/Fpt-Telecom/reviews",
     "lab": "SN",
     "note": ""
+   },
+   "sal_fresher": {
+    "v": 25,
+    "lo": 20,
+    "hi": 30,
+    "t": "20–30",
+    "d": "2026",
+    "src": "https://jobsgo.vn/viec-lam/ai-engineer-29766254320.html",
+    "lab": "SN",
+    "note": "Tin tuyển dụng AI Engineer Đà Nẵng, không yêu cầu KN, JobsGO; chỉ thấy qua đoạn trích"
+   },
+   "sal_intern": {
+    "v": 6.9,
+    "lo": null,
+    "hi": null,
+    "t": "~6,9",
+    "d": "2026",
+    "src": "https://vn.indeed.com/cmp/Fpt-Telecom-1/salaries",
+    "lab": "SN",
+    "note": "Indeed: TB Thực tập sinh lập trình viên, ước từ tin đăng; qua đoạn trích"
+   },
+   "sal_median": {
+    "v": 22.1,
+    "lo": null,
+    "hi": null,
+    "t": "~22,1 (Software Developer)",
+    "d": "07/2026",
+    "src": "https://vn.indeed.com/cmp/Fpt-Telecom-1/salaries/Software-Developer",
+    "lab": "SN",
+    "note": "Indeed: TB Software Developer từ 11 tin đăng, không phải trung vị toàn công ty; qua đoạn trích"
    }
   },
   "mobifone": {
@@ -12127,6 +12419,16 @@
     "src": "https://tapchicongthuong.vn/mobifone-ghi-dau-an-chuyen-minh-manh-me-trong-ky-nguyen-so-390235.htm",
     "lab": "BC",
     "note": "Đồng sáng lập cổng thanh toán số cùng Techcombank, One Mount"
+   },
+   "sal_intern": {
+    "v": 1.5,
+    "lo": 1,
+    "hi": 2,
+    "t": "1–2",
+    "d": "12/2026",
+    "src": "https://vn.joboko.com/viec-lam-thuc-tap-sinh-ky-su-cntt-dien-tu-vien-thong-xvi6471669",
+    "lab": "TD",
+    "note": "Tin tuyển dụng TTS Kỹ sư CNTT-ĐTVT của MobiFone Global (CTCP Công nghệ MobiFone Toàn Cầu), JobOKO, hạn 02/12/2026"
    }
   },
   "elcom": {
@@ -12199,6 +12501,36 @@
     "src": "https://stockanalysis.com/quote/hose/ELC/financials/",
     "lab": "KT",
     "note": "2024 giảm 18,4% (800,1 tỷ)"
+   },
+   "rev_itviec": {
+    "v": 3.5,
+    "lo": null,
+    "hi": null,
+    "t": "3,5",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/elcom/review",
+    "lab": "SN",
+    "note": "ITviec ELCOM, qua đoạn trích; review mới nhất 06/2026"
+   },
+   "rev_itviec_n": {
+    "v": 20,
+    "lo": null,
+    "hi": null,
+    "t": "20",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/elcom/review",
+    "lab": "SN",
+    "note": "Qua đoạn trích tìm kiếm"
+   },
+   "rev_salary": {
+    "v": 3.1,
+    "lo": null,
+    "hi": null,
+    "t": "3,1",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/elcom/review",
+    "lab": "SN",
+    "note": "Lương & phúc lợi, qua đoạn trích (thấp nhất trong các mục)"
    }
   },
   "vccorp": {
@@ -12231,6 +12563,36 @@
     "src": "https://vccorp.vn/",
     "lab": "CT",
     "note": "CafeF, Kênh14, Afamily, GenK, Soha, GameK"
+   },
+   "rev_itviec": {
+    "v": 3.4,
+    "lo": null,
+    "hi": null,
+    "t": "3,4",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/vccorp/review",
+    "lab": "SN",
+    "note": "ITviec VCCorp, qua đoạn trích (59 đánh giá); bản chụp sau có 65 đánh giá"
+   },
+   "rev_itviec_n": {
+    "v": 59,
+    "lo": null,
+    "hi": null,
+    "t": "59 (bản chụp mới hơn: 65)",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/vccorp/review",
+    "lab": "SN",
+    "note": "Qua đoạn trích tìm kiếm"
+   },
+   "rev_salary": {
+    "v": 2.9,
+    "lo": null,
+    "hi": null,
+    "t": "2,9",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/vccorp/review",
+    "lab": "SN",
+    "note": "Lương & phúc lợi, qua đoạn trích; đào tạo 3,3, văn hóa 3,6, văn phòng 3,5"
    }
   },
   "lazada": {
@@ -12318,11 +12680,11 @@
     "v": null,
     "lo": null,
     "hi": null,
-    "t": "Quản lý chủ động tăng lương; đào tạo kỹ năng mềm & kỹ thuật",
+    "t": "Đào tạo kỹ năng mềm & kỹ thuật",
     "d": "2024",
     "src": "https://itviec.com/companies/lazada-tech-hub/review",
     "lab": "SN",
-    "note": "ITviec"
+    "note": "ITviec; Đã bỏ cụm \"quản lý chủ động tăng lương\" (câu mẫu lặp trên nhiều trang ITviec, không phải review riêng)"
    }
   },
   "tiktok": {
@@ -12527,6 +12889,36 @@
     "src": "https://vn.indeed.com/cmp/Be-Group/reviews",
     "lab": "SN",
     "note": ""
+   },
+   "rev_itviec": {
+    "v": 3.8,
+    "lo": null,
+    "hi": null,
+    "t": "3,8",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/be-group/review",
+    "lab": "SN",
+    "note": "6 review (trang hồ sơ ghi 5)"
+   },
+   "rev_recommend": {
+    "v": 83,
+    "lo": null,
+    "hi": null,
+    "t": "83%",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/be-group/review",
+    "lab": "SN",
+    "note": "ITviec: % giới thiệu cho bạn bè"
+   },
+   "rev_salary": {
+    "v": 3.5,
+    "lo": null,
+    "hi": null,
+    "t": "3,5",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/be-group/review",
+    "lab": "SN",
+    "note": "Điểm Lương & phúc lợi ITviec"
    }
   },
   "greensm": {
@@ -12815,6 +13207,46 @@
     "src": "https://viettimes.vn/vietunion-chu-so-huu-vi-dien-tu-payoo-lam-an-the-nao-post141329.html",
     "lab": "BC",
     "note": "Số cũ (2019, chưa thấy số mới hơn); LNST 107,3 tỷ; NTT Data APAC nắm >81% (2020)"
+   },
+   "rev_itviec": {
+    "v": 3.9,
+    "lo": null,
+    "hi": null,
+    "t": "3,9",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/vietunion-payoo/review",
+    "lab": "SN",
+    "note": "VietUnion (Payoo); snapshot khác 10 review/90%"
+   },
+   "rev_itviec_n": {
+    "v": 12,
+    "lo": null,
+    "hi": null,
+    "t": "12",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/vietunion-payoo/review",
+    "lab": "SN",
+    "note": ""
+   },
+   "rev_recommend": {
+    "v": 75,
+    "lo": null,
+    "hi": null,
+    "t": "75%",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/vietunion-payoo/review",
+    "lab": "SN",
+    "note": "ITviec: % giới thiệu cho bạn bè"
+   },
+   "rev_salary": {
+    "v": 3.8,
+    "lo": null,
+    "hi": null,
+    "t": "3,8",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/vietunion-payoo/review",
+    "lab": "SN",
+    "note": "Điểm Lương & phúc lợi ITviec"
    }
   },
   "kiotviet": {
@@ -12887,6 +13319,56 @@
     "src": "https://www.preqin.com/data/profile/asset/citigo-software-joint-stock-company/338501",
     "lab": "SN",
     "note": ""
+   },
+   "rev_itviec": {
+    "v": 4.1,
+    "lo": null,
+    "hi": null,
+    "t": "4,1",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/kiotviet-corporation/review",
+    "lab": "SN",
+    "note": "Ảnh chụp khác: 4,0/50 review/94%"
+   },
+   "rev_itviec_n": {
+    "v": 49,
+    "lo": null,
+    "hi": null,
+    "t": "49",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/kiotviet-corporation/review",
+    "lab": "SN",
+    "note": ""
+   },
+   "rev_recommend": {
+    "v": 93,
+    "lo": null,
+    "hi": null,
+    "t": "93%",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/kiotviet-corporation/review",
+    "lab": "SN",
+    "note": "ITviec: % giới thiệu cho bạn bè"
+   },
+   "rev_salary": {
+    "v": 3.9,
+    "lo": null,
+    "hi": null,
+    "t": "3,9",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/kiotviet-corporation/review",
+    "lab": "SN",
+    "note": "Điểm Lương & phúc lợi ITviec"
+   },
+   "sal_mid": {
+    "v": 35,
+    "lo": 30,
+    "hi": 40,
+    "t": "30–40",
+    "d": "08/2026",
+    "src": "https://www.topcv.vn/viec-lam/ai-engineer-llm-rag-agentic-ai/2229608.html",
+    "lab": "SN",
+    "note": "Tin tuyển dụng AI Engineer (LLM/RAG), 3 năm KN, Hà Nội, TopCV (hạn 07/08/2026, chỉ thấy qua snippet). Tin Golang Developer ≥3 năm HCM 06/2024: 20–33 (joboko); DevOps On-Premise HN: 25–35"
    }
   },
   "sapo": {
@@ -12929,6 +13411,46 @@
     "src": "https://www.sapo.vn/",
     "lab": "CT",
     "note": ""
+   },
+   "rev_itviec": {
+    "v": 3.6,
+    "lo": null,
+    "hi": null,
+    "t": "3,6",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/sapo/review",
+    "lab": "SN",
+    "note": "21 review, nhiều review cũ"
+   },
+   "rev_itviec_n": {
+    "v": 21,
+    "lo": null,
+    "hi": null,
+    "t": "21",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/sapo/review",
+    "lab": "SN",
+    "note": ""
+   },
+   "rev_recommend": {
+    "v": 80,
+    "lo": null,
+    "hi": null,
+    "t": "80%",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/sapo/review",
+    "lab": "SN",
+    "note": "ITviec: % giới thiệu cho bạn bè"
+   },
+   "rev_salary": {
+    "v": 2.6,
+    "lo": null,
+    "hi": null,
+    "t": "2,6",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/sapo/review",
+    "lab": "SN",
+    "note": "Điểm Lương & phúc lợi ITviec"
    }
   },
   "chotot": {
@@ -13021,6 +13543,36 @@
     "src": "https://careers.chotot.com/life-at-chotot",
     "lab": "CT",
     "note": ""
+   },
+   "rev_itviec": {
+    "v": 3.6,
+    "lo": null,
+    "hi": null,
+    "t": "3,6",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/chotot/review",
+    "lab": "SN",
+    "note": "Chotot"
+   },
+   "rev_itviec_n": {
+    "v": 26,
+    "lo": null,
+    "hi": null,
+    "t": "26",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/chotot/review",
+    "lab": "SN",
+    "note": ""
+   },
+   "rev_recommend": {
+    "v": 84,
+    "lo": null,
+    "hi": null,
+    "t": "84%",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/chotot/review",
+    "lab": "SN",
+    "note": "ITviec: % giới thiệu cho bạn bè"
    }
   },
   "traveloka": {
@@ -13053,6 +13605,46 @@
     "src": "https://en.wikipedia.org/wiki/Traveloka",
     "lab": "UT",
     "note": ""
+   },
+   "rev_itviec": {
+    "v": 4.0,
+    "lo": null,
+    "hi": null,
+    "t": "4,0",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/traveloka/review",
+    "lab": "SN",
+    "note": "Chỉ 5 review — mẫu rất nhỏ"
+   },
+   "rev_itviec_n": {
+    "v": 5,
+    "lo": null,
+    "hi": null,
+    "t": "5",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/traveloka/review",
+    "lab": "SN",
+    "note": ""
+   },
+   "rev_recommend": {
+    "v": 80,
+    "lo": null,
+    "hi": null,
+    "t": "80%",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/traveloka/review",
+    "lab": "SN",
+    "note": "ITviec: % giới thiệu cho bạn bè"
+   },
+   "rev_salary": {
+    "v": 4.2,
+    "lo": null,
+    "hi": null,
+    "t": "4,2",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/traveloka/review",
+    "lab": "SN",
+    "note": "Điểm Lương & phúc lợi ITviec"
    }
   },
   "gameloft": {
@@ -13205,6 +13797,16 @@
     "src": "https://www.glassdoor.com.hk/Reviews/Gameloft-bonus-Reviews-EI_IE18006.0,8_KH9,14.htm",
     "lab": "SN",
     "note": ""
+   },
+   "sal_intern": {
+    "v": 6,
+    "lo": 6,
+    "hi": null,
+    "t": "từ 6",
+    "d": "2025",
+    "src": "https://builtin.com/job/c-game-developer-intern/7216217",
+    "lab": "TD",
+    "note": "Tin tuyển C++ Game Developer Intern, Gameloft Saigon (gỡ 10/2025): trợ cấp từ 6 triệu gross/tháng"
    }
   },
   "garena": {
@@ -13279,14 +13881,44 @@
     "note": ""
    },
    "rev_recommend": {
-    "v": 77.1,
+    "v": 77,
     "lo": null,
     "hi": null,
-    "t": "77,1% (123job, 48 review)",
-    "d": "không rõ",
-    "src": "https://123job.vn/company/garena-vn-sea-group-2GveAa24vO",
+    "t": "77%",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/garena-vietnam/review",
     "lab": "SN",
-    "note": "Điểm TB 3,67/5 trên 123job; ITviec không hiển thị điểm"
+    "note": "ITviec: % giới thiệu cho bạn bè"
+   },
+   "rev_itviec": {
+    "v": 3.5,
+    "lo": null,
+    "hi": null,
+    "t": "3,5",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/garena-vietnam/review",
+    "lab": "SN",
+    "note": "Garena Vietnam"
+   },
+   "rev_itviec_n": {
+    "v": 22,
+    "lo": null,
+    "hi": null,
+    "t": "22",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/garena-vietnam/review",
+    "lab": "SN",
+    "note": ""
+   },
+   "rev_salary": {
+    "v": 3.5,
+    "lo": null,
+    "hi": null,
+    "t": "3,5",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/garena-vietnam/review",
+    "lab": "SN",
+    "note": "Điểm Lương & phúc lợi ITviec"
    }
   },
   "ubisoft": {
@@ -13969,6 +14601,26 @@
     "src": "https://bizhub.vietnamnews.vn/huawei-wins-big-with-tech-and-talent-at-work-post383186.html",
     "lab": "BC",
     "note": ""
+   },
+   "sal_fresher": {
+    "v": null,
+    "lo": null,
+    "hi": 20,
+    "t": "≤20",
+    "d": "07/2026",
+    "src": "https://careerviet.vn/en/search-job/fresher-engineer-telecommunications-information-technology.35C7E2EC.html",
+    "lab": "TD",
+    "note": "Tin tuyển dụng Fresher Engineer Viễn thông & CNTT (không yêu cầu KN), Hà Nội, CareerViet 07/2026; chỉ có mức trần"
+   },
+   "sal_mid": {
+    "v": 32.5,
+    "lo": 15,
+    "hi": 50,
+    "t": "15–50",
+    "d": "02/2026",
+    "src": "https://careerviet.vn/en/search-job/core-network-engineer-high-volume-hiring-salary-up-to-50mil.35C638B5.html",
+    "lab": "TD",
+    "note": "Tin tuyển dụng Core Network Engineer (2–8 năm, tối thiểu 3 năm core), Hà Nội, CareerViet 02/2026"
    }
   },
   "zte": {
@@ -14259,6 +14911,26 @@
     "src": "https://itviec.com/companies/ampere-computing-vietnam/review",
     "lab": "SN",
     "note": "4 sao 38%, 3 sao 25%, 1 sao 12%"
+   },
+   "rev_itviec": {
+    "v": 3.8,
+    "lo": null,
+    "hi": null,
+    "t": "3,8",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/ampere-computing-vietnam/review",
+    "lab": "SN",
+    "note": "Đoạn trích tìm kiếm ITviec, 8 review, có review từ 2019"
+   },
+   "rev_salary": {
+    "v": 3.6,
+    "lo": null,
+    "hi": null,
+    "t": "3,6",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/ampere-computing-vietnam/review",
+    "lab": "SN",
+    "note": "Đoạn trích tìm kiếm ITviec"
    }
   },
   "microchip": {
@@ -14935,6 +15607,46 @@
     "src": "https://www.vietnamworks.com/company/dxc-vietnam",
     "lab": "CT",
     "note": ""
+   },
+   "rev_itviec": {
+    "v": 3.4,
+    "lo": null,
+    "hi": null,
+    "t": "3,4",
+    "d": "2026",
+    "src": "https://itviec.com/companies/dxc-vietnam/review",
+    "lab": "SN",
+    "note": "Không lẫn DXC Luxoft Vietnam (40 review, ~3,0)"
+   },
+   "rev_itviec_n": {
+    "v": 308,
+    "lo": null,
+    "hi": null,
+    "t": "308",
+    "d": "2026",
+    "src": "https://itviec.com/companies/dxc-vietnam/review",
+    "lab": "SN",
+    "note": "Trang công ty: 315 review, 69% khuyến khích (snapshot khác)"
+   },
+   "rev_recommend": {
+    "v": 68,
+    "lo": null,
+    "hi": null,
+    "t": "68%",
+    "d": "2026",
+    "src": "https://itviec.com/companies/dxc-vietnam/review",
+    "lab": "SN",
+    "note": ""
+   },
+   "rev_salary": {
+    "v": 2.8,
+    "lo": null,
+    "hi": null,
+    "t": "2,8",
+    "d": "2026",
+    "src": "https://itviec.com/companies/dxc-vietnam/review",
+    "lab": "SN",
+    "note": "Hạng mục thấp nhất; ~44% chấm 1–2 sao"
    }
   },
   "hcltech": {
@@ -15007,6 +15719,46 @@
     "src": "https://careers.hcltech.com/go/Vietnam/9555655/",
     "lab": "CT",
     "note": "Không riêng cho VN"
+   },
+   "rev_itviec": {
+    "v": 3.9,
+    "lo": null,
+    "hi": null,
+    "t": "3,9",
+    "d": "2026",
+    "src": "https://itviec.com/companies/hcl-vietnam-company-limited/review",
+    "lab": "SN",
+    "note": "Trang 'HCL Vietnam Company Limited'; văn hóa 4,1"
+   },
+   "rev_itviec_n": {
+    "v": 18,
+    "lo": null,
+    "hi": null,
+    "t": "18",
+    "d": "2026",
+    "src": "https://itviec.com/companies/hcl-vietnam-company-limited/review",
+    "lab": "SN",
+    "note": ""
+   },
+   "rev_recommend": {
+    "v": 83,
+    "lo": null,
+    "hi": null,
+    "t": "83%",
+    "d": "2026",
+    "src": "https://itviec.com/companies/hcl-vietnam-company-limited/review",
+    "lab": "SN",
+    "note": ""
+   },
+   "rev_salary": {
+    "v": 3.8,
+    "lo": null,
+    "hi": null,
+    "t": "3,8",
+    "d": "2026",
+    "src": "https://itviec.com/companies/hcl-vietnam-company-limited/review",
+    "lab": "SN",
+    "note": ""
    }
   },
   "nttdata": {
@@ -15119,6 +15871,46 @@
     "src": "https://topdev.vn/companies/ntt-data-vietnam-81445",
     "lab": "TD",
     "note": ""
+   },
+   "rev_itviec": {
+    "v": 3.0,
+    "lo": null,
+    "hi": null,
+    "t": "3,0",
+    "d": "2026",
+    "src": "https://itviec.com/companies/ntt-data-vietnam/review",
+    "lab": "SN",
+    "note": "Pháp nhân NTT Data Vietnam; NTT DATA VDS (pháp nhân khác) ẩn review"
+   },
+   "rev_itviec_n": {
+    "v": 43,
+    "lo": null,
+    "hi": null,
+    "t": "43",
+    "d": "2026",
+    "src": "https://itviec.com/companies/ntt-data-vietnam/review",
+    "lab": "SN",
+    "note": "Trang công ty: 42 review, 2,9, 59% (snapshot khác)"
+   },
+   "rev_recommend": {
+    "v": 60,
+    "lo": null,
+    "hi": null,
+    "t": "60%",
+    "d": "2026",
+    "src": "https://itviec.com/companies/ntt-data-vietnam/review",
+    "lab": "SN",
+    "note": ""
+   },
+   "rev_salary": {
+    "v": 3.0,
+    "lo": null,
+    "hi": null,
+    "t": "3,0",
+    "d": "2026",
+    "src": "https://itviec.com/companies/ntt-data-vietnam/review",
+    "lab": "SN",
+    "note": ""
    }
   },
   "fujitsu": {
@@ -15171,6 +15963,46 @@
     "src": "https://hr.asia/awards/?p=7105",
     "lab": "SN",
     "note": ""
+   },
+   "rev_itviec": {
+    "v": 4.0,
+    "lo": null,
+    "hi": null,
+    "t": "4,0",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/fujitsu-vietnam/review",
+    "lab": "SN",
+    "note": "Mẫu nhỏ (10 review, 2019–2025); không lẫn VNPT-Fujitsu/Fujinet"
+   },
+   "rev_itviec_n": {
+    "v": 10,
+    "lo": null,
+    "hi": null,
+    "t": "10",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/fujitsu-vietnam/review",
+    "lab": "SN",
+    "note": "Số review ITviec theo đoạn trích tìm kiếm"
+   },
+   "rev_recommend": {
+    "v": 90,
+    "lo": null,
+    "hi": null,
+    "t": "90%",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/fujitsu-vietnam/review",
+    "lab": "SN",
+    "note": "% giới thiệu cho bạn bè (ITviec)"
+   },
+   "rev_salary": {
+    "v": 3.9,
+    "lo": null,
+    "hi": null,
+    "t": "3,9",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/fujitsu-vietnam/review",
+    "lab": "SN",
+    "note": "Điểm Lương & phúc lợi (ITviec)"
    }
   },
   "nec": {
@@ -15273,6 +16105,46 @@
     "src": "https://topdev.vn/companies/nec-vietnam-70161",
     "lab": "TD",
     "note": ""
+   },
+   "rev_itviec": {
+    "v": 3.7,
+    "lo": null,
+    "hi": null,
+    "t": "3,7",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/nec-vietnam/review",
+    "lab": "SN",
+    "note": "51–52 review; nhiều review trùng nội dung"
+   },
+   "rev_itviec_n": {
+    "v": 51,
+    "lo": null,
+    "hi": null,
+    "t": "51",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/nec-vietnam/review",
+    "lab": "SN",
+    "note": "Số review ITviec theo đoạn trích tìm kiếm"
+   },
+   "rev_recommend": {
+    "v": 78,
+    "lo": null,
+    "hi": null,
+    "t": "78%",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/nec-vietnam/review",
+    "lab": "SN",
+    "note": "% giới thiệu cho bạn bè (ITviec)"
+   },
+   "rev_salary": {
+    "v": 3.4,
+    "lo": null,
+    "hi": null,
+    "t": "3,4",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/nec-vietnam/review",
+    "lab": "SN",
+    "note": "Điểm Lương & phúc lợi (ITviec)"
    }
   },
   "hitachids": {
@@ -15375,58 +16247,46 @@
     "src": "https://www.vietnamworks.com/company/hitachidigitalservices",
     "lab": "TD",
     "note": ""
-   }
-  },
-  "evolable": {
-   "headcount": {
-    "v": 1000,
-    "lo": null,
-    "hi": null,
-    "t": "~1.000 (số cũ)",
-    "d": "~2018",
-    "src": "https://www.wantedly.com/companies/evolable/about",
-    "lab": "CT",
-    "note": "Đạt ~1.000 sau 6 năm từ 2012; TopDev: '>850 nhân viên đã tuyển'; chưa thấy số 2025–2026"
    },
-   "founded_vn": {
-    "v": 2012,
+   "rev_itviec": {
+    "v": 3.4,
     "lo": null,
     "hi": null,
-    "t": "2012",
-    "d": "03/2012",
-    "src": "https://www.wantedly.com/companies/evolable/about",
-    "lab": "CT",
-    "note": "Lập tại TP.HCM; thêm Hà Nội, Đà Nẵng, VP bán hàng Mỹ (2016)"
+    "t": "3,4",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/global-cybersoft/review",
+    "lab": "SN",
+    "note": "Trang ITviec slug global-cybersoft, tên Hitachi Digital Services"
    },
-   "group_revenue": {
-    "v": null,
+   "rev_itviec_n": {
+    "v": 260,
     "lo": null,
     "hi": null,
-    "t": "Có liên hệ Evolable Asia Co., Ltd. (Nhật, niêm yết TSE First Section từ 2017)",
-    "d": "không rõ",
-    "src": "https://www.wantedly.com/companies/evolable/about",
-    "lab": "CT",
-    "note": "Chưa xác minh doanh thu và quan hệ sở hữu hiện tại"
+    "t": "260",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/global-cybersoft/review",
+    "lab": "SN",
+    "note": "Số review ITviec theo đoạn trích tìm kiếm"
    },
-   "customers_type": {
-    "v": null,
+   "rev_recommend": {
+    "v": 73,
     "lo": null,
     "hi": null,
-    "t": "Khách hàng Nhật (offshore Lab-type, đội riêng)",
-    "d": "không rõ",
-    "src": "https://www.wantedly.com/companies/evolable/about",
-    "lab": "CT",
-    "note": ""
+    "t": "73%",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/global-cybersoft/review",
+    "lab": "SN",
+    "note": "% giới thiệu cho bạn bè (ITviec)"
    },
-   "market_share": {
-    "v": null,
+   "rev_salary": {
+    "v": 2.9,
     "lo": null,
     "hi": null,
-    "t": "Một trong các công ty IT vốn Nhật lớn tại Đông Nam Á (tự mô tả)",
-    "d": "không rõ",
-    "src": "https://topdev.vn/companies/evolable-asia-10-67465",
-    "lab": "TD",
-    "note": ""
+    "t": "2,9",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/global-cybersoft/review",
+    "lab": "SN",
+    "note": "Điểm Lương & phúc lợi (ITviec)"
    }
   },
   "savvycom": {
@@ -15489,6 +16349,36 @@
     "src": "https://savvycomsoftware.com/?p=58198",
     "lab": "CT",
     "note": "Cùng năm: CSI 100 doanh nghiệp bền vững"
+   },
+   "sal_junior": {
+    "v": 17.5,
+    "lo": 10,
+    "hi": 25,
+    "t": "10–25",
+    "d": "11/2024",
+    "src": "https://www.topcv.vn/viec-lam/backend-developer/1424853.html",
+    "lab": "SN",
+    "note": "Tin tuyển dụng Backend Developer 2 năm KN, TopCV (hạn 13/11/2024; đoạn trích)"
+   },
+   "sal_mid": {
+    "v": null,
+    "lo": null,
+    "hi": 45,
+    "t": "≤45",
+    "d": "—",
+    "src": "https://www.topcv.vn/viec-lam/python-developer/1124296.html",
+    "lab": "SN",
+    "note": "Tin tuyển dụng Python Developer 3 năm KN, 'tới 45 triệu', TopCV (đoạn trích, ngày không rõ)"
+   },
+   "sal_lead": {
+    "v": null,
+    "lo": null,
+    "hi": 64.5,
+    "t": "≤64,5",
+    "d": "—",
+    "src": "https://topcv.vn/brand/savvycomsoftware/tuyen-dung/senior-java-developer-role-team-lead-up-to-2000-phong-van-truoc-tet-di-lam-sau-tet-j579360.html",
+    "lab": "SN",
+    "note": "Tin Senior Java Developer (Team Lead) 5 năm KN, up to 2.500 USD, TopCV (đoạn trích, tin cũ)"
    }
   },
   "axonactive": {
@@ -15541,6 +16431,36 @@
     "src": "https://www.axonactive.com/about-us",
     "lab": "CT",
     "note": ""
+   },
+   "rev_itviec": {
+    "v": 3.7,
+    "lo": null,
+    "hi": null,
+    "t": "3,7",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/axon-active-vietnam/review",
+    "lab": "SN",
+    "note": "Snapshot 107–110 review; khác trang 'AXON' (4,6)"
+   },
+   "rev_itviec_n": {
+    "v": 109,
+    "lo": null,
+    "hi": null,
+    "t": "109",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/axon-active-vietnam/review",
+    "lab": "SN",
+    "note": "Số review ITviec theo đoạn trích tìm kiếm"
+   },
+   "rev_recommend": {
+    "v": 82,
+    "lo": null,
+    "hi": null,
+    "t": "82%",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/axon-active-vietnam/review",
+    "lab": "SN",
+    "note": "% giới thiệu cho bạn bè (ITviec)"
    }
   },
   "ominext": {
@@ -15583,6 +16503,56 @@
     "src": "https://www.ominext.com/en/our-new/omigroup-honored-with-three-prestigious-awards-at-the-2025-vietnam-top-10-digital-technology-companies-ceremony",
     "lab": "SN",
     "note": ""
+   },
+   "rev_itviec": {
+    "v": 3.9,
+    "lo": null,
+    "hi": null,
+    "t": "3,9",
+    "d": "12/2026",
+    "src": "https://itviec.com/nha-tuyen-dung/ominext/danh-gia",
+    "lab": "SN",
+    "note": "Slug ominext, trang mang tên OmiGroup; review mới nhất ~09/2024"
+   },
+   "rev_itviec_n": {
+    "v": 66,
+    "lo": null,
+    "hi": null,
+    "t": "66",
+    "d": "12/2026",
+    "src": "https://itviec.com/nha-tuyen-dung/ominext/danh-gia",
+    "lab": "SN",
+    "note": "Số review ITviec theo đoạn trích tìm kiếm"
+   },
+   "rev_recommend": {
+    "v": 86,
+    "lo": null,
+    "hi": null,
+    "t": "86%",
+    "d": "12/2026",
+    "src": "https://itviec.com/nha-tuyen-dung/ominext/danh-gia",
+    "lab": "SN",
+    "note": "% giới thiệu cho bạn bè (ITviec)"
+   },
+   "rev_salary": {
+    "v": 3.3,
+    "lo": null,
+    "hi": null,
+    "t": "3,3",
+    "d": "12/2026",
+    "src": "https://itviec.com/nha-tuyen-dung/ominext/danh-gia",
+    "lab": "SN",
+    "note": "Điểm Lương & phúc lợi (ITviec)"
+   },
+   "sal_mid": {
+    "v": 27.5,
+    "lo": 20,
+    "hi": 35,
+    "t": "20–35",
+    "d": "—",
+    "src": "https://www.topcv.vn/viec-lam/python-developer-middle-upto-1500/639882.html",
+    "lab": "SN",
+    "note": "Tin tuyển dụng Python Developer (Middle) ~3 năm KN, TopCV (đoạn trích, ngày không rõ)"
    }
   },
   "vmo": {
@@ -15645,6 +16615,66 @@
     "src": "https://dfdl.com/?p=60246",
     "lab": "SN",
     "note": "Chưa xác minh năm hoàn tất và giá trị"
+   },
+   "rev_itviec": {
+    "v": 3.6,
+    "lo": null,
+    "hi": null,
+    "t": "3,6",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/vmo-holdings",
+    "lab": "SN",
+    "note": "Trang hồ sơ 3,6/16 review; trang review cũ hơn hiện 3,3/12 review/66%"
+   },
+   "rev_itviec_n": {
+    "v": 16,
+    "lo": null,
+    "hi": null,
+    "t": "16",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/vmo-holdings",
+    "lab": "SN",
+    "note": "Số review ITviec theo đoạn trích tìm kiếm"
+   },
+   "rev_recommend": {
+    "v": 68,
+    "lo": null,
+    "hi": null,
+    "t": "68%",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/vmo-holdings",
+    "lab": "SN",
+    "note": "% giới thiệu cho bạn bè (ITviec)"
+   },
+   "sal_fresher": {
+    "v": 22.5,
+    "lo": 15,
+    "hi": 30,
+    "t": "15–30",
+    "d": "05/2022",
+    "src": "https://www.topcv.vn/viec-lam/php-developer-laravel-wordpress-joomla/599384.html",
+    "lab": "SN",
+    "note": "Tin PHP Developer không yêu cầu KN, TopCV (hạn 31/05/2022; đoạn trích)"
+   },
+   "sal_junior": {
+    "v": null,
+    "lo": null,
+    "hi": 20,
+    "t": "≤20",
+    "d": "09/2023",
+    "src": "https://www.topcv.vn/viec-lam/junior-fullstack-developer-node-react/1091809.html",
+    "lab": "SN",
+    "note": "Tin Junior Fullstack Node/React 'tới 20 triệu', TopCV (hạn 09/09/2023; đoạn trích)"
+   },
+   "sal_mid": {
+    "v": 30,
+    "lo": 25,
+    "hi": 35,
+    "t": "25–35",
+    "d": "—",
+    "src": "https://www.topcv.vn/viec-lam/front-end-back-end-developer-tieng-anh/1295047.html",
+    "lab": "SN",
+    "note": "Tin Front-End/Back-End Developer (tiếng Anh) 3 năm KN, TopCV (đoạn trích); NodeJS 4 năm KN 'tới 45'"
    }
   },
   "hblab": {
@@ -15717,6 +16747,46 @@
     "src": "https://diendandoanhnghiep.vn/hblab-lot-top-100-noi-lam-viec-tot-nhat-viet-nam-2025-10165369.html",
     "lab": "BC",
     "note": ""
+   },
+   "rev_itviec": {
+    "v": 4.1,
+    "lo": null,
+    "hi": null,
+    "t": "4,1",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/hblab/review",
+    "lab": "SN",
+    "note": "Snapshot dao động 4,0–4,1, 15–20 review; điểm lương ~3,6"
+   },
+   "rev_itviec_n": {
+    "v": 20,
+    "lo": null,
+    "hi": null,
+    "t": "20",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/hblab/review",
+    "lab": "SN",
+    "note": "Số review ITviec theo đoạn trích tìm kiếm"
+   },
+   "rev_salary": {
+    "v": 3.6,
+    "lo": null,
+    "hi": null,
+    "t": "3,6",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/hblab/review",
+    "lab": "SN",
+    "note": "Điểm Lương & phúc lợi (ITviec)"
+   },
+   "sal_junior": {
+    "v": null,
+    "lo": null,
+    "hi": 25,
+    "t": "≤25",
+    "d": "—",
+    "src": "https://www.topcv.vn/viec-lam/shopify-developer/1010499.html",
+    "lab": "SN",
+    "note": "Tin Shopify Developer 1 năm KN 'tới 25 triệu', TopCV (đoạn trích); Junior DevOps cũng 'tới 25'"
    }
   },
   "cmcglobal": {
@@ -15769,6 +16839,56 @@
     "src": "https://vietnamnet.vn/cmc-global-vuon-ra-quoc-te-thu-hut-nhan-tai-toan-cau-2378127.html",
     "lab": "BC",
     "note": ""
+   },
+   "rev_itviec": {
+    "v": 3.3,
+    "lo": null,
+    "hi": null,
+    "t": "3,3",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/cmc-global/review",
+    "lab": "SN",
+    "note": "Snapshot 81–87 review"
+   },
+   "rev_itviec_n": {
+    "v": 86,
+    "lo": null,
+    "hi": null,
+    "t": "86",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/cmc-global/review",
+    "lab": "SN",
+    "note": "Số review ITviec theo đoạn trích tìm kiếm"
+   },
+   "rev_recommend": {
+    "v": 60,
+    "lo": null,
+    "hi": null,
+    "t": "60%",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/cmc-global/review",
+    "lab": "SN",
+    "note": "% giới thiệu cho bạn bè (ITviec)"
+   },
+   "sal_junior": {
+    "v": 22.5,
+    "lo": 15,
+    "hi": 30,
+    "t": "15–30",
+    "d": "—",
+    "src": "https://www.topcv.vn/viec-lam/junior-net-developer/1377096.html",
+    "lab": "SN",
+    "note": "Tin Junior .NET Developer ≥1 năm KN, Hà Nội, TopCV (đoạn trích, ngày không rõ)"
+   },
+   "sal_mid": {
+    "v": 27.5,
+    "lo": 15,
+    "hi": 40,
+    "t": "15–40",
+    "d": "—",
+    "src": "https://www.topcv.vn/viec-lam/frontend-developer-t8040-s2k/607244.html",
+    "lab": "SN",
+    "note": "Tin Frontend Developer 3 năm KN, Hà Nội, TopCV (đoạn trích); gói 15 tháng lương"
    }
   },
   "kaopiz": {
@@ -15861,6 +16981,56 @@
     "src": "https://e.vnexpress.net/news/business/kaopiz-expands-regional-presence-with-new-singapore-office-4995022.html",
     "lab": "BC",
     "note": ""
+   },
+   "rev_itviec": {
+    "v": 3.7,
+    "lo": null,
+    "hi": null,
+    "t": "3,7",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/kaopiz-sofware/review",
+    "lab": "SN",
+    "note": "Snapshot khác 3,9/8 review/100%; mẫu rất nhỏ"
+   },
+   "rev_itviec_n": {
+    "v": 10,
+    "lo": null,
+    "hi": null,
+    "t": "10",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/kaopiz-sofware/review",
+    "lab": "SN",
+    "note": "Số review ITviec theo đoạn trích tìm kiếm"
+   },
+   "rev_recommend": {
+    "v": 90,
+    "lo": null,
+    "hi": null,
+    "t": "90%",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/kaopiz-sofware/review",
+    "lab": "SN",
+    "note": "% giới thiệu cho bạn bè (ITviec)"
+   },
+   "rev_salary": {
+    "v": 3.5,
+    "lo": null,
+    "hi": null,
+    "t": "3,5",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/kaopiz-sofware/review",
+    "lab": "SN",
+    "note": "Điểm Lương & phúc lợi (ITviec)"
+   },
+   "sal_fresher": {
+    "v": null,
+    "lo": null,
+    "hi": 13,
+    "t": "≤13",
+    "d": "—",
+    "src": "https://www.topcv.vn/viec-lam/intern-fresher-php-laravel/479820.html",
+    "lab": "SN",
+    "note": "Tin Intern/Fresher PHP Laravel 'tới 13 triệu', TopCV (đoạn trích); thực tập 20–60 nghìn đ/giờ"
    }
   },
   "endava": {
@@ -15963,6 +17133,46 @@
     "src": "https://topdev.vn/companies/endava-vietnam-76377",
     "lab": "TD",
     "note": ""
+   },
+   "rev_itviec": {
+    "v": 4.5,
+    "lo": null,
+    "hi": null,
+    "t": "4,5",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/endava-viet-nam/review",
+    "lab": "SN",
+    "note": "Trang Endava Việt Nam; trang DEK Technologies riêng: 3,9/86 review/88%, lương 3,3"
+   },
+   "rev_itviec_n": {
+    "v": 70,
+    "lo": null,
+    "hi": null,
+    "t": "70",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/endava-viet-nam/review",
+    "lab": "SN",
+    "note": "Số review ITviec theo đoạn trích tìm kiếm"
+   },
+   "rev_recommend": {
+    "v": 97,
+    "lo": null,
+    "hi": null,
+    "t": "97%",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/endava-viet-nam/review",
+    "lab": "SN",
+    "note": "% giới thiệu cho bạn bè (ITviec)"
+   },
+   "rev_salary": {
+    "v": 4.0,
+    "lo": null,
+    "hi": null,
+    "t": "4,0",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/endava-viet-nam/review",
+    "lab": "SN",
+    "note": "Điểm Lương & phúc lợi (ITviec)"
    }
   },
   "misa": {
@@ -16025,6 +17235,46 @@
     "src": "https://doanhnhan.baophapluat.vn/misa-nhan-nhiem-vu-chien-luoc-quoc-gia-lam-chu-cong-nghe-ai-80249.html",
     "lab": "BC",
     "note": "Có nhà máy AI trên nền tảng NVIDIA"
+   },
+   "rev_itviec": {
+    "v": 3.8,
+    "lo": null,
+    "hi": null,
+    "t": "3,8",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/misa-software/review",
+    "lab": "SN",
+    "note": "ITviec MISA SOFTWARE, qua đoạn trích tìm kiếm 12/2026; trang EN 59 đánh giá, trang VN 67"
+   },
+   "rev_itviec_n": {
+    "v": 59,
+    "lo": null,
+    "hi": null,
+    "t": "59 (trang VN: 67)",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/misa-software/review",
+    "lab": "SN",
+    "note": "Số đánh giá lệch giữa trang EN/VN theo thời điểm chụp"
+   },
+   "rev_salary": {
+    "v": 3.6,
+    "lo": null,
+    "hi": null,
+    "t": "3,6",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/misa-software/review",
+    "lab": "SN",
+    "note": "Lương & phúc lợi, qua đoạn trích"
+   },
+   "sal_junior": {
+    "v": null,
+    "lo": null,
+    "hi": 30,
+    "t": "Tới 30",
+    "d": "2026",
+    "src": "https://www.topcv.vn/viec-lam/junior-lap-trinh-vien-web-c-net/2263433.html",
+    "lab": "SN",
+    "note": "Tin tuyển dụng [Junior] Lập trình viên Web C#/.NET (~2 năm KN), Hà Nội, TopCV; chỉ thấy qua đoạn trích"
    }
   },
   "hpt": {
@@ -16087,6 +17337,16 @@
     "src": "https://hpt.vn/en/news/hpt-exceeds-2025-business-targets-approves-20-dividend-and-accelerates-2025-2030-breakthrough-strategy/15967",
     "lab": "CT",
     "note": "Top 10 DN ESG Việt Nam xanh 2026 (baodautu)"
+   },
+   "rev_itviec_n": {
+    "v": 16,
+    "lo": null,
+    "hi": null,
+    "t": "16",
+    "d": "12/2026",
+    "src": "https://itviec.com/nha-tuyen-dung/hpt/danh-gia",
+    "lab": "SN",
+    "note": "ITviec HPT (không phải HiPT), qua đoạn trích; không đọc được điểm tổng"
    }
   },
   "hipt": {
@@ -16129,6 +17389,26 @@
     "src": "https://www.tinnhanhchungkhoan.vn/tap-doan-hipt-tag142536.html",
     "lab": "BC",
     "note": ""
+   },
+   "rev_itviec": {
+    "v": 2.8,
+    "lo": null,
+    "hi": null,
+    "t": "2,8",
+    "d": "2017–2026",
+    "src": "https://itviec.com/companies/hipt/review",
+    "lab": "SN",
+    "note": "ITviec HiPT, qua đoạn trích; review hiển thị chủ yếu từ 2017 — dữ liệu cũ"
+   },
+   "rev_itviec_n": {
+    "v": 12,
+    "lo": null,
+    "hi": null,
+    "t": "12",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/hipt/review",
+    "lab": "SN",
+    "note": "Qua đoạn trích tìm kiếm; không nhầm với HPT"
    }
   },
   "etc": {
@@ -16161,6 +17441,16 @@
     "src": "https://cafef.vn/noi-luc-phia-sau-san-pham-etc-dat-thuong-hieu-quoc-gia-2026-188261019170451318.chn",
     "lab": "BC",
     "note": "Hợp tác Cisco về trung tâm dữ liệu bảo mật"
+   },
+   "rev_itviec_n": {
+    "v": 11,
+    "lo": null,
+    "hi": null,
+    "t": "11",
+    "d": "02/2021",
+    "src": "https://itviec.com/companies/etc-technology-systems/review",
+    "lab": "SN",
+    "note": "ITviec ETC Technology Systems, qua đoạn trích; các review đều từ 02/2021; không đọc được điểm tổng"
    }
   },
   "onemount": {
@@ -16213,6 +17503,46 @@
     "src": "https://e.vnexpress.net/news/business/one-mount-develops-comprehensive-technology-ecosystem-4373737.html",
     "lab": "BC",
     "note": "Số cũ (2021)"
+   },
+   "rev_itviec": {
+    "v": 4.4,
+    "lo": null,
+    "hi": null,
+    "t": "4,4",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/one-mount-group/review",
+    "lab": "SN",
+    "note": "Snapshot 37 review; tóm tắt tìm kiếm cũng nêu 4,5/51/90% (chưa xác minh)"
+   },
+   "rev_itviec_n": {
+    "v": 37,
+    "lo": null,
+    "hi": null,
+    "t": "37",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/one-mount-group/review",
+    "lab": "SN",
+    "note": ""
+   },
+   "rev_recommend": {
+    "v": 86,
+    "lo": null,
+    "hi": null,
+    "t": "86%",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/one-mount-group/review",
+    "lab": "SN",
+    "note": "ITviec: % giới thiệu cho bạn bè"
+   },
+   "rev_salary": {
+    "v": 4.2,
+    "lo": null,
+    "hi": null,
+    "t": "4,2",
+    "d": "12/2026",
+    "src": "https://itviec.com/companies/one-mount-group/review",
+    "lab": "SN",
+    "note": "Điểm Lương & phúc lợi ITviec"
    }
   },
   "vietnamobile": {
@@ -16287,6 +17617,26 @@
     "src": "https://stockbiz.vn/tin-tuc/cmg-len-ke-hoach-tang-truong-tap-trung-phat-trien-ha-tang-so/40897234",
     "lab": "SL",
     "note": ""
+   },
+   "rev_glassdoor": {
+    "v": 4.2,
+    "lo": null,
+    "hi": null,
+    "t": "4,2",
+    "d": "12/2026",
+    "src": "https://www.glassdoor.com/Reviews/CMC-Telecom-Reviews-E4604455.htm",
+    "lab": "SN",
+    "note": "Glassdoor CMC Telecom (pháp nhân VN), qua đoạn trích; chỉ 8 đánh giá, 51% giới thiệu"
+   },
+   "sal_fresher": {
+    "v": 21,
+    "lo": 12,
+    "hi": 30,
+    "t": "12–30",
+    "d": "10/2026",
+    "src": "https://vn.joboko.com/viec-lam-hcm-idc-engineer-xvi6574012",
+    "lab": "TD",
+    "note": "Tin tuyển dụng IDC Engineer (từ 6 tháng KN), TP.HCM, JobOKO, hạn 10/10/2026; tùy cấp & tiếng Anh"
    }
   },
   "fptsmartcloud": {
@@ -16329,6 +17679,26 @@
     "src": "https://fptsmartcloud.com/",
     "lab": "CT",
     "note": "Bao gồm FPT.AI (FPT AI đã nằm trong excluded_already)"
+   },
+   "rev_itviec_n": {
+    "v": 6,
+    "lo": null,
+    "hi": null,
+    "t": "6",
+    "d": "06/2026",
+    "src": "https://itviec.com/nha-tuyen-dung/fpt-smart-cloud/danh-gia",
+    "lab": "SN",
+    "note": "ITviec FPT Smart Cloud, qua đoạn trích; mẫu rất nhỏ"
+   },
+   "sal_senior": {
+    "v": 58.0,
+    "lo": 38.7,
+    "hi": 77.4,
+    "t": "38,7–77,4",
+    "d": "07/2025",
+    "src": "https://vn.joboko.com/viec-lam-database-engineer-paas-team-xvi5824009?amp=1",
+    "lab": "TD",
+    "note": "Tin tuyển dụng Database Engineer (PaaS, 5+ năm KN), 1.500–3.000 USD/tháng, JobOKO 07/2025 (đã hết hạn)"
    }
   },
   "trustingsocial": {
@@ -16491,6 +17861,46 @@
     "src": "https://vietnamworks.com/nha-tuyen-dung/trusting-social-c276829",
     "lab": "TD",
     "note": "Laptop & xét lương theo Aniday"
+   },
+   "rev_itviec": {
+    "v": 4.2,
+    "lo": null,
+    "hi": null,
+    "t": "4,2",
+    "d": "04/2026",
+    "src": "https://itviec.com/companies/trusting-social/review",
+    "lab": "SN",
+    "note": "Đoạn trích ITviec (bản EN, 80 review); review mới nhất 04/2026"
+   },
+   "rev_itviec_n": {
+    "v": 80,
+    "lo": null,
+    "hi": null,
+    "t": "80",
+    "d": "04/2026",
+    "src": "https://itviec.com/companies/trusting-social/review",
+    "lab": "SN",
+    "note": "Bản EN 80; bản VI (itviec.com/nha-tuyen-dung/trusting-social/danh-gia) ghi 81"
+   },
+   "rev_salary": {
+    "v": 4.2,
+    "lo": null,
+    "hi": null,
+    "t": "4,2",
+    "d": "04/2026",
+    "src": "https://itviec.com/companies/trusting-social/review",
+    "lab": "SN",
+    "note": "Lương & phúc lợi là hạng mục cao nhất; thấp nhất Văn phòng 3,8"
+   },
+   "rev_glassdoor": {
+    "v": 3.6,
+    "lo": null,
+    "hi": null,
+    "t": "3,6 (toàn cầu)",
+    "d": "2026",
+    "src": "https://www.glassdoor.ca/Reviews/TrustingSocial-Reviews-E741535.htm",
+    "lab": "SN",
+    "note": "Trang Glassdoor toàn cầu TrustingSocial, 62 review, 48% giới thiệu; qua đoạn trích"
    }
   }
  },
@@ -16771,7 +18181,7 @@
   },
   {
    "name": "Hybrid Technologies",
-   "reason": "Dưới ngưỡng ~500 nhân sự: công ty tự giới thiệu \">400 kỹ sư tại VN và Nhật\"; doanh thu FY9/2025 ~3,0 tỷ JPY (~520 tỷ đồng, dưới 1.000 tỷ); niêm yết TSE Growth (4260)",
+   "reason": "Dưới ngưỡng ~500 nhân sự: công ty tự giới thiệu \">400 kỹ sư tại VN và Nhật\"; doanh thu FY9/2025 ~3,0 tỷ JPY (~520 tỷ đồng, dưới 1.000 tỷ); niêm yết TSE Growth (4260). Evolable Asia (~1.000 người năm 2018) nay là Hybrid Technologies — trang ITviec \"evolable-asia\" đã đổi tên",
    "src": "https://www.green-japan.com/company/7868"
   },
   {
