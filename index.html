@@ -1,0 +1,322 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Công ty IT Việt Nam</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Be+Vietnam+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: bảng so sánh ngang hàng nhiều công ty, đọc nhanh và tra cứu
+   IDEA trang số liệu của một tờ báo tài chính: chọn tiêu chí, mọi công ty xếp hạng trên cùng một thang
+   PICTURE bảng xếp hạng thanh ngang của tiêu chí đang chọn, màu theo nhóm công ty
+   COLOUR nền trắng, mực đen, 7 màu nhóm theo thứ tự cố định; đêm #121212
+   TYPE Barlow Condensed 800 + Be Vietnam Pro
+   LAYOUT tiêu đề và số chính trên cùng, bộ chọn tiêu chí + biểu đồ xếp hạng toàn chiều rộng; sau đó lương, phúc lợi, đánh giá, bảng đầy đủ, tra cứu công ty */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141414);--ink:light-dark(#191919,#efefef);--mute:light-dark(#666666,#9c9c9c);--rule:light-dark(#e7e7e7,#303030);--soft:light-dark(#f5f5f4,#1e1e1e);--axis:light-dark(#c2c2c2,#474747);--seq:light-dark(#1b64be,#519ced);
+--g1:light-dark(#257de0,#338ced);--g2:light-dark(#f47230,#e76624);--g3:light-dark(#00b894,#00a888);--g4:light-dark(#f2a600,#d28e05);--g5:light-dark(#ee7fac,#e24d8b);--g6:light-dark(#008a17,#0aac23);--g7:light-dark(#6a4ce2,#9887ef);--g8:light-dark(#7a6a55,#b5a58f)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.rule{border-top:1px solid var(--rule)}
+h1,h2,.big{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,5vw,54px);max-width:28ch}
+h2{font-size:clamp(28px,3.2vw,38px);margin-bottom:6px}
+h3{font-size:16px;margin:0 0 4px}
+p{margin:0 0 10px;max-width:72ch}
+.mute{color:var(--mute)}
+.small{font-size:13px;color:var(--mute)}
+a{color:inherit}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:16px 22px;margin-top:22px;border-top:2px solid var(--ink);padding-top:14px}
+.kpis .big{font-size:clamp(30px,3.6vw,42px)}
+.kpis .lab{font-size:13px;color:var(--mute);line-height:1.35;margin-top:4px}
+.ctrl{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.chip{font:inherit;font-size:14px;border:1px solid var(--axis);background:var(--bg);color:var(--ink);padding:6px 12px;border-radius:999px;cursor:pointer;min-height:36px;display:inline-flex;align-items:center;gap:6px}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip i{width:10px;height:10px;border-radius:2px;display:inline-block}
+select{font:inherit;font-size:16px;padding:7px 10px;border:1px solid var(--axis);border-radius:6px;background:var(--bg);color:var(--ink);max-width:100%}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:10px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.rows{display:grid;gap:5px;margin-top:16px}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) minmax(0,10.5em);gap:10px;align-items:center;font-size:14px;cursor:default}
+.row .tr{height:18px;position:relative;border-left:1px solid var(--axis)}
+.row .b{position:absolute;top:2px;bottom:2px;left:0;border-radius:0 4px 4px 0;min-width:3px}
+.row .b.rg{opacity:.45}
+.row .b.mid{width:3px;border-radius:2px;opacity:1}
+.row .v{font-variant-numeric:tabular-nums;line-height:1.2}
+.row .v small{display:block;color:var(--mute);font-size:12px}
+.row:hover .nm{text-decoration:underline}
+.none{margin-top:12px;font-size:13px;color:var(--mute)}
+.scroll{overflow-x:auto;border:1px solid var(--rule)}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+thead th{position:sticky;top:0;background:var(--bg);font-weight:700;white-space:nowrap;z-index:1}
+td:first-child,th:first-child{position:sticky;left:0;background:var(--bg);z-index:2;min-width:9.5em;font-weight:500}
+td.c{cursor:default;min-width:7.5em}
+td.c small{display:block;color:var(--mute);font-size:11px}
+td.na{color:var(--axis)}
+td.h{text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.mk td{background:var(--soft)}
+tr.mk td:first-child{background:var(--soft)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.dots{display:grid;gap:4px;margin-top:14px}
+.drow{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) max-content;gap:10px;align-items:center;font-size:14px}
+.dtr{position:relative;height:22px;border-bottom:1px solid var(--rule)}
+.dtr b{position:absolute;top:5px;width:12px;height:12px;border-radius:50%;margin-left:-6px;border:2px solid var(--bg)}
+.dtr b.gd{background:var(--bg)!important;border:2.5px solid var(--ink)}
+.dscale{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) max-content;gap:10px;font-size:12px;color:var(--mute)}
+.dscale div:nth-child(2){position:relative;height:16px}
+.dscale span{position:absolute;transform:translateX(-50%)}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.card{border-top:2px solid var(--ink);padding-top:12px;margin-top:14px}
+.cgrid{display:grid;gap:4px 24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));margin-top:10px}
+.cgrid div{border-top:1px solid var(--rule);padding:7px 0;font-size:14px;display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:10px}
+.cgrid div span:first-child{color:var(--mute)}
+.cgrid small{color:var(--mute);font-size:12px}
+.two{display:grid;gap:32px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.stat{display:grid;gap:0}
+.stat div{border-top:1px solid var(--rule);padding:8px 0;font-size:14px;display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:12px}
+#tip{position:fixed;z-index:50;max-width:320px;background:var(--ink);color:var(--bg);padding:9px 11px;border-radius:6px;font-size:13px;line-height:1.4;pointer-events:none}
+#tip b{display:block;font-size:14px}
+#tip a{color:inherit}
+.err{background:var(--soft);padding:14px;border-left:3px solid var(--g2)}
+@media(max-width:600px){.row,.drow,.dscale{grid-template-columns:minmax(0,7.5em) minmax(0,1fr) minmax(0,7em);font-size:13px}.cgrid div,.stat div{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.row .b{transition:width .35s ease}}
+</style>
+
+<section class="band">
+ <div class="wrap">
+  <p class="small" id="asof">Báo cáo so sánh doanh nghiệp</p>
+  <h1 id="h1">So sánh các công ty công nghệ tại Việt Nam trên mọi tiêu chí</h1>
+  <p style="margin-top:14px;font-size:17px">Mọi công ty được đặt ngang hàng: quy mô, tăng trưởng, vốn, khách hàng, lương theo từng cấp bậc, phúc lợi, bảo hiểm và đánh giá của nhân viên. Mỗi con số có ngày, nguồn và nhãn độ tin cậy; rê chuột hoặc chạm vào số để xem.</p>
+  <div class="kpis" id="kpis"></div>
+ </div>
+</section>
+
+<section class="band rule" id="rank">
+ <div class="wrap">
+  <h2 id="rankTitle">Xếp hạng theo tiêu chí</h2>
+  <p class="mute" id="rankSub">Chọn nhóm tiêu chí và tiêu chí; lọc theo nhóm công ty.</p>
+  <div class="ctrl" id="catChips"></div>
+  <div class="ctrl" style="align-items:center"><label for="critSel" class="small" style="margin-right:4px">Tiêu chí</label><select id="critSel"></select></div>
+  <div class="ctrl" id="grpChips"></div>
+  <div class="rows" id="rankRows"></div>
+  <div class="none" id="rankNone"></div>
+ </div>
+</section>
+
+<section class="band rule" id="luong">
+ <div class="wrap">
+  <h2>Lương theo cấp bậc</h2>
+  <p class="mute">Triệu đồng/tháng, gross. Màu đậm hơn là mức cao hơn. Hai dòng đầu là mặt bằng thị trường. Nhiều số là tổng thu nhập (gồm thưởng, cổ phiếu) hoặc mẫu tự khai nhỏ; xem ghi chú từng ô.</p>
+  <div class="ctrl" style="align-items:center"><label for="salSort" class="small">Sắp xếp theo</label><select id="salSort"></select></div>
+  <div class="scroll" style="margin-top:12px"><table id="salT"></table></div>
+ </div>
+</section>
+
+<section class="band rule" id="phucloi">
+ <div class="wrap">
+  <h2>Phúc lợi và bảo hiểm</h2>
+  <p class="mute">Lương tháng 13, thưởng, cổ phiếu, bảo hiểm sức khỏe cao cấp, bảo hiểm cho người thân, BHXH trên lương thực, ngày phép, làm việc linh hoạt.</p>
+  <div class="scroll" style="margin-top:12px"><table id="benT"></table></div>
+ </div>
+</section>
+
+<section class="band rule" id="danhgia">
+ <div class="wrap">
+  <h2>Đánh giá của nhân viên</h2>
+  <p class="mute">Điểm trên thang 5. Chấm đặc: ITviec; chấm rỗng: Glassdoor. Số trong ngoặc là số review ITviec; dưới 30 review nên đọc thận trọng.</p>
+  <div class="dscale" id="dscale"></div>
+  <div class="dots" id="dots"></div>
+ </div>
+</section>
+
+<section class="band rule" id="bang">
+ <div class="wrap">
+  <h2>Bảng đầy đủ: mọi công ty, mọi tiêu chí</h2>
+  <p class="mute">Chọn nhóm tiêu chí. Ô trống là chưa tìm thấy hoặc chưa công bố.</p>
+  <div class="tabs" id="tabs"></div>
+  <div class="scroll"><table id="fullT"></table></div>
+ </div>
+</section>
+
+<section class="band rule" id="tracuu">
+ <div class="wrap">
+  <h2>Tra cứu từng công ty</h2>
+  <div class="ctrl" style="align-items:center"><label for="coSel" class="small">Công ty</label><select id="coSel"></select></div>
+  <div class="card" id="coCard"></div>
+ </div>
+</section>
+
+<section class="band rule" id="thitruong">
+ <div class="wrap two">
+  <div>
+   <h2>Mặt bằng lương thị trường</h2>
+   <p class="mute">Triệu đồng/tháng, gross. Khảo sát ITviec là mức giữa thị trường; dải của các hãng tuyển dụng quốc tế (Adecco, Robert Walters) gần với khối công ty đa quốc gia.</p>
+   <div class="scroll"><table id="mkT"></table></div>
+   <div id="mkNotes" class="small" style="margin-top:10px"></div>
+  </div>
+  <div>
+   <h2>Bảo hiểm, lương tối thiểu, thuế</h2>
+   <div class="stat" id="statu"></div>
+  </div>
+ </div>
+</section>
+
+<section class="band rule" id="loai">
+ <div class="wrap">
+  <h2>Đã xem xét nhưng không đưa vào</h2>
+  <p class="mute" id="exSub">Tiêu chí đưa vào danh sách: tập đoàn công nghệ toàn cầu có pháp nhân/văn phòng tại Việt Nam; hoặc khoảng 500 nhân sự công nghệ trở lên tại Việt Nam; hoặc công ty công nghệ Việt có doanh thu khoảng 1.000 tỷ đồng trở lên hay định giá khoảng 100 triệu USD trở lên. Ngân hàng, bán lẻ và nhà máy sản xuất điện tử không thuộc phạm vi.</p>
+  <div class="scroll"><table id="exT"></table></div>
+ </div>
+</section>
+
+<section class="band rule">
+ <div class="wrap">
+  <h3>Nhãn độ tin cậy</h3>
+  <div class="legend" id="labs"></div>
+  <p class="small" style="margin-top:14px" id="fx"></p>
+  <p class="small">Nguồn: bộ ghi chú nghiên cứu và báo cáo "Công ty IT Việt Nam 2026". Nhiều trang (ITviec, Glassdoor, Levels.fyi, các trang tra cứu doanh nghiệp) chặn truy cập tự động, nên một phần số liệu chỉ đọc được qua đoạn trích tìm kiếm và được gắn nhãn tương ứng. Vốn điều lệ cần đối chiếu trên dangkykinhdoanh.gov.vn.</p>
+ </div>
+</section>
+<div id="tip" hidden></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=n=>Number(n).toLocaleString('vi-VN',{maximumFractionDigits:1});
+const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'';
+const GC=['--g1','--g2','--g3','--g4','--g5','--g6','--g7','--g8'];
+let D,CO={},GR={},CR={},col={},cells={};
+const st={cat:'Quy mô',crit:'headcount',groups:new Set(),tab:'Quy mô',sal:'sal_senior'};
+const val=(c,k)=>D.values?.[c]?.[k];
+const has=x=>x&&(x.v!=null||x.lo!=null||(x.t&&!/không tìm thấy/i.test(x.t)));
+const reg=(key,cell,co,cr)=>{cells[key]={cell,co,cr};return key};
+const tipHtml=k=>{const o=cells[k];if(!o)return '';const c=o.cell,lab=D.labels?.[c.lab]||c.lab||'';
+ return `<b>${esc(o.co)} · ${esc(o.cr)}</b>${esc(c.t||(c.v!=null?num(c.v):''))}${c.d?' · '+esc(c.d):''}${lab?'<br>Nhãn: '+esc(lab):''}${c.note?'<br>'+esc(c.note):''}${safeUrl(c.src)?'<br>Nguồn: '+esc(new URL(c.src).hostname):''}`};
+const tip=$('tip');
+const showTip=(el,x,y)=>{const h=tipHtml(el.dataset.k);if(!h)return;tip.innerHTML=h;tip.hidden=false;const r=tip.getBoundingClientRect();
+ let L=x+14,T=y+14;if(L+r.width>innerWidth-8)L=Math.max(8,x-r.width-14);if(T+r.height>innerHeight-8)T=Math.max(8,y-r.height-14);tip.style.left=L+'px';tip.style.top=T+'px'};
+document.addEventListener('mouseover',e=>{const el=e.target.closest('[data-k]');if(el)showTip(el,e.clientX,e.clientY);else tip.hidden=true});
+document.addEventListener('mousemove',e=>{const el=e.target.closest('[data-k]');if(el&&!tip.hidden)showTip(el,e.clientX,e.clientY)});
+document.addEventListener('focusin',e=>{const el=e.target.closest('[data-k]');if(el){const r=el.getBoundingClientRect();showTip(el,r.left,r.bottom)}});
+document.addEventListener('click',e=>{const el=e.target.closest('[data-k]');if(el&&!e.target.closest('a')){const r=el.getBoundingClientRect();showTip(el,r.left,r.bottom)}else if(!el)tip.hidden=true});
+const link=(c,inner)=>safeUrl(c.src)?`<a href="${esc(c.src)}" target="_blank" rel="noopener">${inner}</a>`:inner;
+const visible=()=>D.companies.filter(c=>!st.groups.size||st.groups.has(c.group));
+const sw=g=>`<i style="background:var(${col[g]})"></i>`;
+
+function kpis(){
+ const best=(k,filt)=>{let b=null;D.companies.forEach(c=>{const x=val(c.id,k);if(x&&x.v!=null&&(!filt||filt(c.id))&&(!b||x.v>b.x.v))b={c,x}});return b};
+ const nCells=Object.values(D.values).reduce((a,o)=>a+Object.keys(o).length,0);
+ const items=[[D.companies.length+' công ty',D.criteria.length+' tiêu chí, '+num(nCells)+' ô số liệu có nguồn']];
+ const hc=best('headcount');if(hc)items.push([hc.x.t||num(hc.x.v),'nhân sự tại VN lớn nhất: '+hc.c.name]);
+ const it=best('rev_itviec',id=>(val(id,'rev_itviec_n')?.v||0)>=30);if(it)items.push([(it.x.t||num(it.x.v))+'/5','ITviec cao nhất (≥30 review): '+it.c.name]);
+ const sl=best('sal_senior');if(sl)items.push([sl.x.t||num(sl.x.v),'lương Senior cao nhất (triệu/tháng): '+sl.c.name]);
+ const nr=best('rev_itviec_n');if(nr)items.push([num(nr.x.v),'review ITviec nhiều nhất: '+nr.c.name]);
+ $('kpis').innerHTML=items.map(i=>`<div><div class="big">${esc(i[0])}</div><div class="lab">${esc(i[1])}</div></div>`).join('');
+}
+
+function rankControls(){
+ $('catChips').innerHTML=D.categories.map(c=>`<button class="chip" aria-pressed="${c===st.cat}" data-cat="${esc(c)}">${esc(c)}</button>`).join('');
+ const cr=D.criteria.filter(c=>c.cat===st.cat&&c.numeric);
+ if(!cr.find(c=>c.id===st.crit))st.crit=cr[0]?.id;
+ $('critSel').innerHTML=cr.map(c=>`<option value="${esc(c.id)}"${c.id===st.crit?' selected':''}>${esc(c.name)}${c.unit?' ('+esc(c.unit)+')':''}</option>`).join('')||'<option>Nhóm này chỉ có tiêu chí dạng chữ, xem bảng đầy đủ</option>';
+ $('grpChips').innerHTML=`<button class="chip" aria-pressed="${!st.groups.size}" data-g="">Tất cả</button>`+D.groups.map(g=>`<button class="chip" aria-pressed="${st.groups.has(g.id)}" data-g="${esc(g.id)}">${sw(g.id)}${esc(g.name)}</button>`).join('');
+}
+function rank(){
+ rankControls();
+ const c=CR[st.crit];
+ if(!c){$('rankRows').innerHTML='<p class="mute">Nhóm tiêu chí này chỉ có dữ liệu dạng chữ. Xem phần Bảng đầy đủ bên dưới.</p>';$('rankNone').textContent='';$('rankTitle').textContent='Xếp hạng theo tiêu chí';return}
+ const cos=visible();
+ const rows=cos.map(co=>({co,x:val(co.id,c.id)})).filter(r=>r.x&&(r.x.v!=null||r.x.hi!=null));
+ const miss=cos.filter(co=>!rows.find(r=>r.co.id===co.id));
+ const key=r=>r.x.v??r.x.hi;
+ rows.sort((a,b)=>c.higher===false?key(a)-key(b):key(b)-key(a));
+ let max=Math.max(...rows.map(r=>Math.max(r.x.hi??0,r.x.v??0)),1);
+ const capped=c.id==='growth'&&max>200;if(capped)max=200;
+ const min=c.id==='founded_vn'?Math.min(...rows.map(r=>r.x.v))-2:0;
+ const pos=rows.map(r=>r.x.lo??r.x.v).filter(v=>v>0),pmin=Math.min(...pos);
+ const logS=c.id!=='founded_vn'&&c.id!=='growth'&&pos.length>2&&max/pmin>60;
+ const lmin=logS?Math.log10(pmin)-.3:0,lmax=logS?Math.log10(max):0;
+ const sc=v=>logS?(v>0?Math.max(.5,(Math.log10(v)-lmin)/(lmax-lmin)*100):0):Math.max(0,(v-min)/(max-min)*100);
+ $('rankTitle').textContent=c.name+(c.unit?' ('+c.unit+')':'');
+ $('rankSub').textContent=rows.length+' công ty có số liệu, xếp '+(c.higher===false?'tăng dần':'giảm dần')+'. Thanh nhạt là khoảng; vạch đậm là điểm giữa.'+(logS?' Chênh lệch giữa các công ty rất lớn nên chiều dài thanh theo thang log (mỗi bậc gấp 10 lần).':'')+(capped?' Thang cắt ở 200%; thanh chạm mép là vượt mức này. Mỗi công ty đo một chỉ số khác nhau, xem ghi chú.':'');
+ $('rankRows').innerHTML=rows.map(r=>{const k=reg(r.co.id+'|'+c.id,r.x,r.co.name,c.name),g=`var(${col[r.co.group]})`;
+  const bar=r.x.lo!=null&&r.x.hi!=null?`<div class="b rg" style="left:${sc(r.x.lo)}%;width:${Math.max(.5,sc(r.x.hi)-sc(r.x.lo))}%;background:${g}"></div>${r.x.v!=null?`<div class="b mid" style="left:calc(${sc(r.x.v)}% - 1px);background:${g}"></div>`:''}`:`<div class="b" style="width:${sc(r.x.v)}%;background:${g}"></div>`;
+  return `<div class="row" data-k="${esc(k)}" tabindex="0"><div class="nm">${esc(r.co.name)}</div><div class="tr">${bar}</div><div class="v">${link(r.x,esc(r.x.t||num(r.x.v)))}<small>${esc(r.x.d||'')}</small></div></div>`}).join('')||'<p class="mute">Không có công ty nào trong bộ lọc có số liệu này.</p>';
+ $('rankNone').textContent=miss.length?'Không tìm thấy số liệu: '+miss.map(m=>m.name).join(', '):'';
+}
+
+const SAL=['sal_intern','sal_fresher','sal_junior','sal_mid','sal_senior','sal_lead','sal_manager','sal_director','sal_median'];
+function heat(x,max){if(!x||x.v==null&&x.hi==null)return '';const v=x.v??x.hi;const p=Math.round(12+Math.min(1,Math.sqrt(v/max))*70);return `background:color-mix(in oklab,var(--seq) ${p}%,var(--bg));color:${p>50?'#fff':'var(--ink)'}`}
+function salary(){
+ const cr=SAL.filter(k=>CR[k]);
+ $('salSort').innerHTML=cr.map(k=>`<option value="${k}"${k===st.sal?' selected':''}>${esc(CR[k].name)}</option>`).join('');
+ const all=[];D.companies.forEach(c=>cr.forEach(k=>{const x=val(c.id,k);if(x&&(x.v??x.hi)!=null)all.push(x.v??x.hi)}));
+ const max=Math.max(...all,1);
+ const cos=visible().slice().sort((a,b)=>{const A=val(a.id,st.sal),B=val(b.id,st.sal);return ((B?.v??B?.hi)??-1)-((A?.v??A?.hi)??-1)});
+ const rankMap={sal_intern:'Intern',sal_fresher:'Fresher',sal_junior:'Junior',sal_mid:'Mid',sal_senior:'Senior',sal_lead:'Lead',sal_manager:'Manager',sal_director:'Director'};
+ const mk=(D.market?.salary||[]);
+ const mrow=(lbl,src)=>`<tr class="mk"><td>${lbl}</td>${cr.map(k=>{const m=mk.find(r=>r.rank===rankMap[k]);const x=m?.[src];if(!x||(!x.t&&x.v==null))return '<td class="h na">–</td>';const kk=reg('mk|'+src+'|'+k,x,lbl,CR[k].name);return `<td class="h" data-k="${kk}" style="${heat(x,max)}">${esc(x.t||num(x.v))}</td>`}).join('')}</tr>`;
+ $('salT').innerHTML=`<thead><tr><th>Công ty</th>${cr.map(k=>`<th class="h">${esc(CR[k].name.replace(/^Lương\s*/i,''))}</th>`).join('')}</tr></thead><tbody>${mrow('Thị trường (ITviec)','itviec')}${mrow('Thị trường (hãng quốc tế)','intl')}${cos.map(c=>`<tr><td><span class="dot" style="background:var(${col[c.group]})"></span>${esc(c.name)}</td>${cr.map(k=>{const x=val(c.id,k);if(!has(x))return '<td class="h na">–</td>';const kk=reg(c.id+'|'+k,x,c.name,CR[k].name);return `<td class="h" data-k="${kk}" tabindex="0" style="${heat(x,max)}">${esc(x.t||num(x.v))}</td>`}).join('')}</tr>`).join('')}</tbody>`;
+}
+function matrix(el,keys,cos){
+ $(el).innerHTML=`<thead><tr><th>Công ty</th>${keys.map(k=>`<th>${esc(CR[k].name)}${CR[k].unit&&CR[k].numeric?'<br><span class="small">'+esc(CR[k].unit)+'</span>':''}</th>`).join('')}</tr></thead><tbody>${cos.map(c=>`<tr><td><span class="dot" style="background:var(${col[c.group]})"></span>${esc(c.name)}</td>${keys.map(k=>{const x=val(c.id,k);if(!has(x))return '<td class="c na">–</td>';const kk=reg(c.id+'|'+k,x,c.name,CR[k].name);return `<td class="c" data-k="${kk}" tabindex="0">${link(x,esc(x.t||num(x.v)))}<small>${esc(x.d||'')}</small></td>`}).join('')}</tr>`).join('')}</tbody>`;
+}
+function benefits(){matrix('benT',D.criteria.filter(c=>c.cat==='Phúc lợi').map(c=>c.id),visible())}
+function full(){
+ $('tabs').innerHTML=D.categories.map(c=>`<button class="chip" aria-pressed="${c===st.tab}" data-tab="${esc(c)}">${esc(c)}</button>`).join('');
+ matrix('fullT',D.criteria.filter(c=>c.cat===st.tab).map(c=>c.id),visible());
+}
+function reviews(){
+ const lo=2.5,hi=5,x=v=>((v-lo)/(hi-lo)*100);
+ $('dscale').innerHTML=`<div></div><div>${[2.5,3,3.5,4,4.5,5].map(t=>`<span style="left:${x(t)}%">${num(t)}</span>`).join('')}</div><div></div>`;
+ const rows=visible().map(c=>({c,i:val(c.id,'rev_itviec'),g:val(c.id,'rev_glassdoor'),n:val(c.id,'rev_itviec_n')})).filter(r=>r.i?.v!=null||r.g?.v!=null);
+ rows.sort((a,b)=>((b.i?.v??b.g?.v)-(a.i?.v??a.g?.v)));
+ $('dots').innerHTML=rows.map(r=>{const gcol=`var(${col[r.c.group]})`;
+  const di=r.i?.v!=null?`<b data-k="${reg(r.c.id+'|rev_itviec',r.i,r.c.name,'Điểm ITviec')}" style="left:${x(Math.max(lo,r.i.v))}%;background:${gcol}"></b>`:'';
+  const dg=r.g?.v!=null?`<b class="gd" data-k="${reg(r.c.id+'|rev_glassdoor',r.g,r.c.name,'Điểm Glassdoor')}" style="left:${x(Math.max(lo,r.g.v))}%"></b>`:'';
+  return `<div class="drow"><div>${esc(r.c.name)}</div><div class="dtr">${dg}${di}</div><div class="small" style="font-variant-numeric:tabular-nums">${r.i?.v!=null?num(r.i.v):'–'}${r.n?.v!=null?' ('+num(r.n.v)+')':''} · ${r.g?.v!=null?num(r.g.v):'–'}</div></div>`}).join('')||'<p class="mute">Không có dữ liệu đánh giá trong bộ lọc.</p>';
+}
+function company(){
+ const id=$('coSel').value||D.companies[0].id,c=CO[id];
+ $('coCard').innerHTML=`<h2 style="font-size:32px">${esc(c.name)}</h2><p class="mute"><span class="dot" style="background:var(${col[c.group]})"></span>${esc(GR[c.group]?.name||'')}${c.founded?' · vào Việt Nam '+esc(c.founded):''}</p><p>${esc(c.desc||'')}</p>${c.entity?`<p class="small">${esc(c.entity)}</p>`:''}`+
+ D.categories.map(cat=>{const ks=D.criteria.filter(k=>k.cat===cat);return `<h3 style="margin-top:18px">${esc(cat)}</h3><div class="cgrid">${ks.map(k=>{const x=val(id,k.id);return `<div><span>${esc(k.name)}</span><span>${has(x)?`<span data-k="${reg(id+'|'+k.id,x,c.name,k.name)}" tabindex="0">${link(x,esc(x.t||num(x.v)))}</span> <small>${esc(x.d||'')}${x.lab?' · '+esc(x.lab):''}</small>${x.note?`<br><small>${esc(x.note)}</small>`:''}`:'<small>Không tìm thấy</small>'}</span></div>`}).join('')}</div>`}).join('');
+}
+function excluded(){const ex=D.excluded||[];if(!ex.length){$('loai').hidden=true;return}
+ $('exT').innerHTML=`<thead><tr><th>Công ty</th><th>Lý do</th></tr></thead><tbody>${ex.map(e=>`<tr><td>${esc(e.name)}</td><td>${/^https?:/.test(e.src||'')?`<a href="${esc(e.src)}" target="_blank" rel="noopener">${esc(e.reason)}</a>`:esc(e.reason)}</td></tr>`).join('')}</tbody>`}
+function market(){
+ const m=D.market||{};
+ $('mkT').innerHTML=`<thead><tr><th>Cấp bậc</th><th>ITviec</th><th>Hãng quốc tế</th></tr></thead><tbody>${(m.salary||[]).map(r=>`<tr><td>${esc(r.rank)}</td>${['itviec','intl'].map(s=>{const x=r[s];if(!x||(!x.t&&x.v==null))return '<td class="c na">–</td>';return `<td class="c" data-k="${reg('mkt|'+r.rank+'|'+s,x,'Thị trường '+r.rank,s==='itviec'?'ITviec':'Hãng quốc tế')}">${link(x,esc(x.t||num(x.v)))}<small>${esc(x.d||'')}</small></td>`}).join('')}</tr>`).join('')}</tbody>`;
+ $('mkNotes').innerHTML=(m.notes||[]).map(n=>`<p>${esc(n)}</p>`).join('');
+ $('statu').innerHTML=(m.statutory||[]).map((s,i)=>`<div><span class="mute">${esc(s.label)}</span><span data-k="${reg('st|'+i,s,'Quy định',s.label)}">${link(s,esc(s.t))}${s.d?` <small class="small">${esc(s.d)}</small>`:''}</span></div>`).join('');
+}
+function renderAll(){rank();salary();benefits();reviews();full()}
+
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button.chip');if(!b)return;
+ if(b.dataset.cat){st.cat=b.dataset.cat;rank()}
+ else if(b.dataset.tab){st.tab=b.dataset.tab;full()}
+ else if('g' in b.dataset){const g=b.dataset.g;if(!g)st.groups.clear();else st.groups.has(g)?st.groups.delete(g):st.groups.add(g);renderAll()}
+});
+$('critSel').addEventListener('change',e=>{st.crit=e.target.value;rank()});
+$('salSort').addEventListener('change',e=>{st.sal=e.target.value;salary()});
+$('coSel').addEventListener('change',company);
+
+fetch('data.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+ D=d;D.groups.forEach((g,i)=>{GR[g.id]=g;col[g.id]=GC[i%GC.length]});D.companies.forEach(c=>CO[c.id]=c);D.criteria.forEach(c=>CR[c.id]=c);
+ $('asof').textContent='Số liệu đến '+(D.asOf||'')+' · '+D.companies.length+' công ty · '+D.criteria.length+' tiêu chí';
+ $('h1').textContent='So sánh '+D.companies.length+' công ty công nghệ tại Việt Nam trên '+D.criteria.length+' tiêu chí';
+ $('coSel').innerHTML=D.groups.map(g=>`<optgroup label="${esc(g.name)}">${D.companies.filter(c=>c.group===g.id).map(c=>`<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('')}</optgroup>`).join('');
+ $('labs').innerHTML=Object.entries(D.labels||{}).map(([k,v])=>`<span><b>${esc(k)}</b> ${esc(v)}</span>`).join('');
+ $('fx').textContent=D.fx?('Quy đổi: '+D.fx):'';
+ kpis();renderAll();company();market();excluded();
+}).catch(err=>{$('rankRows').innerHTML=`<div class="err">Không tải được dữ liệu so sánh (${esc(err.message)}). Hãy tải lại trang.</div>`});
+}
+</script>
+
+</body></html>
