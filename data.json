@@ -1,5 +1,5 @@
 {
- "asOf": "30/11/2026",
+ "asOf": "01/12/2026",
  "fx": "1 USD ≈ 25.790 đồng (giá bán Vietcombank 10/11/2026; tỷ giá trung tâm NHNN 25.600)",
  "labels": {
   "KT": "Kiểm toán/hồ sơ pháp lý",
@@ -474,6 +474,22 @@
    "founded": ""
   },
   {
+   "id": "tymex",
+   "name": "GoTymeX (TymeX – Tyme Group)",
+   "group": "captive",
+   "desc": "Trung tâm công nghệ & phát triển sản phẩm của Tyme Group tại TP.HCM và Hà Nội, xây nền tảng ngân hàng số cho TymeBank (Nam Phi), GoTyme Bank (Philippines) và các mảng cho vay MSME.",
+   "entity": "Công ty TNHH Kỹ Thuật Số Tyme (Tyme Digital Co., Ltd; MSDN 0314129318)",
+   "founded": "2016"
+  },
+  {
+   "id": "sparx",
+   "name": "Sparx* – a Virtuos Studio",
+   "group": "captive",
+   "desc": "Studio game art, cinematics và animation của Virtuos (Singapore) tại TP.HCM, sản xuất cho các tựa game AAA và phim/TV Hollywood.",
+   "entity": "",
+   "founded": "1995 (thương hiệu); thuộc Virtuos từ 2011"
+  },
+  {
    "id": "momo",
    "name": "MoMo",
    "group": "platform",
@@ -575,7 +591,7 @@
    "group": "platform",
    "desc": "Hạ tầng chuyển mạch, bù trừ thanh toán quốc gia (NAPAS247, VietQR, thẻ nội địa, Tap & Pay); NHNN nắm ~49% vốn.",
    "entity": "Công ty CP Thanh toán Quốc gia Việt Nam (NAPAS)",
-   "founded": ""
+   "founded": "2004"
   },
   {
    "id": "payoo",
@@ -624,6 +640,14 @@
    "desc": "Nhà phát hành game liên kết Sea Group: Liên Quân Mobile, Free Fire, FC Online, vận hành giải esports tại VN.",
    "entity": "Công ty CP Giải trí và Thể thao Điện tử Việt Nam (tiền thân CTCP Garena Việt Nam)",
    "founded": "2009"
+  },
+  {
+   "id": "onemount",
+   "name": "One Mount Group",
+   "group": "platform",
+   "desc": "Tập đoàn công nghệ trong hệ sinh thái Techcombank/Masterise: OneHousing (proptech), One Mount Distribution/VinShop (B2B tạp hóa), One Mount Consumer/OneU (ví, loyalty).",
+   "entity": "Công ty Cổ phần One Mount Group",
+   "founded": "2019"
   },
   {
    "id": "fptsoftware",
@@ -722,6 +746,62 @@
    "founded": "2006"
   },
   {
+   "id": "misa",
+   "name": "MISA",
+   "group": "vncorp",
+   "desc": "Tập đoàn phần mềm kế toán – quản trị doanh nghiệp, hóa đơn điện tử, tài chính công và AI (MISA AMIS, FinGov, eShop, Lending).",
+   "entity": "Công ty Cổ phần MISA",
+   "founded": "1994"
+  },
+  {
+   "id": "hpt",
+   "name": "HPT Vietnam",
+   "group": "vncorp",
+   "desc": "Tích hợp hệ thống, dịch vụ CNTT, an ninh mạng (HSOC/MSSP) và phần mềm cho doanh nghiệp, tổ chức; niêm yết UPCoM (HPT).",
+   "entity": "Công ty Cổ phần Dịch vụ Công nghệ Tin học HPT (UPCoM: HPT)",
+   "founded": "1994"
+  },
+  {
+   "id": "hipt",
+   "name": "HIPT Group",
+   "group": "vncorp",
+   "desc": "Tập đoàn tích hợp hệ thống và giải pháp CNTT; 07/2025 xin hủy tư cách đại chúng, rút khỏi UPCoM (HIG).",
+   "entity": "CTCP Tập đoàn HIPT (UPCoM: HIG)",
+   "founded": ""
+  },
+  {
+   "id": "etc",
+   "name": "ETC (Hệ thống Công nghệ ETC)",
+   "group": "vncorp",
+   "desc": "Tích hợp hệ thống, hạ tầng trung tâm dữ liệu, bảo mật và phần mềm cho khối Chính phủ, ngân hàng, doanh nghiệp lớn; >20 năm hoạt động.",
+   "entity": "Công ty Cổ phần Hệ thống Công nghệ ETC",
+   "founded": ""
+  },
+  {
+   "id": "vietnamobile",
+   "name": "Vietnamobile",
+   "group": "vncorp",
+   "desc": "Nhà mạng di động tư nhân duy nhất tại VN, thuộc hệ sinh thái Hanoi Telecom; cổ đông lớn Hanoi Telecom và Hutchison Asia Telecom.",
+   "entity": "Vietnamobile Joint Stock Company",
+   "founded": "2009"
+  },
+  {
+   "id": "cmctelecom",
+   "name": "CMC Telecom (công ty con của CMC)",
+   "group": "vncorp",
+   "desc": "Công ty con của Tập đoàn CMC phụ trách mảng Hạ tầng số: internet doanh nghiệp, trung tâm dữ liệu, cloud.",
+   "entity": "Công ty Cổ phần Hạ tầng Viễn thông CMC",
+   "founded": ""
+  },
+  {
+   "id": "fptsmartcloud",
+   "name": "FPT Smart Cloud (công ty con của FPT)",
+   "group": "vncorp",
+   "desc": "Công ty con Tập đoàn FPT cung cấp FPT Cloud, nền tảng FPT.AI và FPT AI Factory (hạ tầng GPU) tại VN và Nhật Bản.",
+   "entity": "",
+   "founded": ""
+  },
+  {
    "id": "netcompany",
    "name": "Netcompany Vietnam",
    "group": "services",
@@ -794,36 +874,12 @@
    "founded": "2019"
   },
   {
-   "id": "gft",
-   "name": "GFT Technologies Vietnam",
-   "group": "services",
-   "desc": "Chi nhánh của GFT Technologies (Đức, niêm yết) tại Hà Nội và TP.HCM, phát triển phần mềm cho ngân hàng, bảo hiểm toàn cầu.",
-   "entity": "GFT Technologies Vietnam Limited",
-   "founded": ""
-  },
-  {
-   "id": "runsystem",
-   "name": "GMO-Z.com RUNSYSTEM",
-   "group": "services",
-   "desc": "Công ty phần mềm thuộc GMO Internet Group (Nhật), làm xuất khẩu phần mềm sang Nhật và giải pháp chuyển đổi số (OCR, CRM, API) cho ngân hàng, bảo hiểm tại VN.",
-   "entity": "GMO-Z.com RUNSYSTEM JSC",
-   "founded": ""
-  },
-  {
    "id": "thoughtworks",
    "name": "Thoughtworks Vietnam",
    "group": "services",
    "desc": "Văn phòng TP.HCM (mở 2022) của hãng tư vấn công nghệ Thoughtworks (Mỹ), cung cấp phát triển phần mềm, dữ liệu/AI cho khách hàng quốc tế.",
    "entity": "",
    "founded": "2022"
-  },
-  {
-   "id": "zuhlke",
-   "name": "Zühlke Vietnam",
-   "group": "services",
-   "desc": "Văn phòng TP.HCM (mở 2021) của hãng kỹ thuật & tư vấn công nghệ Zühlke (Thụy Sĩ), phát triển phần mềm, cloud, AI cho khách hàng quốc tế.",
-   "entity": "Zuehlke Engineering Vietnam LLC",
-   "founded": "2021"
   },
   {
    "id": "luvina",
@@ -856,6 +912,126 @@
    "desc": "Tập đoàn outsourcing phần mềm Hà Nội tập trung thị trường Nhật Bản, Hàn Quốc, Singapore; dịch vụ phát triển phần mềm, cloud, AI, ERP.",
    "entity": "Công ty Cổ phần VTI (VTI JSC, Hà Nội)",
    "founded": "2017"
+  },
+  {
+   "id": "dxc",
+   "name": "DXC Technology Vietnam",
+   "group": "services",
+   "desc": "Trung tâm giao hàng đổi mới toàn cầu (Global Innovation Delivery Center) của DXC tại TP.HCM: phát triển, hiện đại hóa ứng dụng, SAP, ServiceNow, AI cho khách hàng quốc tế và trong nước.",
+   "entity": "",
+   "founded": "1994 (suy từ '31 năm tại VN'); thương hiệu DXC từ 04/2017"
+  },
+  {
+   "id": "hcltech",
+   "name": "HCLTech Vietnam",
+   "group": "services",
+   "desc": "Trung tâm phát triển toàn cầu của HCLTech (Ấn Độ) tại Hà Nội và TP.HCM, phục vụ khách hàng châu Á – Thái Bình Dương và toàn cầu.",
+   "entity": "",
+   "founded": "2020"
+  },
+  {
+   "id": "nttdata",
+   "name": "NTT DATA Vietnam",
+   "group": "services",
+   "desc": "Công ty con của NTT DATA: phát triển offshore cho thị trường Nhật, hỗ trợ triển khai và vận hành hệ thống cho doanh nghiệp Nhật tại VN.",
+   "entity": "NTT DATA Vietnam Co., Ltd.",
+   "founded": "2007"
+  },
+  {
+   "id": "fujitsu",
+   "name": "Fujitsu Vietnam",
+   "group": "services",
+   "desc": "Công ty con 100% vốn Fujitsu: tích hợp hệ thống, hạ tầng CNTT và trung tâm phát triển phần mềm offshore cho thị trường Nhật.",
+   "entity": "Fujitsu Vietnam Ltd. (Công ty TNHH Fujitsu Việt Nam)",
+   "founded": "1999"
+  },
+  {
+   "id": "nec",
+   "name": "NEC Vietnam",
+   "group": "services",
+   "desc": "Công ty con của NEC: phát triển phần mềm offshore cho Nhật/APAC và tích hợp hệ thống cho chính phủ, doanh nghiệp VN.",
+   "entity": "NEC Vietnam Co., Ltd.",
+   "founded": "Đầu thập niên 1990 (VPĐD); pháp nhân 2006"
+  },
+  {
+   "id": "hitachids",
+   "name": "Hitachi Digital Services Vietnam (Global CyberSoft)",
+   "group": "services",
+   "desc": "Trung tâm giao hàng VN của Hitachi Digital Services, tiền thân Global CyberSoft; lớn thứ 2 toàn cầu sau Ấn Độ, mạnh về cloud, dữ liệu, IoT/OT (đường sắt, năng lượng, sản xuất).",
+   "entity": "Hitachi Digital Services Vietnam Co., Ltd (tiền thân Global CyberSoft (Vietnam) Co., Ltd → Hitachi Vantara Vietnam Co., Ltd)",
+   "founded": "2000"
+  },
+  {
+   "id": "evolable",
+   "name": "Evolable Asia",
+   "group": "services",
+   "desc": "Công ty phần mềm vốn Nhật tại TP.HCM (có Hà Nội, Đà Nẵng), phát triển offshore theo mô hình Lab/đội riêng cho khách hàng Nhật.",
+   "entity": "Evolable Asia Co., Ltd.",
+   "founded": "2012"
+  },
+  {
+   "id": "savvycom",
+   "name": "Savvycom",
+   "group": "services",
+   "desc": "Công ty phần mềm Việt (Hà Nội) gia công và phát triển sản phẩm cho khách hàng quốc tế, 7 văn phòng toàn cầu.",
+   "entity": "Savvycom (trụ sở Hà Nội)",
+   "founded": "2009"
+  },
+  {
+   "id": "axonactive",
+   "name": "Axon Active Vietnam",
+   "group": "services",
+   "desc": "Trung tâm phát triển phần mềm Agile của Axon Active (gốc Thụy Sĩ) tại TP.HCM, Đà Nẵng, Cần Thơ; khác với Axon Vietnam (Axon Enterprise).",
+   "entity": "Công ty TNHH Axon Active Việt Nam",
+   "founded": "2009"
+  },
+  {
+   "id": "ominext",
+   "name": "Ominext (OmiGroup)",
+   "group": "services",
+   "desc": "Công ty phần mềm y tế số Việt (Hà Nội) phát triển hệ thống cho bệnh viện, phòng khám, nhà thuốc chủ yếu tại Nhật Bản; thuộc OmiGroup.",
+   "entity": "Ominext JSC (công ty con OmiGroup)",
+   "founded": "2012"
+  },
+  {
+   "id": "vmo",
+   "name": "VMO Holdings (ALTEN Vietnam)",
+   "group": "services",
+   "desc": "Công ty gia công phần mềm Việt (Hà Nội) thị trường Nhật–APAC–Bắc Mỹ, nay thuộc tập đoàn kỹ thuật ALTEN (Pháp); CEO mới từ 15/06/2026.",
+   "entity": "VMO Holdings (công ty con ALTEN)",
+   "founded": "2012"
+  },
+  {
+   "id": "hblab",
+   "name": "HBLAB",
+   "group": "services",
+   "desc": "Công ty phần mềm Việt (Hà Nội) gia công chủ yếu cho khách hàng Nhật, mở rộng Hàn Quốc, Singapore; mạnh về AI, ERP, fintech.",
+   "entity": "Công ty Cổ phần HBLAB (HBLAB JSC)",
+   "founded": "2015"
+  },
+  {
+   "id": "cmcglobal",
+   "name": "CMC Global",
+   "group": "services",
+   "desc": "Công ty con xuất khẩu phần mềm của CMC Corporation (đã có trong danh sách – mục 'cmc'), phục vụ Nhật, APAC, Mỹ, châu Âu.",
+   "entity": "Công ty TNHH CMC Global (CMC Global Ltd.)",
+   "founded": "2017"
+  },
+  {
+   "id": "kaopiz",
+   "name": "Kaopiz",
+   "group": "services",
+   "desc": "Công ty phần mềm Việt (Hà Nội, Đà Nẵng) gia công và chuyển đổi số chủ yếu cho khách hàng Nhật, mở rộng Singapore.",
+   "entity": "Kaopiz Holdings., JSC (6 công ty con)",
+   "founded": "2014"
+  },
+  {
+   "id": "endava",
+   "name": "Endava Vietnam (ex-DEK Technologies)",
+   "group": "services",
+   "desc": "Trung tâm giao hàng của Endava (Anh) tại TP.HCM và Hà Nội, hình thành từ DEK Technologies (Úc) – mạnh về viễn thông/5G, nhúng.",
+   "entity": "Endava Vietnam (tiền thân DEK Vietnam Company Ltd)",
+   "founded": "2023"
   },
   {
    "id": "nvidia",
@@ -912,6 +1088,70 @@
    "desc": "Văn phòng bán hàng/triển khai ERP của SAP từ ~2010; SAP Labs Vietnam (TP.HCM, ra mắt 8/2025) phát triển giải pháp chuỗi cung ứng bền vững và AI cho sản phẩm SAP toàn cầu.",
    "entity": "SAP Vietnam; SAP Labs Vietnam (pháp nhân/MST không tìm thấy)",
    "founded": "2010"
+  },
+  {
+   "id": "oracle",
+   "name": "Oracle Vietnam",
+   "group": "global",
+   "desc": "Công ty con bán phần mềm doanh nghiệp và cloud (cơ sở dữ liệu, ERP, HCM, OCI) tại VN; trụ sở Lotte Center Hà Nội.",
+   "entity": "Công ty TNHH Oracle Việt Nam (Oracle Vietnam Pte Ltd); GCN 05/07/2010",
+   "founded": "1996"
+  },
+  {
+   "id": "ibm",
+   "name": "IBM Vietnam",
+   "group": "global",
+   "desc": "Công ty con IBM cung cấp phần mềm, hạ tầng, tư vấn và dịch vụ CNTT cho doanh nghiệp VN; VPĐD từ 1994.",
+   "entity": "Công ty TNHH IBM Việt Nam (MST 0105745761, Pacific Tower, 83B Lý Thường Kiệt, Hà Nội)",
+   "founded": "1994"
+  },
+  {
+   "id": "cisco",
+   "name": "Cisco Vietnam",
+   "group": "global",
+   "desc": "Văn phòng Cisco phụ trách VN–Lào–Campuchia: thiết bị mạng, bảo mật, Meraki cho nhà mạng và doanh nghiệp; có lab 5G Routed Optical Networking tại Hà Nội.",
+   "entity": "",
+   "founded": ""
+  },
+  {
+   "id": "dell",
+   "name": "Dell Technologies Vietnam",
+   "group": "global",
+   "desc": "Văn phòng kinh doanh PC, máy chủ, lưu trữ của Dell tại VN (TP.HCM, Hà Nội); VN là mắt xích đa dạng hóa chuỗi cung ứng của Dell.",
+   "entity": "",
+   "founded": ""
+  },
+  {
+   "id": "hp",
+   "name": "HP Inc. Vietnam",
+   "group": "global",
+   "desc": "Công ty con HP bán PC, máy in tại VN (~100 nhân sự); HP mở rộng chuỗi cung ứng/nhà máy tại VN với >40 nhà cung cấp.",
+   "entity": "Công ty TNHH Công nghệ HP Việt Nam (MST 0300539709, 29 Lê Duẩn, TP.HCM – theo tra cứu MST)",
+   "founded": "1995"
+  },
+  {
+   "id": "hpe",
+   "name": "HPE Vietnam (Hewlett Packard Enterprise)",
+   "group": "global",
+   "desc": "Mảng doanh nghiệp tách từ HP, ra mắt tại VN 12/2015: máy chủ, lưu trữ, mạng, hạ tầng hybrid cho doanh nghiệp.",
+   "entity": "",
+   "founded": "2015"
+  },
+  {
+   "id": "kyndryl",
+   "name": "Kyndryl Vietnam",
+   "group": "global",
+   "desc": "Dịch vụ hạ tầng CNTT (tách từ IBM) cho doanh nghiệp VN; văn phòng Hà Nội, hợp tác go-to-market với FPT.",
+   "entity": "Kyndryl Vietnam Company Limited (Hà Nội)",
+   "founded": "2021"
+  },
+  {
+   "id": "lenovo",
+   "name": "Lenovo Vietnam",
+   "group": "global",
+   "desc": "Văn phòng kinh doanh PC, máy chủ và Motorola tại TP.HCM (Q1) và Hà Nội; Lenovo ngỏ ý làm nhà máy linh kiện tại Bắc Giang.",
+   "entity": "",
+   "founded": ""
   },
   {
    "id": "vinfast",
@@ -994,6 +1234,14 @@
    "founded": "2018"
   },
   {
+   "id": "trustingsocial",
+   "name": "Trusting Social",
+   "group": "deep",
+   "desc": "Fintech AI: chấm điểm tín dụng thay thế, eKYC, cho vay số và nền tảng AI agent (Agent Foundry) cho ngân hàng, công ty tài chính, nhà mạng; văn phòng tại TP.HCM.",
+   "entity": "Trusting Social JSC (theo D&B; chưa tìm được MST); công ty mẹ Trust IQ Pte. Ltd. (Singapore)",
+   "founded": "2013"
+  },
+  {
    "id": "intel",
    "name": "Intel Products Vietnam",
    "group": "semi",
@@ -1046,8 +1294,80 @@
    "name": "Amkor Technology Vietnam",
    "group": "semi",
    "desc": "Nhà máy lắp ráp, đóng gói và kiểm thử chip (OSAT) của Amkor tại VN – sản xuất, không thiết kế chip; Amkor cam kết hiện diện sản xuất dài hạn tại VN.",
-   "entity": "Amkor Technology Vietnam (ATV)",
-   "founded": ""
+   "entity": "Công ty TNHH Amkor Technology Việt Nam (KCN Yên Phong II-C, Bắc Ninh)",
+   "founded": "2023"
+  },
+  {
+   "id": "huawei",
+   "name": "Huawei Technologies Vietnam",
+   "group": "semi",
+   "desc": "Cung cấp thiết bị viễn thông, 5G, giải pháp ICT cho các nhà mạng và doanh nghiệp VN; văn phòng Hà Nội, TP.HCM, Trung tâm sáng tạo CSIC (2016).",
+   "entity": "Công ty TNHH Công nghệ Huawei Việt Nam (lập 2008)",
+   "founded": "1998"
+  },
+  {
+   "id": "zte",
+   "name": "ZTE Vietnam",
+   "group": "semi",
+   "desc": "Pháp nhân ZTE tại Hà Nội cung cấp thiết bị viễn thông (anten 5G…) cho nhà mạng VN.",
+   "entity": "Công ty TNHH ZTE HK (Việt Nam) – ZTE HK (Vietnam) Co., Ltd (Leadvisor Tower, 643 Phạm Văn Đồng, Hà Nội)",
+   "founded": "2016"
+  },
+  {
+   "id": "infineon",
+   "name": "Infineon Technologies Vietnam",
+   "group": "semi",
+   "desc": "Trung tâm phát triển chip (Hà Nội, 2023) và văn phòng R&D, bán hàng TP.HCM của Infineon; tập trung vi điều khiển ô tô, Ethernet ô tô, kiểm chứng SoC.",
+   "entity": "Infineon Technologies Việt Nam (công ty con của Infineon Technologies Asia Pacific)",
+   "founded": "2023"
+  },
+  {
+   "id": "ampere",
+   "name": "Ampere Computing Vietnam",
+   "group": "semi",
+   "desc": "Trung tâm thiết kế (tiền thân AppliedMicro/AMCC Vietnam) phát triển phần cứng, firmware, kiểm chứng cho CPU Arm máy chủ của Ampere (thuộc SoftBank).",
+   "entity": "Công ty TNHH Ampere Computing Vietnam (MST 0305446825)",
+   "founded": "2008"
+  },
+  {
+   "id": "microchip",
+   "name": "Microchip Technology Vietnam",
+   "group": "semi",
+   "desc": "Trung tâm phát triển tại Khu Công nghệ cao TP.HCM, thiết kế IP analog/bộ nhớ, layout và phần cứng suy luận AI cho Microchip.",
+   "entity": "Công ty TNHH MTV Microchip Technology (Việt Nam) (MST 0312439441)",
+   "founded": "2013"
+  },
+  {
+   "id": "qorvo",
+   "name": "Qorvo Vietnam (Skyworks)",
+   "group": "semi",
+   "desc": "Tiền thân Active-Semi Việt Nam; thiết kế IC analog/mixed-signal quản lý nguồn và điều khiển động cơ tại Hà Nội; từ 10/2026 thuộc Skyworks Solutions.",
+   "entity": "Công ty TNHH Qorvo Việt Nam (MST 0101839176)",
+   "founded": "2005"
+  },
+  {
+   "id": "dassault",
+   "name": "Dassault Systèmes Vietnam",
+   "group": "semi",
+   "desc": "Phân phối phần mềm 3DEXPERIENCE/PLM, mô phỏng; mở Trung tâm R&D và COE AI & bản sao số tại NIC Hà Nội (01/2026).",
+   "entity": "Công ty TNHH Dassault Systemes Việt Nam (MST 0109969635)",
+   "founded": "2022"
+  },
+  {
+   "id": "hanamicron",
+   "name": "Hana Micron Vina",
+   "group": "semi",
+   "desc": "Nhà máy đóng gói, kiểm thử bán dẫn (OSAT) đầu tiên miền Bắc tại KCN Vân Trung (Bắc Ninh): DRAM, NAND, module, SSD.",
+   "entity": "Công ty TNHH Hana Micron Vina (MST 2400868884)",
+   "founded": "2016"
+  },
+  {
+   "id": "nokia",
+   "name": "Nokia Vietnam",
+   "group": "semi",
+   "desc": "Cung cấp thiết bị và giải pháp mạng (5G RAN, quang, IP) cho các nhà mạng VN; thiết bị 5G AirScale sản xuất tại VN qua đối tác.",
+   "entity": "Công ty TNHH Dịch vụ kỹ thuật mạng và Giải pháp Nokia Việt Nam (MST 0102232828)",
+   "founded": "1996"
   }
  ],
  "values": {
@@ -8937,14 +9257,14 @@
   },
   "synopsys": {
    "headcount": {
-    "v": 500,
-    "lo": 500,
+    "v": null,
+    "lo": 501,
     "hi": 1000,
-    "t": "~500 (≈400 R&D)",
-    "d": "11/2023",
-    "src": "https://www.synopsys.com/blogs/chip-design/ic-design-engineer-training-vietnam.html",
-    "lab": "CT",
-    "note": "Số công bố gần nhất; ITviec ghi quy mô 501–1.000; nay có 4 văn phòng (HCM x2, HN, ĐN)"
+    "t": "501–1.000 (quy mô tự khai)",
+    "d": "09/2026",
+    "src": "https://vn.joboko.com/viec-lam-senior-application-engineer-physical-design-xvi6768515?apply=true",
+    "lab": "SN",
+    "note": "Tin tuyển dụng JobOKO; 490 người (12/2022, theinvestor); ~500 (11/2023, Synopsys blog); 4 văn phòng (2 TP.HCM, Đà Nẵng, Hà Nội từ 12/2024)"
    },
    "founded_vn": {
     "v": 2005,
@@ -8990,10 +9310,10 @@
     "v": null,
     "lo": null,
     "hi": null,
-    "t": "Đóng góp license EDA, đào tạo kỹ sư thiết kế IC với SHTP",
-    "d": "2022",
-    "src": "https://theinvestor.vn/us-chip-giant-synopsys-shifts-engineer-training-to-vietnam-d1577.html",
-    "lab": "SN",
+    "t": "Mở văn phòng Hà Nội (12/2024, thứ 4 tại VN); tặng license EDA trị giá hàng chục triệu USD cho SHTP",
+    "d": "12/2024",
+    "src": "https://theinvestor.vn/chip-giant-synopsys-opens-office-in-hanoi-fourth-in-vietnam-d13824.html",
+    "lab": "BC",
     "note": ""
    },
    "ben_health": {
@@ -9114,11 +9434,11 @@
     "v": 1000,
     "lo": null,
     "hi": null,
-    "t": ">1.000",
-    "d": "2022",
-    "src": "https://topdev.vn/companies/renesas-design-vietnam-co-ltd-84104",
-    "lab": "CT",
-    "note": "Số mới nhất công bố (2022); trung tâm thiết kế chip lớn nhất của Renesas ngoài Nhật"
+    "t": ">1.000 kỹ sư",
+    "d": "01/2024",
+    "src": "https://e.vnexpress.net/news/business/companies/vietnam-s-two-decades-of-baby-steps-towards-making-silicon-chips-4703767.html",
+    "lab": "BC",
+    "note": "Không thấy số 2025–2026; TopDev ghi >1.000 (2022)"
    },
    "founded_vn": {
     "v": 2004,
@@ -9229,6 +9549,16 @@
     "src": "https://note8.vn/viec-lam-dn/renesas-design-vietnam-1230",
     "lab": "SN",
     "note": "Note8"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Renesas 1.321 tỷ yên (2025; ~8,5–9 tỷ USD quy đổi ước)",
+    "d": "2025",
+    "src": "https://en.wikipedia.org/wiki/Renesas_Electronics",
+    "lab": "UT",
+    "note": "21.629 nhân viên toàn cầu (2025)"
    }
   },
   "ericsson": {
@@ -9291,6 +9621,16 @@
     "src": "https://vir.com.vn/ericsson-a-trusted-partner-in-the-digital-economy-142016-142016.html",
     "lab": "BC",
     "note": ""
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Ericsson 236,7 tỷ SEK (~25 tỷ USD, 2025, giảm)",
+    "d": "2025",
+    "src": "https://en.wikipedia.org/wiki/Ericsson",
+    "lab": "UT",
+    "note": "~89.000 nhân viên toàn cầu (2025)"
    }
   },
   "amkor": {
@@ -9343,6 +9683,46 @@
     "src": "https://amkor.com/careers/vietnam/",
     "lab": "CT",
     "note": ""
+   },
+   "headcount": {
+    "v": 1200,
+    "lo": null,
+    "hi": null,
+    "t": "~1.200",
+    "d": "02/2025",
+    "src": "https://stockbiz.vn/tin-tuc/nha-may-ban-dan-lon-nhat-viet-nam-muon-tang-cong-suat-gap-3-thu-phu-nganh-chip-lap-ky-luc-moi/30512158",
+    "lab": "BC",
+    "note": "Dự kiến thêm ~7.200 lao động khi mở rộng; Tạp chí Công Thương ghi ~2.000 lúc khánh thành, 10.000 đến 2035"
+   },
+   "founded_vn": {
+    "v": 2023,
+    "lo": null,
+    "hi": null,
+    "t": "2023 (khánh thành 10/2023)",
+    "d": "10/2023",
+    "src": "https://nhandan.vn/khanh-thanh-nha-may-amkor-technology-viet-nam-post777045.html",
+    "lab": "SN",
+    "note": "KCN Yên Phong II-C, Bắc Ninh; sản xuất hàng loạt từ 2024"
+   },
+   "investment": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "1,6 tỷ USD (37.582 tỷ đồng) đến 2035; GĐ1 ~520 triệu USD",
+    "d": "2025",
+    "src": "https://www.vcci.com.vn/tin-tuc/amkor-technology-viet-nam-muon-nang-cong-suat-len-hon-8-lan",
+    "lab": "SN",
+    "note": "Mở rộng nâng công suất từ 420 triệu lên 3,6 tỷ sản phẩm/năm (dự kiến xong 9/2025)"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Amkor 6,71 tỷ USD (2025, +6,2%)",
+    "d": "2025",
+    "src": "https://stockanalysis.com/stocks/amkr/financials/",
+    "lab": "KT",
+    "note": "~28.700 nhân viên toàn cầu (2023, Wikipedia)"
    }
   },
   "opswat": {
@@ -10155,6 +10535,16 @@
     "src": "https://vn.indeed.com/cmp/Accenture/reviews",
     "lab": "SN",
     "note": ""
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Accenture 74,18 tỷ USD (FY2026)",
+    "d": "FY2026",
+    "src": "https://en.wikipedia.org/wiki/Accenture",
+    "lab": "UT",
+    "note": "~814.000 nhân viên toàn cầu, 52 quốc gia"
    }
   },
   "capgemini": {
@@ -10411,60 +10801,6 @@
     "note": ""
    }
   },
-  "gft": {
-   "customers_type": {
-    "v": null,
-    "lo": null,
-    "hi": null,
-    "t": "Ngân hàng, bảo hiểm toàn cầu (dịch vụ của tập đoàn GFT)",
-    "d": "2026",
-    "src": "https://www.gft.com/int/en/about-us/locations",
-    "lab": "CT",
-    "note": ""
-   },
-   "awards": {
-    "v": null,
-    "lo": null,
-    "hi": null,
-    "t": "ITviec VBIT 2026 (nhóm DN vừa & nhỏ)",
-    "d": "2026",
-    "src": "https://itviec.com/blog/30-vietnam-best-it-companies-2026/",
-    "lab": "SN",
-    "note": "Thuộc nhóm SME → nhân sự VN có thể chưa lớn"
-   }
-  },
-  "runsystem": {
-   "customers_type": {
-    "v": null,
-    "lo": null,
-    "hi": null,
-    "t": "Khách hàng Nhật (xuất khẩu phần mềm) + ngân hàng/bảo hiểm VN (ABBank, Shinhan, Bac A Bank, Cathay Life)",
-    "d": "2026",
-    "src": "https://runsystem.net/",
-    "lab": "CT",
-    "note": ""
-   },
-   "awards": {
-    "v": null,
-    "lo": null,
-    "hi": null,
-    "t": "Sao Khuê 2025 (2 giải pháp); Top 10 DN CNTT VN (6 năm liên tiếp)",
-    "d": "2025",
-    "src": "https://runsystem.net/",
-    "lab": "CT",
-    "note": "Sao Khuê là giải sản phẩm/dịch vụ, không phải giải nơi làm việc"
-   },
-   "market_share": {
-    "v": null,
-    "lo": null,
-    "hi": null,
-    "t": "Sao Khuê dịch vụ xuất khẩu phần mềm 6 năm liên tiếp (đến 2022); CMMI L3, ISO 27001",
-    "d": "2022–2026",
-    "src": "https://runsystem.net/",
-    "lab": "CT",
-    "note": ""
-   }
-  },
   "thoughtworks": {
    "founded_vn": {
     "v": 2022,
@@ -10624,28 +10960,6 @@
     "d": "2024–2026",
     "src": "https://itviec.com/companies/thoughtworks-vietnam/review",
     "lab": "SN",
-    "note": ""
-   }
-  },
-  "zuhlke": {
-   "founded_vn": {
-    "v": 2021,
-    "lo": null,
-    "hi": null,
-    "t": "2021",
-    "d": "2021",
-    "src": "https://www.zuehlke.com/en/about-us/facts-figures",
-    "lab": "CT",
-    "note": "Địa điểm đầu tiên ở VN, TP.HCM (The Sentry P, An Khánh)"
-   },
-   "group_revenue": {
-    "v": null,
-    "lo": null,
-    "hi": null,
-    "t": "Zühlke: văn phòng tại 10 quốc gia (không công bố doanh thu trên trang)",
-    "d": "2026",
-    "src": "https://www.zuehlke.com/en/about-us/facts-figures",
-    "lab": "CT",
     "note": ""
    }
   },
@@ -11817,14 +12131,14 @@
   },
   "elcom": {
    "revenue": {
-    "v": 1700,
+    "v": 1517.7,
     "lo": null,
     "hi": null,
-    "t": ">1.700 (kế hoạch)",
-    "d": "2026",
-    "src": "https://www.elcom.com.vn/",
-    "lab": "CT",
-    "note": "Doanh thu dự kiến năm 2026 công bố trên website"
+    "t": "1.517,7",
+    "d": "2025",
+    "src": "https://stockanalysis.com/quote/hose/ELC/financials/",
+    "lab": "KT",
+    "note": "BCTC hợp nhất (qua StockAnalysis); LNST 127,6 tỷ; 12 tháng đến 30/9/2026: 1.973,5 tỷ (+74,6%)"
    },
    "founded_vn": {
     "v": 1995,
@@ -11875,6 +12189,16 @@
     "src": "https://thitruongtaichinhtiente.vn/cong-bo-top-10-cong-ty-uy-tin-nganh-cong-nghe-nam-2026-83915.html",
     "lab": "BC",
     "note": "Cúp Vàng Make in Việt Nam 2024 (ITS)"
+   },
+   "growth": {
+    "v": 89.7,
+    "lo": null,
+    "hi": null,
+    "t": "+89,7 (doanh thu 2025)",
+    "d": "2025",
+    "src": "https://stockanalysis.com/quote/hose/ELC/financials/",
+    "lab": "KT",
+    "note": "2024 giảm 18,4% (800,1 tỷ)"
    }
   },
   "vccorp": {
@@ -12399,6 +12723,26 @@
     "src": "https://vnba.org.vn/vi/vnba/member/cong-ty-cp-thanh-toan-quoc-gia-viet-nam--napas-63.htm?page=1",
     "lab": "CT",
     "note": ""
+   },
+   "founded_vn": {
+    "v": 2004,
+    "lo": null,
+    "hi": null,
+    "t": "2004 (Banknetvn)",
+    "d": "02/2004",
+    "src": "https://en.napas.com.vn/development-journey",
+    "lab": "CT",
+    "note": "Sáp nhập Smartlink 04/2015; đổi tên NAPAS 02/2016"
+   },
+   "users": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": ">80 triệu khách hàng; 68 TCTV; >20.600 ATM; ~741.000 POS/mPOS",
+    "d": "2026",
+    "src": "https://en.napas.com.vn/",
+    "lab": "CT",
+    "note": ""
    }
   },
   "payoo": {
@@ -12461,6 +12805,16 @@
     "src": "https://daibieunhandan.vn/payoo-hanh-trinh-nguoc-dong-de-xay-dung-nen-tang-trieu-giao-dich-10407058.html",
     "lab": "BC",
     "note": ""
+   },
+   "revenue": {
+    "v": 3228,
+    "lo": null,
+    "hi": null,
+    "t": "3.228",
+    "d": "2019",
+    "src": "https://viettimes.vn/vietunion-chu-so-huu-vi-dien-tu-payoo-lam-an-the-nao-post141329.html",
+    "lab": "BC",
+    "note": "Số cũ (2019, chưa thấy số mới hơn); LNST 107,3 tỷ; NTT Data APAC nắm >81% (2020)"
    }
   },
   "kiotviet": {
@@ -12503,6 +12857,36 @@
     "src": "https://vneconomy.vn/kiotviet-va-bidv-hop-tac-phat-trien-dich-vu-ngan-hang-tich-hop.htm",
     "lab": "BC",
     "note": "Miễn phí phần mềm kế toán cho hộ kinh doanh"
+   },
+   "revenue": {
+    "v": 1960,
+    "lo": null,
+    "hi": null,
+    "t": "~1.960 (ước ~76 triệu USD/năm)",
+    "d": "10/2024",
+    "src": "https://getlatka.com/companies/kiotviet",
+    "lab": "UT",
+    "note": "Ước tính GetLatka, công ty không công bố; chưa đối chiếu BCTC"
+   },
+   "founded_vn": {
+    "v": 2014,
+    "lo": null,
+    "hi": null,
+    "t": "2014 (sản phẩm KiotViet)",
+    "d": "2014",
+    "src": "https://getlatka.com/companies/kiotviet",
+    "lab": "UT",
+    "note": "Tiền thân Citigo hoạt động sớm hơn (ITviec: '16 năm'); LinkedIn ghi 570 nhân viên (12/2024) – thấp hơn số >1.700"
+   },
+   "investment": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Citigo: 6 triệu USD (2019, Jungle Ventures, Traveloka); 45 triệu USD (2021, KKR)",
+    "d": "2019–2021",
+    "src": "https://www.preqin.com/data/profile/asset/citigo-software-joint-stock-company/338501",
+    "lab": "SN",
+    "note": ""
    }
   },
   "sapo": {
@@ -12586,6 +12970,56 @@
     "d": "2020–2021",
     "src": "https://en.wikipedia.org/wiki/Carousell_(company)",
     "lab": "UT",
+    "note": ""
+   },
+   "ben_health": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có (gói sức khỏe cao cấp)",
+    "d": "2026",
+    "src": "https://careers.chotot.com/life-at-chotot",
+    "lab": "CT",
+    "note": ""
+   },
+   "ben_family": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có (mở rộng cho người thân theo yêu cầu)",
+    "d": "2026",
+    "src": "https://careers.chotot.com/life-at-chotot",
+    "lab": "CT",
+    "note": ""
+   },
+   "ben_leave": {
+    "v": 15,
+    "lo": null,
+    "hi": null,
+    "t": "15 (+5 ngày ốm/việc riêng)",
+    "d": "2026",
+    "src": "https://careers.chotot.com/life-at-chotot",
+    "lab": "CT",
+    "note": "Ngày nghỉ bù khi làm thêm/sự kiện"
+   },
+   "ben_training": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Coursera, Udemy, O'Reilly; hội thảo trong & ngoài nước; FRUIT talks",
+    "d": "2026",
+    "src": "https://careers.chotot.com/life-at-chotot",
+    "lab": "CT",
+    "note": ""
+   },
+   "ben_other": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Du lịch công ty 2 lần/năm; pantry trái cây, đồ ăn nhẹ",
+    "d": "2026",
+    "src": "https://careers.chotot.com/life-at-chotot",
+    "lab": "CT",
     "note": ""
    }
   },
@@ -13222,6 +13656,2842 @@
     "lab": "BC",
     "note": "Tăng trưởng nhân sự, không phải doanh thu"
    }
+  },
+  "oracle": {
+   "founded_vn": {
+    "v": 1996,
+    "lo": null,
+    "hi": null,
+    "t": "1996",
+    "d": "01/1996",
+    "src": "https://www.tratencongty.com/company/3f1b2e7b-cong-ty-tnhh-oracle-viet-nam/",
+    "lab": "KT",
+    "note": "Ngày bắt đầu hoạt động 01/01/1996; GCN TNHH 05/07/2010; ĐDPL Phạm Hồng Phong"
+   },
+   "headcount": {
+    "v": 750,
+    "lo": 500,
+    "hi": 999,
+    "t": "500–999",
+    "d": "2026",
+    "src": "https://topdev.vn/nha-tuyen-dung/oracle-vietnam-pte-ltd-2-84416",
+    "lab": "TD",
+    "note": "Quy mô tự khai trên TopDev; v = trung điểm khoảng"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Doanh nghiệp (B2B): CSDL, ERP, quản trị nhân sự, cloud & on-premise",
+    "d": "2026",
+    "src": "https://www.emis.com/php/company-profile/VN/Oracle_Vietnam_PteLtd__Công_Ty_Tnhh_Oracle_Việt_Nam__en_7382378.html",
+    "lab": "SN",
+    "note": ""
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Oracle 67,36 tỷ USD (FY2026)",
+    "d": "2026",
+    "src": "https://en.wikipedia.org/wiki/Oracle_Corporation",
+    "lab": "CT",
+    "note": "Theo infobox Wikipedia; ~141.000 nhân viên (23/06/2026)"
+   }
+  },
+  "ibm": {
+   "founded_vn": {
+    "v": 1994,
+    "lo": null,
+    "hi": null,
+    "t": "1994",
+    "d": "1994",
+    "src": "https://vneconomy.vn/ibm-viet-nam-co-tong-giam-doc-moi.htm",
+    "lab": "BC",
+    "note": "VPĐD Hà Nội & TP.HCM 1994; công ty IBM VN 1996; từng hoạt động 1938–1975"
+   },
+   "headcount": {
+    "v": 300,
+    "lo": null,
+    "hi": null,
+    "t": ">300",
+    "d": "10/2011",
+    "src": "https://vneconomy.vn/vi-sao-ibm-chua-mo-nha-may-tai-viet-nam.htm",
+    "lab": "BC",
+    "note": "Số cũ (2011); Vietnam Best Places to Work ghi quy mô 1.001–5.000 (không rõ riêng VN)"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Doanh nghiệp/tổ chức (B2B): dịch vụ CNTT, tư vấn quản lý, thiết bị",
+    "d": "2022",
+    "src": "https://infodoanhnghiep.com/thong-tin/Cong-ty-TNHH-IBM-Viet-Nam-45761.html",
+    "lab": "SL",
+    "note": "Suy từ ngành nghề đăng ký (62090, 70200, 46900…)"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "IBM 67,54 tỷ USD (2025)",
+    "d": "2025",
+    "src": "https://en.wikipedia.org/wiki/IBM",
+    "lab": "CT",
+    "note": "Theo infobox Wikipedia; ~264.300 nhân viên (2025)"
+   }
+  },
+  "cisco": {
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Nhà mạng (Viettel – hợp tác ~10 năm, router Cisco 8000), bệnh viện (Phương Đông – Meraki), doanh nghiệp",
+    "d": "05/2026",
+    "src": "https://bizhub.vietnamnews.vn/cisco-eyes-key-role-in-viet-nams-ai-infrastructure-development-post402758.html",
+    "lab": "BC",
+    "note": "MD: Nguyễn Như Dũng (VN, Lào, Campuchia)"
+   },
+   "investment": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Chương trình Country Digital Acceleration; Networking Academy đào tạo >160.000 SV VN; lab 5G tại Hà Nội",
+    "d": "05/2026",
+    "src": "https://bizhub.vietnamnews.vn/cisco-eyes-key-role-in-viet-nams-ai-infrastructure-development-post402758.html",
+    "lab": "BC",
+    "note": ""
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Cisco 56,65 tỷ USD (FY2025)",
+    "d": "2025",
+    "src": "https://en.wikipedia.org/wiki/Cisco",
+    "lab": "CT",
+    "note": "Theo infobox Wikipedia; ~86.200 nhân viên (2025)"
+   }
+  },
+  "dell": {
+   "growth": {
+    "v": 60,
+    "lo": null,
+    "hi": null,
+    "t": "+60% (FY2022)",
+    "d": "01/2022",
+    "src": "https://baodautu.vn/dell-technologies-viet-nam-cong-bo-dat-muc-tang-truong-doanh-thu-ky-luc-d163206.html",
+    "lab": "BC",
+    "note": "Số cũ (FY2022); nhân sự VN tăng 17%"
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Dẫn đầu máy bàn & laptop tiêu dùng (2021); số 1 lưu trữ ngoài, máy chủ x86, máy trạm, HCI",
+    "d": "2021",
+    "src": "https://baodautu.vn/dell-technologies-viet-nam-cong-bo-dat-muc-tang-truong-doanh-thu-ky-luc-d163206.html",
+    "lab": "BC",
+    "note": "Số cũ (2021), công ty công bố qua báo"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Viễn thông, doanh nghiệp, ngân hàng–tài chính, chính quyền (dự án số), người tiêu dùng",
+    "d": "04/2022",
+    "src": "https://baodautu.vn/dell-technologies-viet-nam-cong-bo-dat-muc-tang-truong-doanh-thu-ky-luc-d163206.html",
+    "lab": "BC",
+    "note": ""
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Dell Technologies 113,5 tỷ USD (FY2026)",
+    "d": "2026",
+    "src": "https://en.wikipedia.org/wiki/Dell_Technologies",
+    "lab": "CT",
+    "note": "Theo infobox Wikipedia; ~97.000 nhân viên (2026)"
+   }
+  },
+  "hp": {
+   "founded_vn": {
+    "v": 1995,
+    "lo": null,
+    "hi": null,
+    "t": "1995",
+    "d": "1995",
+    "src": "https://vnreview.vn/threads/hp-vua-ky-niem-30-nam-co-mat-tai-viet-nam-trinh-lang-hang-loat-san-pham-tich-hop-ai-du-tu-laptop-den-may-in.60208/latest",
+    "lab": "BC",
+    "note": "Kỷ niệm 30 năm (4/2025); pháp nhân HP Việt Nam thành lập 1996 (The Investor)"
+   },
+   "headcount": {
+    "v": 100,
+    "lo": null,
+    "hi": null,
+    "t": "~100",
+    "d": "06/2025",
+    "src": "https://theinvestor.vn/hp-to-invest-more-in-vietnam-at-faster-pace-exec-d16080.html",
+    "lab": "BC",
+    "note": "\"nearly 100 employees\"; không gồm nhà máy/đối tác sản xuất"
+   },
+   "investment": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Mở rộng chuỗi cung ứng VN, mục tiêu XK 2–3 tỷ USD/năm; nhà máy hoàn thành sau 6 tháng; >40 nhà cung cấp",
+    "d": "06/2025",
+    "src": "https://theinvestor.vn/hp-to-invest-more-in-vietnam-at-faster-pace-exec-d16080.html",
+    "lab": "BC",
+    "note": ""
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Người tiêu dùng & doanh nghiệp (PC AI OmniBook, máy in) qua đối tác",
+    "d": "04/2025",
+    "src": "https://vnreview.vn/threads/hp-vua-ky-niem-30-nam-co-mat-tai-viet-nam-trinh-lang-hang-loat-san-pham-tich-hop-ai-du-tu-laptop-den-may-in.60208/latest",
+    "lab": "BC",
+    "note": "TGĐ: Nguyễn Minh Đức"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "HP Inc. 55,29 tỷ USD (FY2025)",
+    "d": "31/10/2025",
+    "src": "https://en.wikipedia.org/wiki/HP_Inc.",
+    "lab": "CT",
+    "note": "Theo infobox Wikipedia; ~55.000 nhân viên"
+   }
+  },
+  "hpe": {
+   "founded_vn": {
+    "v": 2015,
+    "lo": null,
+    "hi": null,
+    "t": "2015",
+    "d": "12/2015",
+    "src": "https://www.vccinews.com/news/33021/.html",
+    "lab": "BC",
+    "note": "Ra mắt thương hiệu tại Innovation Summit 2015 sau khi tách khỏi HP (01/11/2015)"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Doanh nghiệp/tổ chức: hạ tầng hybrid, bảo mật, dữ liệu, năng suất làm việc",
+    "d": "12/2015",
+    "src": "https://www.vccinews.com/news/33021/.html",
+    "lab": "BC",
+    "note": "Số cũ"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "HPE 34,3 tỷ USD (FY2025)",
+    "d": "31/10/2025",
+    "src": "https://en.wikipedia.org/wiki/Hewlett_Packard_Enterprise",
+    "lab": "CT",
+    "note": "Theo infobox Wikipedia; ~67.000 nhân viên"
+   }
+  },
+  "huawei": {
+   "founded_vn": {
+    "v": 1998,
+    "lo": null,
+    "hi": null,
+    "t": "1998",
+    "d": "1998",
+    "src": "https://www.huawei.com/vn/corporate-information/local-states",
+    "lab": "CT",
+    "note": "VPĐD 1998; công ty TNHH 2008; 2016 lập Trung tâm sáng tạo CSIC"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Tất cả nhà mạng VN + doanh nghiệp; chuyển giao công nghệ 5G với Viettel (6/2025)",
+    "d": "2025",
+    "src": "https://www.huawei.com/vn/corporate-information/local-states",
+    "lab": "CT",
+    "note": "Thông tin Viettel theo The Star 11/2025"
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Liên danh có Huawei thắng gói 5G 23 triệu USD (4/2025) nhưng thua nhiều gói; Ericsson/Nokia giữ lõi 5G",
+    "d": "11/2025",
+    "src": "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/11/29/huawei-zte-seal-5g-deals-in-vietnam-after-us-tariffs-as-ties-with-china-warm",
+    "lab": "BC",
+    "note": ""
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Huawei 880,9 tỷ NDT (~126 tỷ USD, 2025)",
+    "d": "2025",
+    "src": "https://en.wikipedia.org/wiki/Huawei",
+    "lab": "CT",
+    "note": "Theo infobox Wikipedia; ~213.000 nhân viên"
+   },
+   "awards": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "HR Asia 2025: Best Companies to Work for in Asia (năm thứ 2 liên tiếp) + Tech Empowerment Award",
+    "d": "08/2025",
+    "src": "https://bizhub.vietnamnews.vn/huawei-wins-big-with-tech-and-talent-at-work-post383186.html",
+    "lab": "BC",
+    "note": ""
+   },
+   "ben_training": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Đào tạo cá nhân hóa, mentor nối Gen Z với nhân sự lâu năm, đào tạo ảo",
+    "d": "08/2025",
+    "src": "https://bizhub.vietnamnews.vn/huawei-wins-big-with-tech-and-talent-at-work-post383186.html",
+    "lab": "BC",
+    "note": ""
+   },
+   "ben_other": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Phúc lợi cạnh tranh, lộ trình thăng tiến rõ, cơ hội trao đổi quốc tế",
+    "d": "08/2025",
+    "src": "https://bizhub.vietnamnews.vn/huawei-wins-big-with-tech-and-talent-at-work-post383186.html",
+    "lab": "BC",
+    "note": ""
+   }
+  },
+  "zte": {
+   "founded_vn": {
+    "v": 2016,
+    "lo": null,
+    "hi": null,
+    "t": "2016",
+    "d": "06/2016",
+    "src": "https://jobsgo.vn/tuyen-dung/-80333364.html",
+    "lab": "TD",
+    "note": "EMIS: thành lập 06/06/2016; trước đó có VPĐD (Vincom City, thông tin cũ)"
+   },
+   "headcount": {
+    "v": 75,
+    "lo": 50,
+    "hi": 100,
+    "t": "50–100",
+    "d": "2026",
+    "src": "https://jobsgo.vn/tuyen-dung/-80333364.html",
+    "lab": "TD",
+    "note": "Quy mô tự khai trong tin tuyển dụng; v = trung điểm"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Nhà mạng VN (thiết bị/anten 5G)",
+    "d": "11/2025",
+    "src": "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/11/29/huawei-zte-seal-5g-deals-in-vietnam-after-us-tariffs-as-ties-with-china-warm",
+    "lab": "BC",
+    "note": ""
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Thắng ≥2 gói anten 5G (gói mới nhất >20 triệu USD, 11/2025)",
+    "d": "11/2025",
+    "src": "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/11/29/huawei-zte-seal-5g-deals-in-vietnam-after-us-tariffs-as-ties-with-china-warm",
+    "lab": "BC",
+    "note": ""
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "ZTE 122,95 tỷ NDT (~17,68 tỷ USD, 2022)",
+    "d": "2022",
+    "src": "https://en.wikipedia.org/wiki/ZTE",
+    "lab": "CT",
+    "note": "Số cũ (2022) theo infobox Wikipedia; ~74.811 nhân viên"
+   }
+  },
+  "kyndryl": {
+   "founded_vn": {
+    "v": 2021,
+    "lo": null,
+    "hi": null,
+    "t": "2021",
+    "d": "11/2021",
+    "src": "https://en.wikipedia.org/wiki/Kyndryl",
+    "lab": "SL",
+    "note": "Suy từ thời điểm Kyndryl tách khỏi IBM (03–04/11/2021); pháp nhân theo Oracle Partner Finder (SN)"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Doanh nghiệp lớn, BFSI, bán lẻ; đối tác FPT (09/2025)",
+    "d": "09/2025",
+    "src": "https://technode.global/2025/09/22/fpt-partners-with-kyndryl-to-offer-ai-enterprise-transformation-solutions/",
+    "lab": "BC",
+    "note": "Có Country General Manager VN (AmCham directory)"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Kyndryl 15,1 tỷ USD (FY2025)",
+    "d": "2025",
+    "src": "https://en.wikipedia.org/wiki/Kyndryl",
+    "lab": "CT",
+    "note": "Theo infobox Wikipedia; ~73.000 nhân viên"
+   }
+  },
+  "lenovo": {
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Người tiêu dùng (laptop, Motorola) qua đại lý; khu vực công & doanh nghiệp",
+    "d": "07/2025",
+    "src": "https://jobs.lenovo.com/en_US/careers/JobDetail/Enterprise-Public-Sector-Lead/68574",
+    "lab": "SN",
+    "note": "Tin tuyển Enterprise Public Sector Lead (Hà Nội 7/2025), Country Manager Motorola (TP.HCM 2/2025)"
+   },
+   "investment": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Ngỏ ý phát triển nhà máy linh kiện máy tính tại Bắc Giang (chưa triển khai)",
+    "d": "07/2025",
+    "src": "https://english.vov.vn/en/economy/tech-giants-shift-pc-production-to-vietnam-amid-tariff-concerns-post1216031.vov",
+    "lab": "BC",
+    "note": ""
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Lenovo 69,08 tỷ USD (FY2024/25)",
+    "d": "31/03/2025",
+    "src": "https://en.wikipedia.org/wiki/Lenovo",
+    "lab": "CT",
+    "note": "Theo infobox Wikipedia; ~72.000 nhân viên"
+   }
+  },
+  "infineon": {
+   "headcount": {
+    "v": 80,
+    "lo": null,
+    "hi": null,
+    "t": "~80",
+    "d": "10/2026",
+    "src": "https://vir.com.vn/infineon-boosts-vietnam-footprint-with-ho-chi-minh-city-office-162263.html",
+    "lab": "BC",
+    "note": "Hà Nội + TP.HCM; VP TP.HCM mới ~20 người, mục tiêu ~60 trong 1–3 năm"
+   },
+   "founded_vn": {
+    "v": 2023,
+    "lo": null,
+    "hi": null,
+    "t": "2023",
+    "d": "05/2023",
+    "src": "https://en.vietstock.vn/2023/06/infineon-technologies-expands-operations-in-vietnam-974-510761.htm",
+    "lab": "BC",
+    "note": "Năm lập trung tâm phát triển chip Hà Nội; VP TP.HCM (eTown) có từ trước, chưa rõ năm"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Infineon €14,66 tỷ (~17,0 tỷ USD, FY2025)",
+    "d": "09/2025",
+    "src": "https://en.wikipedia.org/wiki/Infineon_Technologies",
+    "lab": "UT",
+    "note": "~57.077 nhân viên toàn cầu (2025)"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "B2B: hãng ô tô/điện tử; đối tác VinFast, VinRobotics",
+    "d": "10/2026",
+    "src": "https://vir.com.vn/infineon-boosts-vietnam-footprint-with-ho-chi-minh-city-office-162263.html",
+    "lab": "BC",
+    "note": ""
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Nhà sản xuất chip ô tô/bán dẫn công suất hàng đầu thế giới; VN là trung tâm R&D mới ở ĐNÁ",
+    "d": "10/2026",
+    "src": "https://vir.com.vn/infineon-boosts-vietnam-footprint-with-ho-chi-minh-city-office-162263.html",
+    "lab": "BC",
+    "note": ""
+   }
+  },
+  "ampere": {
+   "founded_vn": {
+    "v": 2008,
+    "lo": null,
+    "hi": null,
+    "t": "2008",
+    "d": "01/2008",
+    "src": "https://infodoanhnghiep.com/thong-tin/Cong-Ty-TNHH-Applied-Micro-Circuits-Corporation-AMCC-Viet-Nam-46825.html",
+    "lab": "KT",
+    "note": "Cấp phép 21/01/2008 dưới tên AMCC Việt Nam; KCX Tân Thuận"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "B2B: nhà cung cấp cloud, trung tâm dữ liệu (CPU Arm cho AI, big data)",
+    "d": "2026",
+    "src": "https://vietnamworks.com/company/amcc",
+    "lab": "TD",
+    "note": ""
+   },
+   "valuation": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "SoftBank mua 6,5 tỷ USD (hoàn tất 11/2025)",
+    "d": "11/2025",
+    "src": "https://en.wikipedia.org/wiki/Ampere_Computing",
+    "lab": "UT",
+    "note": "~1.500 nhân viên toàn cầu (2024); doanh thu tập đoàn không công bố"
+   },
+   "ben_equity": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có RSU",
+    "d": "2026",
+    "src": "https://amperecomputing.com/locations/ho-chi-minh-city",
+    "lab": "CT",
+    "note": ""
+   },
+   "ben_bonus": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Thưởng hiệu suất hằng năm",
+    "d": "2026",
+    "src": "https://amperecomputing.com/locations/ho-chi-minh-city",
+    "lab": "CT",
+    "note": ""
+   },
+   "ben_health": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "BH sức khỏe cao cấp (PVI: tai nạn, sức khỏe, nhân thọ)",
+    "d": "2026",
+    "src": "https://vietnamworks.com/company/amcc",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_family": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có (vợ/chồng và con)",
+    "d": "2026",
+    "src": "https://vietnamworks.com/company/amcc",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_si": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Đóng đủ BHXH",
+    "d": "2026",
+    "src": "https://vietnamworks.com/company/amcc",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_leave": {
+    "v": 15,
+    "lo": null,
+    "hi": null,
+    "t": "15 (20 nếu >10 năm)",
+    "d": "2026",
+    "src": "https://vietnamworks.com/company/amcc",
+    "lab": "TD",
+    "note": "+11 ngày lễ, Giáng sinh, 1 ngày lễ tự chọn"
+   },
+   "ben_hybrid": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có (giờ linh hoạt, hybrid)",
+    "d": "2026",
+    "src": "https://amperecomputing.com/locations/ho-chi-minh-city",
+    "lab": "CT",
+    "note": ""
+   },
+   "ben_other": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Ăn trưa miễn phí, phụ cấp xăng/Internet, công tác Mỹ/Đài Loan/Ấn Độ/Hàn",
+    "d": "2026",
+    "src": "https://vietnamworks.com/company/amcc",
+    "lab": "TD",
+    "note": ""
+   },
+   "rev_itviec_n": {
+    "v": 8,
+    "lo": null,
+    "hi": null,
+    "t": "8",
+    "d": "2026",
+    "src": "https://itviec.com/companies/ampere-computing-vietnam/review",
+    "lab": "SN",
+    "note": "4 sao 38%, 3 sao 25%, 1 sao 12%"
+   }
+  },
+  "microchip": {
+   "headcount": {
+    "v": 70,
+    "lo": null,
+    "hi": null,
+    "t": "~70 kỹ sư",
+    "d": "không rõ",
+    "src": "https://www.vietnamworks.com/companies/microchip-technology-inc--c348934",
+    "lab": "TD",
+    "note": "VietnamWorks ghi quy mô 25–99; Note8 ghi 100–200 (2024)"
+   },
+   "founded_vn": {
+    "v": 2013,
+    "lo": null,
+    "hi": null,
+    "t": "2013",
+    "d": "08/2013",
+    "src": "https://infodoanhnghiep.com/thong-tin/Cong-Ty-TNHH-MTV-Microchip-Technology-Viet-Nam-39441.html",
+    "lab": "KT",
+    "note": "Cấp phép 29/08/2013; hoạt động 02/2014"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Microchip 4,40 tỷ USD (FY2025)",
+    "d": "03/2025",
+    "src": "https://en.wikipedia.org/wiki/Microchip_Technology",
+    "lab": "UT",
+    "note": "~19.400 nhân viên toàn cầu (2025)"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "B2B: vi điều khiển, IP analog/bộ nhớ nhúng (SST) cho nhà sản xuất thiết bị",
+    "d": "2026",
+    "src": "https://www.vietnamworks.com/companies/microchip-technology-inc--c348934",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_bonus": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Thưởng theo mục tiêu công ty",
+    "d": "2026",
+    "src": "https://www.vietnamworks.com/companies/microchip-technology-inc--c348934",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_equity": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Chương trình mua cổ phiếu cho nhân viên (ESPP)",
+    "d": "2026",
+    "src": "https://www.vietnamworks.com/companies/microchip-technology-inc--c348934",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_health": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có bảo hiểm sức khỏe",
+    "d": "2026",
+    "src": "https://www.vietnamworks.com/companies/microchip-technology-inc--c348934",
+    "lab": "TD",
+    "note": ""
+   }
+  },
+  "qorvo": {
+   "founded_vn": {
+    "v": 2005,
+    "lo": null,
+    "hi": null,
+    "t": "2005",
+    "d": "12/2005",
+    "src": "https://infodoanhnghiep.com/thong-tin/Cong-ty-TNHH-ACTIVE-SEMI-Viet-Nam-39176.html",
+    "lab": "KT",
+    "note": "Cấp phép 14/12/2005 tên Active-Semi Việt Nam; VietnamWorks ghi 2004; Qorvo mua Active-Semi 2019"
+   },
+   "investment": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Skyworks mua Qorvo ~22 tỷ USD (hoàn tất 10/2026)",
+    "d": "10/2026",
+    "src": "https://en.wikipedia.org/wiki/Qorvo",
+    "lab": "UT",
+    "note": "Qorvo >8.000 nhân viên toàn cầu"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "B2B: IC quản lý nguồn, điều khiển động cơ, RF cho nhà sản xuất thiết bị",
+    "d": "2026",
+    "src": "https://www.vietnamworks.com/company/qorvo-vietnam",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_13th": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có (13 tháng lương)",
+    "d": "2026",
+    "src": "https://www.vietnamworks.com/company/qorvo-vietnam",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_bonus": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Thưởng hiệu suất 2 lần/năm",
+    "d": "2026",
+    "src": "https://www.vietnamworks.com/company/qorvo-vietnam",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_health": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "BH cá nhân: y tế, phẫu thuật, thuốc, nha khoa, thai sản",
+    "d": "2026",
+    "src": "https://www.vietnamworks.com/company/qorvo-vietnam",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_other": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Phụ cấp ăn trưa, CLB thể thao, chương trình wellness",
+    "d": "2026",
+    "src": "https://www.vietnamworks.com/company/qorvo-vietnam",
+    "lab": "TD",
+    "note": ""
+   }
+  },
+  "dassault": {
+   "founded_vn": {
+    "v": 2022,
+    "lo": null,
+    "hi": null,
+    "t": "2022 (pháp nhân); hiện diện ~20 năm",
+    "d": "04/2022",
+    "src": "https://infodoanhnghiep.com/thong-tin/Cong-Ty-TNHH-Dassault-Systemes-Viet-Nam-69635.html",
+    "lab": "KT",
+    "note": "Pháp nhân cấp 20/04/2022; VNS: hoạt động tại VN khoảng hai thập kỷ"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Dassault Systèmes €6,24 tỷ (~7,2 tỷ USD, 2025)",
+    "d": "2025",
+    "src": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "lab": "UT",
+    "note": "~25.000 nhân viên toàn cầu"
+   },
+   "investment": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Trung tâm R&D + COE AI & Digital Twin tại NIC; mục tiêu 1.000 kỹ sư R&D đến 2030",
+    "d": "01/2026",
+    "src": "https://en.vneconomy.vn/dassault-systemes-expands-ai-and-digital-twin-partnership-with-vietnam.htm",
+    "lab": "BC",
+    "note": "Mục tiêu do Phó Thủ tướng đề nghị; chưa có số nhân sự hiện tại"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "B2B: cơ khí, hàng không (KP Aerospace, Viện NC Cơ khí), ô tô (VinFast), bán dẫn, trường ĐH",
+    "d": "11/2026",
+    "src": "https://www.3ds.com/newsroom/press-releases/ap-south/dassault-systemes-advances-industrial-ai-and-smart-manufacturing-3dexperience-forum-vietnam-2026",
+    "lab": "CT",
+    "note": ""
+   }
+  },
+  "hanamicron": {
+   "headcount": {
+    "v": 2000,
+    "lo": null,
+    "hi": null,
+    "t": ">2.000",
+    "d": "08/2025",
+    "src": "https://news.laodong.vn/thoi-su/pho-thu-tuong-thuong-truc-nguyen-hoa-binh-tham-lam-viec-tai-cong-ty-hana-micron-bac-ninh-1558160.ldo",
+    "lab": "SN",
+    "note": "Phần lớn lao động sản xuất; mục tiêu >4.000"
+   },
+   "founded_vn": {
+    "v": 2016,
+    "lo": null,
+    "hi": null,
+    "t": "2016",
+    "d": "06/2016",
+    "src": "https://infodoanhnghiep.com/thong-tin/Cong-Ty-TNHH-Hana-Micron-Vietnam-40495.html",
+    "lab": "KT",
+    "note": "Hana Micron Vietnam (Yên Phong) 2016; dự án Vân Trung 2019, nhà máy 1 năm 2020, nhà máy 2 năm 09/2023"
+   },
+   "revenue": {
+    "v": 8877,
+    "lo": null,
+    "hi": null,
+    "t": "8.877",
+    "d": "2024",
+    "src": "https://vneconomy.vn/mot-nha-may-ban-dan-cua-ong-lon-hana-micron-tai-viet-nam-thu-ve-5600-ty-nua-dau-nam.htm",
+    "lab": "BC",
+    "note": "6T/2025: 5.600 tỷ; ước 2025: 14.000 tỷ"
+   },
+   "growth": {
+    "v": 57.7,
+    "lo": null,
+    "hi": null,
+    "t": "~57,7 (ước 2025)",
+    "d": "2025",
+    "src": "https://vneconomy.vn/mot-nha-may-ban-dan-cua-ong-lon-hana-micron-tai-viet-nam-thu-ve-5600-ty-nua-dau-nam.htm",
+    "lab": "SL",
+    "note": "Tính từ ước 14.000 tỷ (2025) so với 8.877 tỷ (2024)"
+   },
+   "investment": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "~670 triệu USD (Vân Trung); KH >1 tỷ USD",
+    "d": "08/2025",
+    "src": "https://vneconomy.vn/mot-nha-may-ban-dan-cua-ong-lon-hana-micron-tai-viet-nam-thu-ve-5600-ty-nua-dau-nam.htm",
+    "lab": "BC",
+    "note": "+32,5 triệu USD dự án Yên Phong"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Hana Micron (Hàn Quốc); KH doanh thu VN 800 triệu USD",
+    "d": "2026",
+    "src": "https://vcci.com.vn/en/news/thanh-pho-bac-ninh-gia-tang-suc-hut-voi-dong-von-cong-nghe-cao",
+    "lab": "SN",
+    "note": "Mục tiêu, không phải thực hiện"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "B2B: hãng bộ nhớ/điện thoại thông minh (đóng gói DRAM, NAND, module)",
+    "d": "08/2025",
+    "src": "https://vneconomy.vn/mot-nha-may-ban-dan-cua-ong-lon-hana-micron-tai-viet-nam-thu-ve-5600-ty-nua-dau-nam.htm",
+    "lab": "BC",
+    "note": ""
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Dự án sản xuất bán dẫn đầu tiên miền Bắc",
+    "d": "2023",
+    "src": "https://theinvestor.vn/first-semiconductor-plant-in-northern-vietnam-inaugurated-d6653.html",
+    "lab": "SN",
+    "note": ""
+   }
+  },
+  "nokia": {
+   "founded_vn": {
+    "v": 1996,
+    "lo": null,
+    "hi": null,
+    "t": "1996",
+    "d": "08/2026",
+    "src": "https://www.vietnamplus.vn/30-nam-tai-viet-nam-ceo-nokia-he-lo-chien-luoc-dong-hanh-cung-ky-nguyen-ai-post1132103.vnp",
+    "lab": "BC",
+    "note": "Pháp nhân TNHH cấp 05/2007"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Nokia €19,89 tỷ (~23,1 tỷ USD, 2025)",
+    "d": "2025",
+    "src": "https://en.wikipedia.org/wiki/Nokia",
+    "lab": "UT",
+    "note": "~78.005 nhân viên toàn cầu"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "B2B: nhà mạng Viettel, VinaPhone (VNPT), MobiFone; VATM",
+    "d": "08/2026",
+    "src": "https://www.vietnamplus.vn/30-nam-tai-viet-nam-ceo-nokia-he-lo-chien-luoc-dong-hanh-cung-ky-nguyen-ai-post1132103.vnp",
+    "lab": "BC",
+    "note": ""
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Hợp đồng 5G Viettel 22 tỉnh (09/2024), 5G VNPT (10/2024)",
+    "d": "10/2024",
+    "src": "https://www.nokia.com/about-us/news/releases/2024/10/21/nokia-and-vnpt-collaborate-on-5g-in-vietnam/",
+    "lab": "CT",
+    "note": "Một trong hai nhà cung cấp 5G chính cùng Ericsson"
+   }
+  },
+  "tymex": {
+   "headcount": {
+    "v": 900,
+    "lo": 501,
+    "hi": 900,
+    "t": "~900",
+    "d": "2025–2026",
+    "src": "https://vietnam.tyme.com/",
+    "lab": "CT",
+    "note": "Trang GoTymeX ghi '900 Experts in GoTymeX' (có thể gồm cả nhân sự liên kết ngoài VN); ITviec ghi quy mô 501–1.000; Second Talent ghi 300+ (05/2023)"
+   },
+   "founded_vn": {
+    "v": 2016,
+    "lo": null,
+    "hi": null,
+    "t": "2016",
+    "d": "2016",
+    "src": "https://vietnam.tyme.com/",
+    "lab": "CT",
+    "note": "Pháp nhân Tyme Digital, MSDN 0314129318, 277 Võ Nguyên Giáp, TP.HCM"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Nội bộ tập đoàn: ngân hàng số TymeBank (Nam Phi), GoTyme Bank (Philippines), mảng cho vay MSME Indonesia & Hồng Kông",
+    "d": "2026",
+    "src": "https://vietnam.tyme.com/",
+    "lab": "CT",
+    "note": ""
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Tyme Group chưa công bố doanh thu; có lãi theo tháng từ đầu 2024",
+    "d": "12/2024",
+    "src": "https://techcrunch.com/2024/12/16/nubank-leads-250m-round-in-african-digital-bank-tyme-at-1-5b-valuation",
+    "lab": "BC",
+    "note": "Trụ sở Singapore; ~15 triệu khách hàng (12/2024); dự kiến IPO New York ~2028"
+   },
+   "valuation": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "1,5 tỷ USD (kỳ lân, post-money)",
+    "d": "12/2024",
+    "src": "https://techcrunch.com/2024/12/16/nubank-leads-250m-round-in-african-digital-bank-tyme-at-1-5b-valuation",
+    "lab": "BC",
+    "note": "Vòng Series D"
+   },
+   "investment": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Series D 250 triệu USD (Nubank 150 triệu USD ~10%; M&G Catalyst 50 triệu; cổ đông hiện hữu 50 triệu)",
+    "d": "12/2024",
+    "src": "https://techcrunch.com/2024/12/16/nubank-leads-250m-round-in-african-digital-bank-tyme-at-1-5b-valuation",
+    "lab": "BC",
+    "note": ""
+   },
+   "users": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "GoTyme Bank (PH) >10 triệu; TymeBank (Nam Phi) >12 triệu khách hàng",
+    "d": "2026",
+    "src": "https://vietnam.tyme.com/",
+    "lab": "CT",
+    "note": "Số của tập đoàn, không phải người dùng tại VN"
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Thuộc tập đoàn ngân hàng số kỳ lân; Tyme lọt TIME100 Most Influential Companies 2025",
+    "d": "2025",
+    "src": "https://itviec.com/blog/inside-gotymex-premier-fintech-workplace/",
+    "lab": "SN",
+    "note": "Nội dung do GoTymeX cung cấp cho ITviec"
+   },
+   "rev_itviec": {
+    "v": 4.8,
+    "lo": null,
+    "hi": null,
+    "t": "4,8",
+    "d": "2026",
+    "src": "https://itviec.com/nha-tuyen-dung/gotymex/danh-gia",
+    "lab": "SN",
+    "note": ""
+   },
+   "rev_itviec_n": {
+    "v": 329,
+    "lo": null,
+    "hi": null,
+    "t": "329",
+    "d": "2026",
+    "src": "https://itviec.com/nha-tuyen-dung/gotymex/danh-gia",
+    "lab": "SN",
+    "note": ""
+   },
+   "rev_salary": {
+    "v": 4.6,
+    "lo": null,
+    "hi": null,
+    "t": "4,6",
+    "d": "2026",
+    "src": "https://itviec.com/nha-tuyen-dung/gotymex/danh-gia",
+    "lab": "SN",
+    "note": "ITviec: lương thưởng & phúc lợi"
+   },
+   "awards": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "ITviec Vietnam Best IT Companies 4 năm liên tiếp",
+    "d": "2025",
+    "src": "https://itviec.com/blog/inside-gotymex-premier-fintech-workplace/",
+    "lab": "SN",
+    "note": ""
+   },
+   "ben_13th": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có (pro-rata)",
+    "d": "09/2026",
+    "src": "https://apply.workable.com/gotymex/jobs/view/0A28053862.md",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_bonus": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Lương tháng 13 + thưởng theo hiệu suất",
+    "d": "09/2026",
+    "src": "https://apply.workable.com/gotymex/jobs/view/0A28053862.md",
+    "lab": "TD",
+    "note": "Một tin tuyển dụng khác ghi thưởng hiệu suất tới 2 tháng lương (chỉ thấy qua đoạn trích)"
+   },
+   "ben_equity": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có – tham gia cổ phần Tyme Group",
+    "d": "09/2026",
+    "src": "https://apply.workable.com/gotymex/jobs/view/0A28053862.md",
+    "lab": "TD",
+    "note": "'equity participation in Tyme Group'"
+   },
+   "ben_health": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có – bảo hiểm sức khỏe cao cấp",
+    "d": "09/2026",
+    "src": "https://apply.workable.com/gotymex/jobs/view/0A28053862.md",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_family": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có – bảo hiểm cao cấp cho cả gia đình",
+    "d": "09/2026",
+    "src": "https://apply.workable.com/gotymex/jobs/view/0A28053862.md",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_leave": {
+    "v": 15,
+    "lo": null,
+    "hi": null,
+    "t": "15 (+3 ốm, 1 sinh nhật, 1 Giáng sinh = 20)",
+    "d": "09/2026",
+    "src": "https://apply.workable.com/gotymex/jobs/view/0A28053862.md",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_hybrid": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có – hybrid",
+    "d": "09/2026",
+    "src": "https://apply.workable.com/gotymex/jobs/view/0A28053862.md",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_training": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Tyme Academy, coaching, English club, hackathon nội bộ, khóa học online không giới hạn",
+    "d": "2026",
+    "src": "https://vietnam.tyme.com/",
+    "lab": "CT",
+    "note": ""
+   },
+   "ben_other": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Phụ cấp ăn trưa, gửi xe, giới thiệu; tặng laptop sau 3 năm làm việc liên tục",
+    "d": "2026",
+    "src": "https://vietnam.tyme.com/",
+    "lab": "CT",
+    "note": ""
+   }
+  },
+  "sparx": {
+   "headcount": {
+    "v": 550,
+    "lo": 350,
+    "hi": 550,
+    "t": ">550",
+    "d": "2025",
+    "src": "https://sparx.com",
+    "lab": "CT",
+    "note": "Trang About ghi '>500 professionals' nhưng mục Scale ghi '>350 full-time'; Wikiwand ghi 400+"
+   },
+   "founded_vn": {
+    "v": 2011,
+    "lo": null,
+    "hi": null,
+    "t": "2011 (thuộc Virtuos)",
+    "d": "2011",
+    "src": "https://www.sparx.com/about-us/",
+    "lab": "CT",
+    "note": "Thương hiệu Sparx* có từ 01/1995; Virtuos mua tài sản & đội ngũ cốt lõi 2011 (timeline ghi 2013); năm mở studio VN ban đầu chưa xác minh"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Nhà phát hành game AAA & studio phim/TV: Activision, EA, Riot, Sony, Ubisoft, Square Enix, Xbox, Lucasfilm…",
+    "d": "2025",
+    "src": "https://sparx.com",
+    "lab": "CT",
+    "note": ""
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Virtuos chưa công bố doanh thu; >4.200 nhân viên toàn cầu",
+    "d": "07/2025",
+    "src": "https://fortune.com/2025/07/17/virtuos-layoffs-elder-scrolls-oblivion-remastered-games-list/",
+    "lab": "BC",
+    "note": "Cắt giảm ~7% (~270–300 người) 7/2025; >20 studio; trụ sở Singapore"
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Tự giới thiệu là studio game art & animation hàng đầu VN; cùng tập đoàn với Glass Egg (đã có)",
+    "d": "2025",
+    "src": "https://sparx.com",
+    "lab": "CT",
+    "note": "Credits: Call of Duty, Star Wars Jedi, League of Legends, Star Wars Rebels"
+   },
+   "awards": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Chứng nhận Great Place to Work & HRAA (2024)",
+    "d": "2024",
+    "src": "https://www.sparx.com/about-us/",
+    "lab": "CT",
+    "note": ""
+   }
+  },
+  "dxc": {
+   "headcount": {
+    "v": 1200,
+    "lo": null,
+    "hi": null,
+    "t": "~1.200",
+    "d": "không rõ (tin tuyển dụng)",
+    "src": "https://careers.dxc.com/job/22671171",
+    "lab": "SN",
+    "note": "VietnamWorks HR Insider (bài cũ): >1.100, kế hoạch 2.000–2.500 trong 3 năm"
+   },
+   "founded_vn": {
+    "v": 1994,
+    "lo": null,
+    "hi": null,
+    "t": "1994 (suy luận)",
+    "d": "2025",
+    "src": "https://careers.dxc.com/job/23257159/",
+    "lab": "SL",
+    "note": "Tin tuyển dụng DXC 2025 nêu '31 năm tại VN' → ~1994; DXC hình thành 04/2017 từ CSC + mảng ES của HPE"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Khách hàng toàn cầu & trong nước: bảo hiểm, ngân hàng, sản xuất, thương mại, khoa học đời sống",
+    "d": "2026",
+    "src": "https://www.vietnamworks.com/company/dxc-vietnam",
+    "lab": "CT",
+    "note": "Mảng: mobility, AI, SAP, hiện đại hóa ứng dụng legacy"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "DXC 13,7 tỷ USD (FY2024, kết thúc 31/03/2024)",
+    "d": "03/2024",
+    "src": "https://en.wikipedia.org/wiki/DXC_Technology",
+    "lab": "UT",
+    "note": "Theo Wikipedia; ~125.000 nhân viên (11/2024)"
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Một trong 4 cụm giao hàng lớn nhất của DXC (sau Ấn Độ, Philippines, Trung Âu)",
+    "d": "11/2021",
+    "src": "https://en.wikipedia.org/wiki/DXC_Technology",
+    "lab": "UT",
+    "note": "Theo Wikipedia; số liệu 2021"
+   },
+   "awards": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "HR Asia Best Companies to Work for in Asia 2025; Most Caring Company Award 2025",
+    "d": "2025",
+    "src": "https://careers.dxc.com/job/23257159/",
+    "lab": "SN",
+    "note": "Công ty tự công bố trong tin tuyển dụng"
+   },
+   "ben_health": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có chương trình chăm sóc sức khỏe & bảo hiểm bổ sung",
+    "d": "2026",
+    "src": "https://www.vietnamworks.com/company/dxc-vietnam",
+    "lab": "CT",
+    "note": ""
+   },
+   "ben_training": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "DXC University, kế hoạch phát triển nghề nghiệp, chương trình luân chuyển ra nước ngoài (Overseas Transfer)",
+    "d": "2026",
+    "src": "https://www.vietnamworks.com/company/dxc-vietnam",
+    "lab": "CT",
+    "note": ""
+   },
+   "ben_other": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Thưởng khi đạt chứng chỉ, chương trình ghi nhận, thể thao/yoga, hoạt động CSR",
+    "d": "2026",
+    "src": "https://www.vietnamworks.com/company/dxc-vietnam",
+    "lab": "CT",
+    "note": ""
+   }
+  },
+  "hcltech": {
+   "headcount": {
+    "v": 800,
+    "lo": null,
+    "hi": null,
+    "t": ">800",
+    "d": "2026 (trang tuyển dụng, không ghi ngày)",
+    "src": "https://careers.hcltech.com/go/Vietnam/9555655/",
+    "lab": "CT",
+    "note": "Hà Nội (Leadvisors Tower) + TP.HCM (Riverfront Financial Center); mục tiêu 2020: >3.000 trong 3 năm – chưa thấy đạt"
+   },
+   "founded_vn": {
+    "v": 2020,
+    "lo": null,
+    "hi": null,
+    "t": "2020",
+    "d": "07/2020",
+    "src": "https://careers.hcltech.com/go/Vietnam/9555655/",
+    "lab": "CT",
+    "note": "Công bố vào VN 12/2020"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "HCLTech 130.144 crore rupee (~14 tỷ USD, FY2026)",
+    "d": "03/2026",
+    "src": "https://en.wikipedia.org/wiki/HCLTech",
+    "lab": "UT",
+    "note": "Theo Wikipedia; 227.181 nhân viên (03/2026); lãi ròng ~1,8 tỷ USD (giảm)"
+   },
+   "investment": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Cam kết tuyển >3.000 người trong 3 năm; tìm khu đất 5–10 ha tại Hưng Yên cho 5.000–10.000 kỹ sư (kế hoạch)",
+    "d": "12/2020",
+    "src": "https://e.vnexpress.net/news/business/companies/indian-tech-firm-to-hire-over-3-000-people-in-vietnam-4205690.html",
+    "lab": "BC",
+    "note": "Kế hoạch Hưng Yên theo Hanoi Times (chỉ thấy đoạn trích, chưa rõ ngày/tiến độ)"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Khách hàng toàn cầu và châu Á – Thái Bình Dương (Global Development Centre Hà Nội)",
+    "d": "2026",
+    "src": "https://www.hcltech.com/en-vn/careers",
+    "lab": "SN",
+    "note": ""
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Hãng IT Ấn Độ lớn đầu tiên lập trung tâm giao hàng tại VN",
+    "d": "12/2020",
+    "src": "https://www.theregister.com/2020/12/14/new_tshirt_slogan_my_job/",
+    "lab": "BC",
+    "note": "Thời điểm 2020 Infosys, TCS, Wipro chưa có mặt tại VN"
+   },
+   "awards": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Forbes World's Best Employers 6 năm liên tiếp (cấp tập đoàn)",
+    "d": "không rõ",
+    "src": "https://careers.hcltech.com/go/Vietnam/9555655/",
+    "lab": "CT",
+    "note": "Không riêng cho VN"
+   }
+  },
+  "nttdata": {
+   "headcount": {
+    "v": 200,
+    "lo": null,
+    "hi": null,
+    "t": "200+",
+    "d": "2025–2026",
+    "src": "https://nttdata.com/vn/en/services/outsourcing-services",
+    "lab": "SN",
+    "note": "3 địa điểm Hà Nội, TP.HCM, Đà Nẵng; TopDev: quy mô 100–499"
+   },
+   "founded_vn": {
+    "v": 2007,
+    "lo": null,
+    "hi": null,
+    "t": "2007",
+    "d": "11/2007",
+    "src": "https://www.nttdata.com/jp/ja/news/release/2007/103100/",
+    "lab": "CT",
+    "note": "Thông cáo 31/10/2007 dự kiến lập 11/2007; chi nhánh Đà Nẵng 2013"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "NTT DATA 4.640 tỷ yên (~29,3 tỷ USD, FY2025)",
+    "d": "03/2026",
+    "src": "https://en.wikipedia.org/wiki/NTT_Data",
+    "lab": "UT",
+    "note": "Theo Wikipedia; 197.800 nhân viên (2025)"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Doanh nghiệp Nhật: phát triển offshore cho thị trường Nhật; hỗ trợ triển khai, bảo trì hệ thống cho DN Nhật tại VN",
+    "d": "01/2026",
+    "src": "https://www.nttdata.com/global/en/news/press-release/2026/january/012701",
+    "lab": "CT",
+    "note": ""
+   },
+   "investment": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "MOU hợp tác chiến lược với CMC Global (27/01/2026) mở rộng năng lực offshore cho thị trường Nhật",
+    "d": "01/2026",
+    "src": "https://vir.com.vn/japans-ntt-data-signs-agreement-with-cmc-global-145794.html",
+    "lab": "BC",
+    "note": "Ký cùng NTT DATA Japan"
+   },
+   "ben_bonus": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Đánh giá thưởng 2 lần/năm + xét tăng lương hằng năm",
+    "d": "2026",
+    "src": "https://topdev.vn/companies/ntt-data-vietnam-81445",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_health": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "BH sức khỏe cao cấp + BH tai nạn; khám sức khỏe hằng năm",
+    "d": "2026",
+    "src": "https://topdev.vn/companies/ntt-data-vietnam-81445",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_family": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có (gói Bảo Việt cho vợ/chồng và con)",
+    "d": "2026",
+    "src": "https://topdev.vn/companies/ntt-data-vietnam-81445",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_leave": {
+    "v": 16,
+    "lo": null,
+    "hi": null,
+    "t": "16 (+1 ngày kỷ niệm thành lập)",
+    "d": "2026",
+    "src": "https://topdev.vn/companies/ntt-data-vietnam-81445",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_training": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Đào tạo trực tiếp/online tại APAC và Nhật; cơ hội công tác nước ngoài",
+    "d": "2026",
+    "src": "https://topdev.vn/companies/ntt-data-vietnam-81445",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_other": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "100% lương trong thời gian thử việc",
+    "d": "2026",
+    "src": "https://topdev.vn/companies/ntt-data-vietnam-81445",
+    "lab": "TD",
+    "note": ""
+   }
+  },
+  "fujitsu": {
+   "headcount": {
+    "v": 156,
+    "lo": null,
+    "hi": null,
+    "t": "~156",
+    "d": "2024",
+    "src": "https://www.emis.cn/php/company-profile/VN/Fujitsu_Vietnam_Ltd__Cong_Ty_Tnhh_Fujitsu_Viet_Nam__en_9264610.html",
+    "lab": "SN",
+    "note": "HR Asia ghi 160; VietnamWorks: 100–499; chỉ pháp nhân Fujitsu Vietnam Ltd."
+   },
+   "founded_vn": {
+    "v": 1999,
+    "lo": null,
+    "hi": null,
+    "t": "1999",
+    "d": "02/1999",
+    "src": "https://www.emis.cn/php/company-profile/VN/Fujitsu_Vietnam_Ltd__Cong_Ty_Tnhh_Fujitsu_Viet_Nam__en_9264610.html",
+    "lab": "SN",
+    "note": "Thành lập 06/02/1999, 100% vốn Fujitsu Ltd.; VP Hà Nội (Keangnam), TP.HCM, Hải Phòng, Đà Nẵng"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Fujitsu ~3.500 tỷ yên (~22,1 tỷ USD, FY2025)",
+    "d": "03/2026",
+    "src": "https://en.wikipedia.org/wiki/Fujitsu",
+    "lab": "UT",
+    "note": "Theo Wikipedia; ~99.000 nhân viên (2026) – thân bài ghi ~124.000"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Doanh nghiệp: offshore cho thị trường Nhật (phát triển, bảo trì ứng dụng) và tích hợp hệ thống trong nước",
+    "d": "không rõ",
+    "src": "https://www.fujitsu.com/vn/en/services/application-services",
+    "lab": "SN",
+    "note": "Trang dịch vụ đã lưu trữ"
+   },
+   "awards": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có hồ sơ trên HR Asia Awards (năm chưa xác minh)",
+    "d": "không rõ",
+    "src": "https://hr.asia/awards/?p=7105",
+    "lab": "SN",
+    "note": ""
+   }
+  },
+  "nec": {
+   "headcount": {
+    "v": 207,
+    "lo": null,
+    "hi": null,
+    "t": "207",
+    "d": "03/2025",
+    "src": "https://vn.nec.com/en_VN/about/necvn/profile/corporate_overview.html",
+    "lab": "SN",
+    "note": "TopDev: 100–499"
+   },
+   "founded_vn": {
+    "v": 2006,
+    "lo": null,
+    "hi": null,
+    "t": "2006",
+    "d": "2006",
+    "src": "https://topdev.vn/companies/nec-vietnam-70161",
+    "lab": "TD",
+    "note": "VPĐD từ đầu thập niên 1990; tái tổ chức thành NEC Vietnam Co., Ltd. năm 2006"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "NEC 3.420 tỷ yên (~21,6 tỷ USD, FY2025)",
+    "d": "03/2026",
+    "src": "https://en.wikipedia.org/wiki/NEC",
+    "lab": "UT",
+    "note": "Theo Wikipedia; 104.194 nhân viên (2025)"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Khách hàng Nhật & APAC (offshore); SI cho chính phủ, viễn thông, bán lẻ, sản xuất, F&B tại VN",
+    "d": "2026",
+    "src": "https://topdev.vn/companies/nec-vietnam-70161",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_13th": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có",
+    "d": "2026",
+    "src": "https://topdev.vn/companies/nec-vietnam-70161",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_bonus": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "13 tháng + 0,5 tháng thưởng cuối năm + thưởng xuất sắc",
+    "d": "2026",
+    "src": "https://topdev.vn/companies/nec-vietnam-70161",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_health": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "BH sức khỏe cao cấp Bảo Việt; khám sức khỏe hằng năm",
+    "d": "2026",
+    "src": "https://topdev.vn/companies/nec-vietnam-70161",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_leave": {
+    "v": 19,
+    "lo": null,
+    "hi": null,
+    "t": "Tối đa 19",
+    "d": "2026",
+    "src": "https://topdev.vn/companies/nec-vietnam-70161",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_hybrid": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có (hybrid)",
+    "d": "2026",
+    "src": "https://topdev.vn/companies/nec-vietnam-70161",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_training": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Lớp tiếng Nhật miễn phí (1:1 với GV bản xứ), tài khoản Udemy, tài trợ thi AWS/Azure/PMP",
+    "d": "2026",
+    "src": "https://topdev.vn/companies/nec-vietnam-70161",
+    "lab": "TD",
+    "note": ""
+   }
+  },
+  "hitachids": {
+   "headcount": {
+    "v": 1000,
+    "lo": null,
+    "hi": null,
+    "t": ">1.000",
+    "d": "09/2025",
+    "src": "https://avasant.com/report/vietnam-leads-the-ai-revolution-how-hitachi-digital-services-is-shaping-the-future-of-agentic-ai/",
+    "lab": "BC",
+    "note": "Careers Hitachi DS: >1.000 tại 3 địa điểm (QTSC TP.HCM, Đà Nẵng, Hà Nội)"
+   },
+   "founded_vn": {
+    "v": 2000,
+    "lo": null,
+    "hi": null,
+    "t": "2000",
+    "d": "2000",
+    "src": "https://hitachids.com/careers/our-people/vietnam/",
+    "lab": "CT",
+    "note": "Global CyberSoft lập 07/2000; vào Hitachi 10/2014; đổi tên Hitachi Vantara VN 01/2020; Hitachi Digital Services từ 11/2023"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Hitachi 10.590 tỷ yên (~66,9 tỷ USD, FY2025)",
+    "d": "03/2026",
+    "src": "https://en.wikipedia.org/wiki/Hitachi",
+    "lab": "UT",
+    "note": "Theo Wikipedia; 287.901 nhân viên; Hitachi dự kiến gộp GlobalLogic + Hitachi DS thành Hitachi Digital từ 01/04/2027"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": ">120 khách hàng & đối tác toàn cầu: sản xuất/bán dẫn, năng lượng, đường sắt, ô tô; GCC của khách hàng",
+    "d": "09/2025",
+    "src": "https://avasant.com/report/vietnam-leads-the-ai-revolution-how-hitachi-digital-services-is-shaping-the-future-of-agentic-ai/",
+    "lab": "BC",
+    "note": ""
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Trung tâm giao hàng lớn thứ 2 toàn cầu của Hitachi DS (sau Ấn Độ)",
+    "d": "09/2025",
+    "src": "https://avasant.com/report/vietnam-leads-the-ai-revolution-how-hitachi-digital-services-is-shaping-the-future-of-agentic-ai/",
+    "lab": "BC",
+    "note": ""
+   },
+   "ben_13th": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có (theo hồ sơ: cho nhân viên hiệu suất cao)",
+    "d": "2026",
+    "src": "https://www.vietnamworks.com/company/hitachidigitalservices",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_health": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "BH sức khỏe & tai nạn; gói BH quốc tế bổ sung",
+    "d": "2026",
+    "src": "https://www.vietnamworks.com/company/hitachidigitalservices",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_family": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có, cho cấp quản lý trở lên",
+    "d": "2026",
+    "src": "https://www.vietnamworks.com/company/hitachidigitalservices",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_hybrid": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có (hybrid, linh hoạt thời gian & địa điểm)",
+    "d": "2026",
+    "src": "https://www.vietnamworks.com/company/hitachidigitalservices",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_training": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Trung tâm đào tạo nội bộ, e-learning; kỹ thuật, quản lý, tiếng Anh, tiếng Nhật, kỹ năng mềm; cơ hội onsite",
+    "d": "2026",
+    "src": "https://www.vietnamworks.com/company/hitachidigitalservices",
+    "lab": "TD",
+    "note": ""
+   }
+  },
+  "evolable": {
+   "headcount": {
+    "v": 1000,
+    "lo": null,
+    "hi": null,
+    "t": "~1.000 (số cũ)",
+    "d": "~2018",
+    "src": "https://www.wantedly.com/companies/evolable/about",
+    "lab": "CT",
+    "note": "Đạt ~1.000 sau 6 năm từ 2012; TopDev: '>850 nhân viên đã tuyển'; chưa thấy số 2025–2026"
+   },
+   "founded_vn": {
+    "v": 2012,
+    "lo": null,
+    "hi": null,
+    "t": "2012",
+    "d": "03/2012",
+    "src": "https://www.wantedly.com/companies/evolable/about",
+    "lab": "CT",
+    "note": "Lập tại TP.HCM; thêm Hà Nội, Đà Nẵng, VP bán hàng Mỹ (2016)"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có liên hệ Evolable Asia Co., Ltd. (Nhật, niêm yết TSE First Section từ 2017)",
+    "d": "không rõ",
+    "src": "https://www.wantedly.com/companies/evolable/about",
+    "lab": "CT",
+    "note": "Chưa xác minh doanh thu và quan hệ sở hữu hiện tại"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Khách hàng Nhật (offshore Lab-type, đội riêng)",
+    "d": "không rõ",
+    "src": "https://www.wantedly.com/companies/evolable/about",
+    "lab": "CT",
+    "note": ""
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Một trong các công ty IT vốn Nhật lớn tại Đông Nam Á (tự mô tả)",
+    "d": "không rõ",
+    "src": "https://topdev.vn/companies/evolable-asia-10-67465",
+    "lab": "TD",
+    "note": ""
+   }
+  },
+  "savvycom": {
+   "headcount": {
+    "v": 585,
+    "lo": null,
+    "hi": null,
+    "t": "~585",
+    "d": "Q2/2026",
+    "src": "https://www.reveliolabs.com/companies/savvycom/employees/",
+    "lab": "UT",
+    "note": "Revelio Labs ước tính toàn công ty, ~98% ở Đông Nam Á (~570); 614 (2023), 626 (2024), 571 (2025); công ty không công bố số chính thức"
+   },
+   "founded_vn": {
+    "v": 2009,
+    "lo": null,
+    "hi": null,
+    "t": "2009",
+    "d": "2009",
+    "src": "https://savvycomsoftware.com/about-us/",
+    "lab": "CT",
+    "note": "Thành lập tại Hà Nội, sáng lập Đặng Thị Vân"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Doanh nghiệp trong và ngoài nước; tài chính–ngân hàng, y tế, bán lẻ, giáo dục, sản xuất, logistics (Samsung, J&J, SCG, Rakuten)",
+    "d": "2026",
+    "src": "https://savvycomsoftware.com/about-us/",
+    "lab": "CT",
+    "note": ""
+   },
+   "users": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": ">100 khách hàng doanh nghiệp tại >30 quốc gia",
+    "d": "2026",
+    "src": "https://savvycomsoftware.com/",
+    "lab": "CT",
+    "note": ""
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "7 văn phòng (VN, Mỹ, Úc, Nhật, Hàn, Singapore, Thái Lan); ký 7 MoU chiến lược năm 2025 (Viettel IDC, SoftBank, FPT Aptech…)",
+    "d": "2025",
+    "src": "https://savvycomsoftware.com/?p=58198",
+    "lab": "CT",
+    "note": ""
+   },
+   "awards": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "AusCham Business Awards 2024–2025: Best Place to Work",
+    "d": "2025",
+    "src": "https://savvycomsoftware.com/?p=58198",
+    "lab": "CT",
+    "note": "Cùng năm: CSI 100 doanh nghiệp bền vững"
+   }
+  },
+  "axonactive": {
+   "headcount": {
+    "v": 650,
+    "lo": null,
+    "hi": null,
+    "t": ">650 kỹ sư",
+    "d": "2026",
+    "src": "https://www.axonactive.com/about-us",
+    "lab": "CT",
+    "note": "TopCV ghi quy mô 500–1.000; Revelio ước 1.442 (2026) – có thể gộp nhầm"
+   },
+   "founded_vn": {
+    "v": 2009,
+    "lo": null,
+    "hi": null,
+    "t": "2009",
+    "d": "2009",
+    "src": "https://www.axonactive.com/about-us",
+    "lab": "CT",
+    "note": "Đội phát triển đầu tiên 2008; chính thức thành lập tại TP.HCM 2009"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Doanh nghiệp Thụy Sĩ và Mỹ (phục vụ qua Lucerne, San Francisco); >40 khách hàng dài hạn",
+    "d": "2026",
+    "src": "https://www.axonactive.com/about-us",
+    "lab": "CT",
+    "note": ""
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "4 văn phòng VN (TP.HCM ×2, Đà Nẵng, Cần Thơ) + Lucerne, San Francisco",
+    "d": "2026",
+    "src": "https://www.axonactive.com/about-us",
+    "lab": "CT",
+    "note": ""
+   },
+   "awards": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Computerworld Best Places to Work in IT 2024, 2025, 2026 (4 năm liên tiếp từ 2023)",
+    "d": "2026",
+    "src": "https://www.axonactive.com/about-us",
+    "lab": "CT",
+    "note": ""
+   }
+  },
+  "ominext": {
+   "headcount": {
+    "v": 700,
+    "lo": null,
+    "hi": null,
+    "t": ">700",
+    "d": "không rõ",
+    "src": "https://ominext.com/en/overview",
+    "lab": "CT",
+    "note": "Trang công ty ghi '+700 employees', có thể gồm văn phòng Nhật/Hàn và cả OmiGroup; Village.ai/Prospeo ghi 100–200 cho Ominext, ZoomInfo 501–1.000 cho OmiGroup"
+   },
+   "founded_vn": {
+    "v": 2012,
+    "lo": null,
+    "hi": null,
+    "t": "2012",
+    "d": "2012",
+    "src": "https://www.ominext.com/en/our-new/ominext-11-years-of-bravery-and-the-dream-of-digital-health",
+    "lab": "SN",
+    "note": "Bài kỷ niệm 11 năm (02/2023)"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Bệnh viện, phòng khám (~7.000), nhà thuốc (~4.500), viện y tế; thị trường Nhật Bản, Hàn Quốc",
+    "d": "2026",
+    "src": "https://ominext.com/en",
+    "lab": "CT",
+    "note": "Văn phòng Hà Nội, TP.HCM, Tokyo, Osaka, Seoul"
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "OmiGroup: 3 hạng mục VINASA Top 10 DN công nghệ số 2025 (y tế, chuyển đổi số, AI)",
+    "d": "10/2025",
+    "src": "https://www.ominext.com/en/our-new/omigroup-honored-with-three-prestigious-awards-at-the-2025-vietnam-top-10-digital-technology-companies-ceremony",
+    "lab": "SN",
+    "note": ""
+   }
+  },
+  "vmo": {
+   "headcount": {
+    "v": 1100,
+    "lo": null,
+    "hi": null,
+    "t": ">1.100",
+    "d": "2025",
+    "src": "https://www.alten.com/country/vietnam/",
+    "lab": "SN",
+    "note": "ALTEN Việt Nam (chủ yếu VMO), 79% kỹ sư; ITviec ghi 1000+"
+   },
+   "founded_vn": {
+    "v": 2012,
+    "lo": null,
+    "hi": null,
+    "t": "2012",
+    "d": "2012",
+    "src": "https://www.cbinsights.com/company/vmo",
+    "lab": "SN",
+    "note": "Trụ sở TTC Tower, Hà Nội"
+   },
+   "revenue": {
+    "v": 613,
+    "lo": null,
+    "hi": null,
+    "t": "~613 (20,5 triệu EUR)",
+    "d": "2025",
+    "src": "https://www.alten.com/country/vietnam/",
+    "lab": "SN",
+    "note": "Doanh thu ALTEN công bố cho hoạt động tại VN; quy đổi 1 EUR≈1,16 USD, 25.790 đ/USD; ZoomInfo ước VMO <5 triệu USD (lỗi thời)"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "ALTEN 4,10 tỷ EUR (2025)",
+    "d": "2025",
+    "src": "https://www.vmogroup.com/",
+    "lab": "CT",
+    "note": "ALTEN ~57.400 nhân viên, 51.000 kỹ sư toàn cầu"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Doanh nghiệp toàn cầu, có Fortune 500; >200 khách hàng; ngân hàng–tài chính, y tế, giáo dục, logistics, bán lẻ, BĐS, startup",
+    "d": "2026",
+    "src": "https://www.vmogroup.com/",
+    "lab": "CT",
+    "note": "VMO Japan: Tokyo, Osaka, Fukuoka"
+   },
+   "investment": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Được ALTEN (Pháp) mua lại; DFDL tư vấn cho ALTEN",
+    "d": "không rõ",
+    "src": "https://dfdl.com/?p=60246",
+    "lab": "SN",
+    "note": "Chưa xác minh năm hoàn tất và giá trị"
+   }
+  },
+  "hblab": {
+   "headcount": {
+    "v": 635,
+    "lo": 635,
+    "hi": 700,
+    "t": ">635–700",
+    "d": "2025–2026",
+    "src": "https://hblab.vn/about-hblab/",
+    "lab": "CT",
+    "note": "Trang công ty: 635+ nhân sự tất cả chi nhánh (VN, Nhật, Hàn, Singapore); báo DĐDN 11/2025: >700; Revelio ước 880 (2025)"
+   },
+   "founded_vn": {
+    "v": 2015,
+    "lo": null,
+    "hi": null,
+    "t": "2015",
+    "d": "13/05/2015",
+    "src": "https://hblab.vn/about-hblab/",
+    "lab": "CT",
+    "note": "Khởi đầu 20 nhân sự"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Chủ yếu doanh nghiệp Nhật (DMM, Nissan, Gakken, Trial) và Mỹ (Toyota Motor NA); bán lẻ, ERP, fintech, AI/blockchain, offshore",
+    "d": "2026",
+    "src": "https://hblab.vn/",
+    "lab": "CT",
+    "note": ""
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Vietnam Top 10 Tech & Map 10/2025: hạng 1 nhóm nền tảng & ứng dụng AI; Top 10 ICT 09/2024; CMMI Level 3 Security (11/2026)",
+    "d": "2026",
+    "src": "https://hblab.vn/about-hblab/",
+    "lab": "CT",
+    "note": ""
+   },
+   "awards": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Top 100 Nơi làm việc tốt nhất VN 2025 (Anphabe, khối DN vừa); Top 10 ngành CNTT–Phần mềm",
+    "d": "11/2025",
+    "src": "https://diendandoanhnghiep.vn/hblab-lot-top-100-noi-lam-viec-tot-nhat-viet-nam-2025-10165369.html",
+    "lab": "BC",
+    "note": ""
+   },
+   "ben_other": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Sport Day, du lịch hằng năm, team building, chương trình cho gia đình nhân viên",
+    "d": "11/2025",
+    "src": "https://diendandoanhnghiep.vn/hblab-lot-top-100-noi-lam-viec-tot-nhat-viet-nam-2025-10165369.html",
+    "lab": "BC",
+    "note": ""
+   },
+   "ben_training": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Đào tạo chuyên môn, hỗ trợ chứng chỉ quốc tế",
+    "d": "11/2025",
+    "src": "https://diendandoanhnghiep.vn/hblab-lot-top-100-noi-lam-viec-tot-nhat-viet-nam-2025-10165369.html",
+    "lab": "BC",
+    "note": ""
+   }
+  },
+  "cmcglobal": {
+   "headcount": {
+    "v": 3000,
+    "lo": null,
+    "hi": null,
+    "t": ">3.000 kỹ sư có chứng chỉ",
+    "d": "2025–2026",
+    "src": "https://cmcglobal.com.vn/about-us/",
+    "lab": "CT",
+    "note": "Số 'Certified Engineers' trên trang công ty, có thể gồm nhân sự nước ngoài; đạt 1.000 nhân sự 05/2020; mục tiêu 10.000 năm 2028"
+   },
+   "founded_vn": {
+    "v": 2017,
+    "lo": null,
+    "hi": null,
+    "t": "2017 (khởi đầu 2016)",
+    "d": "03/2017",
+    "src": "https://cmcglobal.com.vn/about-us/",
+    "lab": "CT",
+    "note": "2016 là khối thuộc CMC Corp (50 người); pháp nhân 03/2017"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "CMC Corp ~10.554 tỷ đồng (cộng ngang các đơn vị, FY2025 04/2025–03/2026, +17%); hợp nhất 9.560,7 tỷ (+16,6%)",
+    "d": "03/2026",
+    "src": "https://thitruongtaichinhtiente.vn/cmc-vuot-moc-doanh-thu-10-500-ty-dong-loi-nhuan-tang-23-trong-nam-tai-chinh-2025-83256.html",
+    "lab": "SN",
+    "note": "Kế hoạch FY2026 khối CMC Global 2.044 tỷ đồng (báo chí); CMC tập đoàn 5.825 người cuối 2025"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": ">300 khách hàng tại >30 quốc gia; ngân hàng–tài chính, ô tô, logistics, sản xuất, y tế, fintech; startup đến Fortune 500",
+    "d": "2026",
+    "src": "https://cmcglobal.com.vn/about-us/",
+    "lab": "CT",
+    "note": ""
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Mục tiêu 500 triệu USD doanh thu, 10.000 nhân sự năm 2028; >10 văn phòng (Nhật, Hàn, Singapore, Malaysia, Mỹ, Đức); Globee, ATEA 2024",
+    "d": "03/2025",
+    "src": "https://vietnamnet.vn/cmc-global-vuon-ra-quoc-te-thu-hut-nhan-tai-toan-cau-2378127.html",
+    "lab": "BC",
+    "note": ""
+   }
+  },
+  "kaopiz": {
+   "headcount": {
+    "v": 732,
+    "lo": null,
+    "hi": null,
+    "t": "~730",
+    "d": "06/2026",
+    "src": "https://kaopiz.com/en/about/",
+    "lab": "SL",
+    "note": "811 toàn hệ thống (06/2026) trừ Kaopiz Inc. (Nhật) 79; Kaopiz Software 603; trang công ty cũng ghi '1000+'; VnExpress: >700 kỹ sư cuối 2025"
+   },
+   "founded_vn": {
+    "v": 2014,
+    "lo": null,
+    "hi": null,
+    "t": "2014",
+    "d": "29/09/2014",
+    "src": "https://kaopiz.com/en/about/",
+    "lab": "CT",
+    "note": ""
+   },
+   "revenue": {
+    "v": 348,
+    "lo": null,
+    "hi": null,
+    "t": "~348 (13,5 triệu USD)",
+    "d": "2025",
+    "src": "https://e.vnexpress.net/news/business/kaopiz-expands-regional-presence-with-new-singapore-office-4995022.html",
+    "lab": "BC",
+    "note": "Doanh thu toàn hệ thống (có thể gồm Nhật)"
+   },
+   "growth": {
+    "v": 43,
+    "lo": null,
+    "hi": null,
+    "t": "+43%",
+    "d": "2025",
+    "src": "https://e.vnexpress.net/news/business/kaopiz-expands-regional-presence-with-new-singapore-office-4995022.html",
+    "lab": "BC",
+    "note": "VnEconomy (06/2026) ghi +50%"
+   },
+   "charter": {
+    "v": 30.9,
+    "lo": null,
+    "hi": null,
+    "t": "~30,9 (1,2 triệu USD)",
+    "d": "2026",
+    "src": "https://kaopiz.com/en/about/",
+    "lab": "CT",
+    "note": "Vốn đăng ký Kaopiz Holdings"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Doanh nghiệp Nhật là thị trường lớn nhất (JFE, Toyota Tsusho…); VN, Singapore, Úc; y tế, giáo dục, tài chính, bán lẻ",
+    "d": "2026",
+    "src": "https://kaopiz.com/en/about/",
+    "lab": "CT",
+    "note": ""
+   },
+   "users": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "~500 khách hàng, ~1.000 dự án",
+    "d": "2026",
+    "src": "https://kaopiz.com/en/",
+    "lab": "CT",
+    "note": ""
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Sao Khuê 2025 (7 năm liên tiếp); 3 giải Vietnam Top 10 Tech & Map 2025; Globee 2026 Gold",
+    "d": "2026",
+    "src": "https://kaopiz.com/en/about/",
+    "lab": "CT",
+    "note": ""
+   },
+   "investment": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Lập Kaopiz Global 08/2025; mở văn phòng Singapore 11/2025",
+    "d": "12/2025",
+    "src": "https://e.vnexpress.net/news/business/kaopiz-expands-regional-presence-with-new-singapore-office-4995022.html",
+    "lab": "BC",
+    "note": ""
+   }
+  },
+  "endava": {
+   "headcount": {
+    "v": 500,
+    "lo": null,
+    "hi": null,
+    "t": ">500",
+    "d": "2026",
+    "src": "https://topdev.vn/companies/endava-vietnam-76377",
+    "lab": "TD",
+    "note": "ITviec ghi 1000+ (SN); DEK toàn cầu 660 người khi bị mua (2023), VN là văn phòng lớn nhất"
+   },
+   "founded_vn": {
+    "v": 2023,
+    "lo": null,
+    "hi": null,
+    "t": "2023 (Endava); DEK VN có trước",
+    "d": "2023",
+    "src": "https://topdev.vn/companies/endava-vietnam-76377",
+    "lab": "TD",
+    "note": "DEK Vietnam tuyển dụng tại TP.HCM ít nhất từ 2017; DEK thành lập 1999 tại Melbourne"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Endava dự báo FY2026 (đến 06/2026) 721,8–725,8 triệu GBP (−5 đến −6%)",
+    "d": "05/2026",
+    "src": "https://investors.endava.com/sec-filings/content/0001656081-26-000015/endavapressreleaseq3fy26.htm",
+    "lab": "CT",
+    "note": "11.225 nhân sự toàn cầu (31/03/2026); Q3 FY26 178,5 triệu GBP (−8,4%)"
+   },
+   "investment": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Endava mua DEK (gồm DEK Vietnam Company Ltd), giá không công bố",
+    "d": "05/2023",
+    "src": "https://www.endava.com/who-we-are/newsroom/endava-continues-asia-pacific-expansion-announcing-the-acquisition-of-dek",
+    "lab": "CT",
+    "note": "Endava định hướng VN thành một trung tâm giao hàng lớn"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Viễn thông (hãng thiết bị mạng toàn cầu, Telstra), thanh toán, ngân hàng, bảo hiểm, y tế, bán lẻ",
+    "d": "2026",
+    "src": "https://www.endava.com/who-we-are/newsroom/endava-continues-asia-pacific-expansion-announcing-the-acquisition-of-dek",
+    "lab": "CT",
+    "note": ""
+   },
+   "ben_13th": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có",
+    "d": "2026",
+    "src": "https://topdev.vn/companies/endava-vietnam-76377",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_health": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Bảo hiểm sức khỏe cao cấp, khám định kỳ",
+    "d": "2026",
+    "src": "https://topdev.vn/companies/endava-vietnam-76377",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_hybrid": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Hybrid, giờ linh hoạt",
+    "d": "2026",
+    "src": "https://topdev.vn/companies/endava-vietnam-76377",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_training": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Udemy, Pluralsight, O'Reilly; khóa tiếng Anh",
+    "d": "2026",
+    "src": "https://topdev.vn/companies/endava-vietnam-76377",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_other": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Quy đổi phép chưa dùng ra tiền; thưởng giới thiệu; du lịch hằng năm",
+    "d": "2026",
+    "src": "https://topdev.vn/companies/endava-vietnam-76377",
+    "lab": "TD",
+    "note": ""
+   }
+  },
+  "misa": {
+   "founded_vn": {
+    "v": 1994,
+    "lo": null,
+    "hi": null,
+    "t": "1994",
+    "d": "1994",
+    "src": "https://special.nhandan.vn/MISA-thuong-hieu-quoc-gia/index.html",
+    "lab": "BC",
+    "note": "Khởi nghiệp cuối 1994 (Lữ Thành Long, Nguyễn Xuân Hoàng); MISA JSC chính thức thành lập 22/4/2002"
+   },
+   "headcount": {
+    "v": 2000,
+    "lo": null,
+    "hi": null,
+    "t": ">2.000",
+    "d": "10/2020",
+    "src": "https://viettimes.vn/lai-khung-nhu-misa-cua-ong-lu-thanh-long-cu-4-dong-doanh-thu-lai-bo-tui-1-dong-loi-494579.html",
+    "lab": "BC",
+    "note": "Số cũ (2020), toàn công ty; chưa thấy số 2025–2026"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "SME, hộ kinh doanh, đơn vị hành chính sự nghiệp/chính quyền",
+    "d": "11/2024",
+    "src": "https://special.nhandan.vn/MISA-thuong-hieu-quoc-gia/index.html",
+    "lab": "BC",
+    "note": "FinGov phục vụ ~50.000 đơn vị HCSN tại 63 tỉnh"
+   },
+   "users": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "~350.000 tổ chức/doanh nghiệp + 3,5 triệu khách hàng cá nhân",
+    "d": "11/2024",
+    "src": "https://special.nhandan.vn/MISA-thuong-hieu-quoc-gia/index.html",
+    "lab": "BC",
+    "note": "MISA AMIS >270.000 doanh nghiệp (01/2025)"
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Phần mềm kế toán: thị phần 33% (Q2/2025); MISA SME gần 50% phân khúc",
+    "d": "10/2025",
+    "src": "https://thuonghieucongluan.com.vn/misa-doanh-nghiep-dan-dau-ve-giai-phap-tai-chinh-ke-toan-quan-tri-doanh-nghiep-va-phat-trien-ai-a284789.html",
+    "lab": "BC",
+    "note": "254.556 KH kế toán (7T/2025), dự kiến 283.385 cuối 2025"
+   },
+   "investment": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Cam kết 2.500 tỷ đồng/5 năm xây LLM tiếng Việt ≥100 tỷ tham số",
+    "d": "01/2025",
+    "src": "https://doanhnhan.baophapluat.vn/misa-nhan-nhiem-vu-chien-luoc-quoc-gia-lam-chu-cong-nghe-ai-80249.html",
+    "lab": "BC",
+    "note": "Có nhà máy AI trên nền tảng NVIDIA"
+   }
+  },
+  "hpt": {
+   "revenue": {
+    "v": 1932,
+    "lo": null,
+    "hi": null,
+    "t": "1.932",
+    "d": "NTC 2025",
+    "src": "https://hpt.vn/en/news/hpt-exceeds-2025-business-targets-approves-20-dividend-and-accelerates-2025-2030-breakthrough-strategy/15967",
+    "lab": "CT",
+    "note": "138% kế hoạch; LNTT 38 tỷ (+~25%); cổ tức 20%; cơ cấu dịch chuyển sang phần mềm & dịch vụ"
+   },
+   "growth": {
+    "v": 40,
+    "lo": null,
+    "hi": null,
+    "t": ">40",
+    "d": "NTC 2025",
+    "src": "https://cafef.vn/hpt-hoan-thanh-vuot-ke-hoach-2025-tra-co-tuc-20-va-tang-toc-chien-luoc-dot-pha-18826080510291684.chn",
+    "lab": "BC",
+    "note": "Tăng trưởng doanh thu so với năm trước"
+   },
+   "founded_vn": {
+    "v": 1994,
+    "lo": null,
+    "hi": null,
+    "t": "1994",
+    "d": "1994",
+    "src": "https://hpt.vn/en/news/hpt-exceeds-2025-business-targets-approves-20-dividend-and-accelerates-2025-2030-breakthrough-strategy/15967",
+    "lab": "SL",
+    "note": "Suy từ việc 2025 là năm đầu sau mốc kỷ niệm 30 năm"
+   },
+   "headcount": {
+    "v": 463,
+    "lo": null,
+    "hi": null,
+    "t": "~463",
+    "d": "2025",
+    "src": "https://www.emis.com/php/company-profile/VN/HPT_Vietnam_Corporation__Cong_Ty_Co_Phan_Dich_Vu_Cong_Nghe_Tin_Hoc_Hpt__en_3303308.html",
+    "lab": "SN",
+    "note": "Ước tính EMIS, chưa đối chiếu báo cáo chính thức"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Doanh nghiệp, tổ chức (tích hợp hệ thống, dịch vụ bảo mật được quản lý MSSP)",
+    "d": "2025",
+    "src": "https://hpt.vn/en/news/hpt-exceeds-2025-business-targets-approves-20-dividend-and-accelerates-2025-2030-breakthrough-strategy/15967",
+    "lab": "SL",
+    "note": ""
+   },
+   "awards": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Top 10 Nơi làm việc tốt nhất VN 2024 ngành CNTT-VT; Top 250 MSSP toàn cầu; HSOC – Make in Viet Nam 2025",
+    "d": "2024–2025",
+    "src": "https://hpt.vn/en/news/hpt-exceeds-2025-business-targets-approves-20-dividend-and-accelerates-2025-2030-breakthrough-strategy/15967",
+    "lab": "CT",
+    "note": "Top 10 DN ESG Việt Nam xanh 2026 (baodautu)"
+   }
+  },
+  "hipt": {
+   "revenue": {
+    "v": 481,
+    "lo": null,
+    "hi": null,
+    "t": "480,94 (6T/2025)",
+    "d": "6T/2025",
+    "src": "https://www.dnse.com.vn/senses/tin-tuc/bctc-quy-22025-hig-tang-truong-but-pha-loi-nhuan-nua-dau-nam-dat-139-ty-dong-gap-1-lan-so-voi-cung-ky-35105434",
+    "lab": "BC",
+    "note": "LNST 6T 13,9 tỷ (+155%); đoạn trích tìm kiếm ghi 9T niên độ 04–12/2024 đạt 987,7 tỷ (+31%) → cả năm ~>1.000 tỷ"
+   },
+   "charter": {
+    "v": 225.59,
+    "lo": null,
+    "hi": null,
+    "t": "225,59",
+    "d": "06/2025",
+    "src": "https://www.dnse.com.vn/senses/tin-tuc/bctc-quy-22025-hig-tang-truong-but-pha-loi-nhuan-nua-dau-nam-dat-139-ty-dong-gap-1-lan-so-voi-cung-ky-35105434",
+    "lab": "BC",
+    "note": ""
+   },
+   "valuation": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "~316 tỷ đồng vốn hóa",
+    "d": "01/08/2025",
+    "src": "https://www.dnse.com.vn/senses/tin-tuc/bctc-quy-22025-hig-tang-truong-but-pha-loi-nhuan-nua-dau-nam-dat-139-ty-dong-gap-1-lan-so-voi-cung-ky-35105434",
+    "lab": "SL",
+    "note": "Giá 14.000 đ × ~22,56 triệu CP"
+   },
+   "investment": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Chủ tịch Lê Hải Đoàn đăng ký mua thêm >1 triệu CP (04/2025); PCT thường trực mới Phạm Trung Kiên (cựu Viettel)",
+    "d": "07/2025",
+    "src": "https://www.tinnhanhchungkhoan.vn/tap-doan-hipt-tag142536.html",
+    "lab": "BC",
+    "note": ""
+   }
+  },
+  "etc": {
+   "headcount": {
+    "v": null,
+    "lo": 501,
+    "hi": 1000,
+    "t": "501–1.000",
+    "d": "không rõ",
+    "src": "https://itviec.com/companies/etc-technology-systems",
+    "lab": "SN",
+    "note": "Quy mô toàn công ty theo ITviec; không rõ tỷ lệ nhân sự công nghệ"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Khối Chính phủ, ngân hàng, doanh nghiệp lớn",
+    "d": "2025",
+    "src": "https://baodautu.vn/etc-nhan-danh-hieu-top-10-cong-ty-cong-nghe-uy-tin-nam-2025-d347217.html",
+    "lab": "SN",
+    "note": ""
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Top 10 Công ty Công nghệ uy tín 2025; Top 3 nhà cung cấp giải pháp chuyển đổi số uy tín 2026 (Vietnam Report); Thương hiệu Quốc gia 2026",
+    "d": "2025–2026",
+    "src": "https://cafef.vn/noi-luc-phia-sau-san-pham-etc-dat-thuong-hieu-quoc-gia-2026-188261019170451318.chn",
+    "lab": "BC",
+    "note": "Hợp tác Cisco về trung tâm dữ liệu bảo mật"
+   }
+  },
+  "onemount": {
+   "founded_vn": {
+    "v": 2019,
+    "lo": null,
+    "hi": null,
+    "t": "2019",
+    "d": "2019",
+    "src": "https://e.vnexpress.net/news/business/one-mount-develops-comprehensive-technology-ecosystem-4373737.html",
+    "lab": "BC",
+    "note": "Ra mắt mùa thu 2019; Vingroup thoái toàn bộ vốn 03/2022"
+   },
+   "charter": {
+    "v": 5400,
+    "lo": null,
+    "hi": null,
+    "t": ">5.400 (~206 triệu USD)",
+    "d": "08/2025",
+    "src": "https://theinvestor.vn/former-techcombank-exec-appointed-ceo-of-technology-major-one-mount-group-d16525.html",
+    "lab": "BC",
+    "note": "CEO mới Phùng Quang Hưng (cựu PTGĐ Techcombank) 08/2025"
+   },
+   "investment": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Cam kết 200–500 triệu USD xây hạ tầng blockchain Layer 1; nắm 38% MobiFone Digital Payment",
+    "d": "2025",
+    "src": "https://theinvestor.vn/former-techcombank-exec-appointed-ceo-of-technology-major-one-mount-group-d16525.html",
+    "lab": "BC",
+    "note": ""
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Người tiêu dùng (ví, loyalty), cửa hàng tạp hóa (B2B), người mua bất động sản",
+    "d": "2025",
+    "src": "https://theinvestor.vn/former-techcombank-exec-appointed-ceo-of-technology-major-one-mount-group-d16525.html",
+    "lab": "BC",
+    "note": ""
+   },
+   "users": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "VinShop số hóa >80.000 tạp hóa; VinID hàng triệu người dùng/tháng",
+    "d": "10/2021",
+    "src": "https://e.vnexpress.net/news/business/one-mount-develops-comprehensive-technology-ecosystem-4373737.html",
+    "lab": "BC",
+    "note": "Số cũ (2021)"
+   }
+  },
+  "vietnamobile": {
+   "founded_vn": {
+    "v": 2009,
+    "lo": null,
+    "hi": null,
+    "t": "2009",
+    "d": "09/04/2009",
+    "src": "https://www.vietnamobile.com.vn/en/about-us",
+    "lab": "CT",
+    "note": ""
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Thuê bao di động cá nhân trên toàn quốc",
+    "d": "2026",
+    "src": "https://www.vietnamobile.com.vn/en/about-us",
+    "lab": "CT",
+    "note": ""
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Nhà mạng tư nhân duy nhất; mục tiêu Top 3 hạ tầng dữ liệu VN năm 2026; trúng đấu giá khối băng tần 900 MHz (09/2026)",
+    "d": "2026",
+    "src": "https://www.vietnamobile.com.vn/en/about-us",
+    "lab": "CT",
+    "note": "CEO người Việt đầu tiên Nguyễn Hiền Phương (10/2025)"
+   }
+  },
+  "cmctelecom": {
+   "revenue": {
+    "v": 3425,
+    "lo": null,
+    "hi": null,
+    "t": "~3.425 (suy từ mục tiêu)",
+    "d": "NTC 2025",
+    "src": "https://stockbiz.vn/tin-tuc/cmg-len-ke-hoach-tang-truong-tap-trung-phat-trien-ha-tang-so/40897234",
+    "lab": "SL",
+    "note": "Mục tiêu NTC2026 (4/2026–3/2027) >4.007 tỷ, +~17% → nền NTC2025 ~3.425 tỷ"
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Tập đoàn CMC 9.561 tỷ đồng (NTC2025, +16,5%)",
+    "d": "31/03/2026",
+    "src": "https://doanhnhan.baophapluat.vn/tap-doan-cmc-cmg-thay-tong-giam-doc-loi-nhuan-nam-tai-chinh-2025-vuot-ke-hoach.html",
+    "lab": "BC",
+    "note": "Niên độ 1/4/2025–31/3/2026; CMC đã có trong danh sách (id cmc)"
+   },
+   "investment": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "CMC dự kiến đầu tư 3.440,6 tỷ năm 2026 (gồm Hyperscale Data Center tại Khu CNC TP.HCM)",
+    "d": "07/2026",
+    "src": "https://stockbiz.vn/tin-tuc/cmg-len-ke-hoach-tang-truong-tap-trung-phat-trien-ha-tang-so/40897234",
+    "lab": "BC",
+    "note": "Cấp tập đoàn; 2025 thực hiện 987,5 tỷ"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Doanh nghiệp (internet, kênh thuê riêng, data center, cloud)",
+    "d": "2026",
+    "src": "https://stockbiz.vn/tin-tuc/cmg-len-ke-hoach-tang-truong-tap-trung-phat-trien-ha-tang-so/40897234",
+    "lab": "SL",
+    "note": ""
+   }
+  },
+  "fptsmartcloud": {
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": ">200 doanh nghiệp lớn tại 15 quốc gia (vd MB Bank, SeABank, FWD, Home Credit) và chính phủ",
+    "d": "2025",
+    "src": "https://vnexpress.net/cong-ty-fpt-smart-cloud-4915084.html",
+    "lab": "CT",
+    "note": "Khách hàng tiêu biểu theo fptsmartcloud.com"
+   },
+   "investment": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "FPT AI Factory: 200 triệu USD tại Hà Nội + 200 triệu USD tại Nhật (11/2024); Sumitomo và SBI mỗi bên 20% FPT Smart Cloud Japan",
+    "d": "2024–2025",
+    "src": "https://vneconomy.vn/dat-cuoc-vao-ai-fpt-xay-dung-nha-may-ai-200-trieu-usd-tai-nhat-ban.htm",
+    "lab": "SN",
+    "note": ""
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Tập đoàn FPT 70.113 tỷ đồng (2025, +11,6%); LNTT 13.039 tỷ",
+    "d": "2025",
+    "src": "https://nhadautu.vn/fpt-bao-lai-hon-13000-ty-dong-nam-2025-d102574.html",
+    "lab": "SN",
+    "note": "FPT đã có trong danh sách (id fptcorp)"
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Đối tác cấp cao Microsoft, Google, VMware, Check Point; 100+ dịch vụ cloud/AI; tự định vị là nhà xây hạ tầng đám mây quốc gia",
+    "d": "2026",
+    "src": "https://fptsmartcloud.com/",
+    "lab": "CT",
+    "note": "Bao gồm FPT.AI (FPT AI đã nằm trong excluded_already)"
+   }
+  },
+  "trustingsocial": {
+   "headcount": {
+    "v": null,
+    "lo": 100,
+    "hi": 499,
+    "t": "100–499",
+    "d": "không rõ",
+    "src": "https://vietnamworks.com/nha-tuyen-dung/trusting-social-c276829",
+    "lab": "TD",
+    "note": "Quy mô theo VietnamWorks; Aniday ghi 25–99; công ty không công bố"
+   },
+   "founded_vn": {
+    "v": 2013,
+    "lo": null,
+    "hi": null,
+    "t": "2013",
+    "d": "2013",
+    "src": "https://trustingsocial.com/about-us",
+    "lab": "SL",
+    "note": "Suy từ '© 2013–2026 Trust IQ' trên website; chưa có xác nhận chính thức"
+   },
+   "customers_type": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "B2B: >130 tổ chức tài chính (ngân hàng, công ty tài chính), nhà mạng; cho vay số EVO Money cùng Mirae Asset",
+    "d": "07/2026",
+    "src": "https://fintechnews.sg/133903/vietnam/trusting-social-revenue/",
+    "lab": "BC",
+    "note": ""
+   },
+   "group_revenue": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Trust IQ (mẹ, Singapore): 23,1 triệu USD (2025, +9%); lỗ ròng 87,5 triệu USD",
+    "d": "2025",
+    "src": "https://fintechnews.sg/133903/vietnam/trusting-social-revenue/",
+    "lab": "BC",
+    "note": "2024: 21,2 tr USD, lãi 33,8 tr USD; 2023: 18,1 tr USD; lỗ 2025 chủ yếu do lỗ định giá nợ tài chính 77,6 tr USD"
+   },
+   "growth": {
+    "v": 9,
+    "lo": null,
+    "hi": null,
+    "t": "~9 (doanh thu 2025 so 2024, toàn tập đoàn)",
+    "d": "2025",
+    "src": "https://fintechnews.sg/133903/vietnam/trusting-social-revenue/",
+    "lab": "SL",
+    "note": "23,1/21,2 tr USD"
+   },
+   "investment": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "~44 triệu USD trước 2022 (Sequoia/Peak XV, BEENEXT, 500 Global, Tanglin); Series C 65 triệu USD (2022) từ Masan – đợt 1 của kế hoạch 105 triệu USD",
+    "d": "2022",
+    "src": "https://fintechnews.sg/133903/vietnam/trusting-social-revenue/",
+    "lab": "BC",
+    "note": ""
+   },
+   "valuation": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "~260–420 triệu USD (ngụ ý)",
+    "d": "2022",
+    "src": "https://fintechnews.sg/133903/vietnam/trusting-social-revenue/",
+    "lab": "SL",
+    "note": "Ngụ ý từ giao dịch Masan: 65 tr USD ↔ ~25% (VnEconomy) hoặc 105 tr USD ↔ 25%; công ty không công bố định giá"
+   },
+   "users": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": ">1.000 (người tiêu dùng được chấm điểm)",
+    "d": "2026",
+    "src": "https://trustingsocial.com/about-us",
+    "lab": "CT",
+    "note": "Tại VN, Ấn Độ, Indonesia, Philippines"
+   },
+   "market_share": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Masan (qua Sherpa) nắm ~25%; hoạt động 4 thị trường (VN, Ấn Độ, Indonesia, Philippines)",
+    "d": "2026",
+    "src": "https://trustingsocial.com/about-us",
+    "lab": "CT",
+    "note": ""
+   },
+   "ben_13th": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có",
+    "d": "không rõ",
+    "src": "https://vietnamworks.com/nha-tuyen-dung/trusting-social-c276829",
+    "lab": "TD",
+    "note": "Aniday cũng ghi có"
+   },
+   "ben_bonus": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Thưởng theo hiệu suất (không rõ số tháng)",
+    "d": "không rõ",
+    "src": "https://vietnamworks.com/nha-tuyen-dung/trusting-social-c276829",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_health": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có (chăm sóc sức khỏe toàn diện)",
+    "d": "không rõ",
+    "src": "https://vietnamworks.com/nha-tuyen-dung/trusting-social-c276829",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_family": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có (cho người phụ thuộc)",
+    "d": "không rõ",
+    "src": "https://vietnamworks.com/nha-tuyen-dung/trusting-social-c276829",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_si": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Có (đóng bảo hiểm trên lương đầy đủ)",
+    "d": "không rõ",
+    "src": "https://aniday.com/vi/company/trustingsocial-9248",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_hybrid": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Giờ làm linh hoạt",
+    "d": "không rõ",
+    "src": "https://vietnamworks.com/nha-tuyen-dung/trusting-social-c276829",
+    "lab": "TD",
+    "note": ""
+   },
+   "ben_other": {
+    "v": null,
+    "lo": null,
+    "hi": null,
+    "t": "Bữa trưa tại văn phòng, đồ ăn nhẹ, phụ cấp Grab, cấp laptop, xét lương hằng năm",
+    "d": "không rõ",
+    "src": "https://vietnamworks.com/nha-tuyen-dung/trusting-social-c276829",
+    "lab": "TD",
+    "note": "Laptop & xét lương theo Aniday"
+   }
   }
  },
  "market": {
@@ -13578,6 +16848,411 @@
    "name": "FPT AI",
    "reason": "Thương hiệu sản phẩm của FPT Smart Cloud (chủ sở hữu website), thuộc Tập đoàn FPT — không phải pháp nhân riêng",
    "src": "https://fpt.ai/"
+  },
+  {
+   "name": "Alibaba Cloud tại VN",
+   "reason": "Chưa thấy pháp nhân/văn phòng riêng của Alibaba Cloud tại VN; lưu trữ dữ liệu qua thuê chỗ của Viettel/VNPT, DC riêng mới là kế hoạch (5/2024). Lazada (Alibaba) đã có trong danh sách.",
+   "src": "https://kr-asia.com/alibaba-to-build-vietnam-data-center-to-follow-local-storage-law"
+  },
+  {
+   "name": "Tencent Cloud tại VN",
+   "reason": "Không tìm thấy pháp nhân/văn phòng tại VN; đợt mở rộng ĐNÁ 11/2025 không nhắc VN (văn phòng tại Malaysia, Singapore…).",
+   "src": "https://www.prnewswire.com/apac/news-releases/tencent-cloud-enhances-local-presence-in-southeast-asia-underpinned-by-global-ai-and-cloud-capabilities-302616501.html"
+  },
+  {
+   "name": "Salesforce tại VN",
+   "reason": "Có Country Director (Quý Nguyễn) và ra mắt Agentforce tiếng Việt (12/2025) nhưng chưa xác minh được pháp nhân/văn phòng tại VN; nên kiểm tra lại nếu cần.",
+   "src": "https://www.salesforce.com/ap/news/press-releases/2025/12/11/salesforce-ra-mat-agentforce-phien-ban-tieng-viet-mo-ra-ky-nguyen-moi-cho-cac-doanh-nghiep-ung-dung-tac-nhan-ai/"
+  },
+  {
+   "name": "Adobe tại VN",
+   "reason": "Không tìm thấy pháp nhân, văn phòng hay lãnh đạo quốc gia của Adobe tại VN (chỉ có danh bạ bên thứ ba).",
+   "src": "https://techbehemoths.com/companies/adobe-1/vietnam"
+  },
+  {
+   "name": "Xiaomi Vietnam",
+   "reason": "Chỉ phân phối: Digiworld là nhà phân phối độc quyền, DBG Technology lắp ráp; không thấy pháp nhân công nghệ/R&D của Xiaomi tại VN.",
+   "src": "https://vietnamnet.vn/en/xiaomi-partners-with-dgw-and-lazada-in-vietnam-E174808.html"
+  },
+  {
+   "name": "AMD tại VN",
+   "reason": "Chưa có pháp nhân/VPĐD hay R&D hoạt động; chỉ MoU với TP.HCM (06/2025) và kế hoạch R&D thí điểm tại SHTP (01–03/2026)",
+   "src": "https://technode.global/2026/03/20/vietnams-ho-chi-minh-city-to-facilitate-amd-to-invest-in-rd-center/"
+  },
+  {
+   "name": "Siemens EDA / Siemens Digital Industries Software Vietnam",
+   "reason": "Không thấy trung tâm R&D hay pháp nhân EDA riêng tại VN; chỉ hợp tác đào tạo với NIC và SHTP. Siemens tại VN (Công ty TNHH Siemens) là mảng công nghiệp/điện",
+   "src": "https://blogs.sw.siemens.com/academic/transforming-the-future-workforce-with-collaborations-in-vietnam/"
+  },
+  {
+   "name": "eInfochips (Arrow) Vietnam",
+   "reason": "Không thấy văn phòng kỹ thuật tại VN; các trung tâm của eInfochips ở Ấn Độ, Mỹ, Anh, Ai Cập, Đức; Arrow chỉ có VP bán hàng/phân phối TP.HCM",
+   "src": "https://einfochips.com/factsheets/"
+  },
+  {
+   "name": "FPT Semiconductor",
+   "reason": "Là pháp nhân riêng (CTCP Bán dẫn FPT, MST 0109927579, 03/2022) nhưng không có số liệu doanh thu/nhân sự riêng; thuộc Tập đoàn FPT (đã có)",
+   "src": "https://daibieunhandan.vn/nhan-don-hang-len-toi-70-trieu-chip-dien-tu-he-sinh-thai-ban-dan-cua-fpt-dang-co-nhung-gi-10382325.html"
+  },
+  {
+   "name": "Viettel Semiconductor",
+   "reason": "Đơn vị trong Tập đoàn Viettel (đã có); nhà máy chế tạo chip Hòa Lạc khởi công 16/01/2026, ~50 chuyên gia",
+   "src": "https://tapchicongthuong.vn/viettel-khoi-cong-xay-dung-nha-may-che-tao-chip-ban-dan-dau-tien-tai-viet-nam-406133.htm"
+  },
+  {
+   "name": "Foxconn",
+   "reason": "Sản xuất/lắp ráp điện tử, không thuộc phạm vi công ty công nghệ phần mềm/R&D",
+   "src": "https://www.vcci.com.vn/tin-tuc/foxconn-hana-micron-luxshare-ganh-kim-ngach-xuat-khau-cua-bac-giang"
+  },
+  {
+   "name": "Luxshare",
+   "reason": "Sản xuất/lắp ráp điện tử, không thuộc phạm vi",
+   "src": "https://www.vcci.com.vn/tin-tuc/foxconn-hana-micron-luxshare-ganh-kim-ngach-xuat-khau-cua-bac-giang"
+  },
+  {
+   "name": "Coherent",
+   "reason": "Sản xuất linh kiện quang/điện tử, không thuộc phạm vi (loại theo phân công, không tìm kiếm)",
+   "src": ""
+  },
+  {
+   "name": "GeoComply (GeoTech Hub Vietnam)",
+   "reason": "Quy mô VN 100–499 người (TopDev; Built In ghi 73); GeoComply là công ty phần mềm chống gian lận/định vị cỡ vừa (Vancouver), không phải tập đoàn công nghệ toàn cầu lớn; không thấy nguồn ≥500 người tại VN",
+   "src": "https://topdev.vn/companies/geocomply-geotech-hub-vietnam-92388"
+  },
+  {
+   "name": "Absolute Software Vietnam",
+   "reason": "Chỉ ~100 người tại TP.HCM (job board: 100–499); công ty phần mềm bảo mật cỡ vừa (Canada), chưa đạt tiêu chí lớn",
+   "src": "https://itviec.com/companies/absolute-software-vietnam-ltd"
+  },
+  {
+   "name": "Mynavi TechTus Vietnam",
+   "reason": "Tên mới của NAL Solutions (Đà Nẵng, 17/03/2025); chỉ 256 nhân viên (31/12/2024); outsourcing cho Nhật, không đạt ≥500",
+   "src": "https://www.mynavi.jp/eng/news/2025/04/post_48082.html"
+  },
+  {
+   "name": "Fossil Vietnam",
+   "reason": "Trung tâm R&D wearables (gốc Misfit, 2015) quy mô 201–500 người; Fossil Group không phải tập đoàn công nghệ; không có tin tuyển kỹ thuật hiện tại",
+   "src": "https://sites.google.com/fossil.com/fossil-vietnam/about-us"
+  },
+  {
+   "name": "Shinhan DS Vietnam",
+   "reason": "Công ty IT con của Shinhan DS (lập 2018) quy mô 25–99 / 100–499 người; không đạt ≥500",
+   "src": "https://topdev.vn/companies/shinhan-ds-vietnam-company-limited-83827"
+  },
+  {
+   "name": "Hyundai KEFICO Vietnam",
+   "reason": "Chủ yếu là nhà máy linh kiện ô tô tại Hải Dương (2009); trung tâm phần mềm Hà Nội chỉ mới lập 11/2024, chưa có số nhân sự, không đạt ≥500 nhân sự công nghệ",
+   "src": "https://vieclam.uet.vnu.edu.vn/en/basic-software-development-engineer-jxi5799351"
+  },
+  {
+   "name": "Trung tâm công nghệ ngân hàng nước ngoài (HSBC, Standard Chartered, ANZ, Shinhan Bank, Woori)",
+   "reason": "Không tìm thấy trung tâm công nghệ/GCC ≥500 người tại VN của các ngân hàng này (chỉ NAB – đã có); UOB chỉ xây trụ sở",
+   "src": "https://www.dealstreetasia.com/stories/vietnam-digest-uob-g-group-487487/"
+  },
+  {
+   "name": "Unilever / Nestlé / P&G tech hub",
+   "reason": "Không có trung tâm công nghệ/GBS tại VN; Unilever VN chỉ là kinh doanh & sản xuất (~1.400 người)",
+   "src": "https://www.unilever.com/news/news-search/2023/inside-our-markets-unilever-in-vietnam"
+  },
+  {
+   "name": "Positive Thinking Company Vietnam (nay là CBTW)",
+   "reason": "Đã hợp nhất thương hiệu thành CBTW; không xác minh được ≥500 nhân sự tại VN (cả APAC chỉ 670+ người, 10 văn phòng); nhóm ~3.000 người, không phải tập đoàn công nghệ toàn cầu lớn",
+   "src": "https://www.vietnamworks.com/jobs-in-positive-thinking-company-b-o-t-e6374345-en"
+  },
+  {
+   "name": "CO-WELL Asia",
+   "reason": "Gần 400 kỹ sư (ITviec 301–500), dưới ngưỡng 500; công ty con của CO-WELL Nhật, không phải tập đoàn toàn cầu",
+   "src": "https://itviec.com/nha-tuyen-dung/co-well-asia"
+  },
+  {
+   "name": "Infosys / TCS / Wipro tại VN",
+   "reason": "Không tìm thấy pháp nhân hay trung tâm giao hàng xác thực tại VN; The Register (12/2020) ghi cả ba chưa có mặt; chỉ một trang tổng hợp không kiểm chứng liệt kê",
+   "src": "https://www.theregister.com/2020/12/14/new_tshirt_slogan_my_job/"
+  },
+  {
+   "name": "Cognizant tại VN",
+   "reason": "Không tìm thấy hiện diện xác thực (chỉ một trang tổng hợp không kiểm chứng nhắc tên)",
+   "src": "https://techvendorindex.pages.dev/regions/vietnam/"
+  },
+  {
+   "name": "Tech Mahindra Vietnam",
+   "reason": "Chỉ mở VP bán hàng Hà Nội 03/2015, mục tiêu ~100 người; không thấy thông tin hoạt động hiện tại",
+   "src": "https://vir.com.vn/tech-mahindra-takes-stronger-strides-into-vietnam-33694.html"
+  },
+  {
+   "name": "Persol / Pasona Tech Vietnam",
+   "reason": "Các pháp nhân Persol tại VN nhỏ (Persol Cross Technology VN 76–100 người; Persol Process & Technology VN lập 10/2013; Persol Career Tech Studio); Persol là tập đoàn nhân sự; không thấy pháp nhân 'Pasona Tech Vietnam' đạt quy mô",
+   "src": "https://clutch.co/profile/persol-cross-technology-vietnam"
+  },
+  {
+   "name": "LogiGear Vietnam",
+   "reason": "Dưới ngưỡng ~500: ITviec ghi quy mô 301–500, TopCV 100–499; Revelio ước ~759 cho toàn cầu (2025)",
+   "src": "https://itviec.com/companies/logigear-vietnam"
+  },
+  {
+   "name": "DEK Technologies",
+   "reason": "Đã được Endava mua (05–06/2023); đã thêm dưới tên 'Endava Vietnam (ex-DEK Technologies)'",
+   "src": "https://www.endava.com/who-we-are/newsroom/endava-continues-asia-pacific-expansion-announcing-the-acquisition-of-dek"
+  },
+  {
+   "name": "NAL Solutions",
+   "reason": "Dưới ngưỡng: công ty ghi '200 engineers' (Hà Nội, Đà Nẵng, Tokyo)",
+   "src": "https://nal.vn/en/"
+  },
+  {
+   "name": "MOR Software",
+   "reason": "Dưới ngưỡng: DesignRush ghi 250–499 nhân viên; công ty không công bố số",
+   "src": "https://www.designrush.com/agency/profile/mor-software"
+  },
+  {
+   "name": "Haposoft",
+   "reason": "Dưới ngưỡng: công ty ghi '200+' kỹ sư",
+   "src": "https://haposoft.com/"
+  },
+  {
+   "name": "LARION",
+   "reason": "Dưới ngưỡng: công ty ghi 216 tech talents (thành viên ITD Group)",
+   "src": "https://larion.com/"
+  },
+  {
+   "name": "Tinh Vân",
+   "reason": "Dưới ngưỡng: công ty ghi 400+ nhân sự chuyên môn toàn tập đoàn",
+   "src": "https://www.tinhvan.com/"
+  },
+  {
+   "name": "Paraline Software",
+   "reason": "Dưới ngưỡng: ITviec ghi quy mô 151–300",
+   "src": "https://itviec.com/companies/paraline"
+  },
+  {
+   "name": "Orient Software",
+   "reason": "Dưới ngưỡng: công ty ghi '400+ certified engineers'",
+   "src": "https://www.orientsoftware.com/"
+  },
+  {
+   "name": "Vinova",
+   "reason": "Dưới ngưỡng: '300+ global talents' (trụ sở Singapore, văn phòng TP.HCM, Hà Nội, Đà Nẵng)",
+   "src": "https://www.vinova.sg/about-us/"
+  },
+  {
+   "name": "Vitalify Asia",
+   "reason": "Dưới ngưỡng: công ty ghi '150+ employees'",
+   "src": "https://vitalify.asia/"
+  },
+  {
+   "name": "FabbI",
+   "reason": "Dưới ngưỡng: công ty ghi '300+' nhân sự",
+   "src": "https://fabbiholdings.com/vi"
+  },
+  {
+   "name": "Hachinet",
+   "reason": "Dưới ngưỡng: ~200 người tại 4 quốc gia",
+   "src": "https://hachinet.com/"
+  },
+  {
+   "name": "Sioux High Tech Software (Sioux Asia)",
+   "reason": "Không xác minh đạt ngưỡng tại VN: 1.200+ kỹ sư là toàn tập đoàn (20 văn phòng Âu–Á); TopDev ghi 25–99 cho pháp nhân Đà Nẵng",
+   "src": "https://jobs.sioux.asia/"
+  },
+  {
+   "name": "Hanel",
+   "reason": "Không xác minh được quy mô mảng CNTT (doanh thu/nhân sự); doanh thu lớn chủ yếu từ liên doanh Sumi-Hanel (dây điện ô tô, 12.188 tỷ 2025) không phải CNTT. Có Top 10 Công ty công nghệ uy tín 2025 (Vietnam Report).",
+   "src": "https://daibieunhandan.vn/print/10382176.html"
+  },
+  {
+   "name": "Tiên Phát (TPCOMS – CTCP Công nghệ Tiên Phát)",
+   "reason": "Nhà cung cấp viễn thông–CNTT (cloud, DC) lập 2012, quy mô ~200 chuyên gia; không thấy doanh thu/định giá đạt ngưỡng.",
+   "src": "https://tpcoms.vn/"
+  },
+  {
+   "name": "CTCP Công nghệ và Truyền thông Việt Nam (VNTT, UPCoM: TTN)",
+   "reason": "Dưới ngưỡng: doanh thu thuần 2024 ~360,8 tỷ đồng, 291 lao động (BCTN 2024); công ty con Becamex IDC.",
+   "src": "https://static2.vietstock.vn/vietstock/2025/4/15/2_ttn_2025_4_15_aee9050_vi_baocaothuongnien_2024.pdf"
+  },
+  {
+   "name": "FSI (CTCP Đầu tư Thương mại và Phát triển Công nghệ FSI)",
+   "reason": "Công ty số hóa dữ liệu/BPO quy mô vừa; không tìm thấy doanh thu, nhân sự hay định giá đạt ngưỡng.",
+   "src": "https://vietnamfinance.vn/fsi-thuc-day-ung-dung-ai-trong-hoat-dong-tai-chinh-viet-voi-giai-phap-xu-ly-du-lieu-lon-d109681.html"
+  },
+  {
+   "name": "Cốc Cốc",
+   "reason": "Dưới ngưỡng dù ~30,6 triệu người dùng: doanh thu ~200 tỷ (2017: 211,6 tỷ), lỗ 2018–2019, vốn chủ âm 62 tỷ (2019); quy mô 100–499 người (CareerViet); vốn gọi 14 triệu USD (Burda 2015).",
+   "src": "https://viettimes.vn/lien-tuc-thua-lo-coc-coc-am-sau-von-chu-so-huu-492742.html"
+  },
+  {
+   "name": "TopCV",
+   "reason": "Không đủ bằng chứng đạt ngưỡng: tổng vốn gọi 12,43 triệu USD (Series B 08/2023), định giá không công bố; không có số doanh thu/nhân sự công khai.",
+   "src": "https://www.caplight.com/company/topcv"
+  },
+  {
+   "name": "Base.vn",
+   "reason": "Quy mô nhỏ (doanh thu ~9,7 triệu USD 2021 theo Getlatka, vốn gọi ~1,7 triệu USD) và FPT Software nắm đa số từ 2021 → thuộc hệ FPT đã có trong danh sách.",
+   "src": "https://vneconomy.vn/vi-sao-base-ve-chung-nha-voi-fpt-khi-dang-duoc-cac-quy-dau-tu-san.htm"
+  },
+  {
+   "name": "Ahamove",
+   "reason": "Cùng chủ quản Scommerce với GHN (đã thêm); không có số doanh thu/định giá riêng đạt ngưỡng (từng ~40% thị phần giao hàng nội thành).",
+   "src": "https://theleader.vn/giao-hang-nang-dua-25-xe-tai-dien-vao-khai-thac-huong-toi-hon-800-xe-vao-nam-2029-d47758.html"
+  },
+  {
+   "name": "Viettel Post / VNPost",
+   "reason": "Doanh nghiệp bưu chính – logistics (Viettel Post doanh thu hợp nhất 2025 20.684 tỷ), không phải công ty công nghệ; Viettel Post là công ty con Viettel (đã có).",
+   "src": "https://diendandoanhnghiep.vn/print/10177719.html"
+  },
+  {
+   "name": "Digiworld / Synnex FPT",
+   "reason": "Nhà phân phối thiết bị ICT (Digiworld mục tiêu 2025 25.450 tỷ; Synnex FPT là liên kết FPT–Synnex), không phải công ty phát triển công nghệ.",
+   "src": "https://www.vcci.com.vn/tin-tuc/doanh-nghiep-ban-le-ict-dua-ke-hoach-lon"
+  },
+  {
+   "name": "Katalon",
+   "reason": "Gốc Việt (tách từ KMS), trụ sở Atlanta; chỉ >300–350 nhân sự toàn cầu (2025) <500; Series A 27 triệu USD (2021), không công bố doanh thu/định giá (chỉ có tăng trưởng 361%/3 năm – Deloitte Fast 500)",
+   "src": "https://bizhub.vietnamnews.vn/viet-nam-grown-katalon-unveils-ai-testing-solutions-on-global-stage-post384856.html"
+  },
+  {
+   "name": "ELSA",
+   "reason": "~150–240 nhân sự toàn cầu (Dealroom ước 240, 2025); tổng vốn ~48 triệu USD (Series C 23 triệu USD 09/2023), không công bố định giá/doanh thu đạt ngưỡng",
+   "src": "https://vneconomy.vn/techconnect//language-learning-app-elsa-raises-23mln-in-series-c-round.htm"
+  },
+  {
+   "name": "Got It",
+   "reason": "Quy mô nhỏ (ITviec: 51–150 nhân viên, pháp nhân Mỹ); website got-it.ai chuyển hướng sang photostudy.co; không có số doanh thu/định giá",
+   "src": "https://itviec.com/nha-tuyen-dung/got-it-inc"
+  },
+  {
+   "name": "Holistics",
+   "reason": "Startup BI (Singapore & Sài Gòn), ~350+ khách hàng; quy mô nhỏ, không công bố gọi vốn/định giá đạt ngưỡng",
+   "src": "https://careers.holistics.io/"
+  },
+  {
+   "name": "Cinnamon AI",
+   "reason": "Đội R&D VN nhỏ (60 kỹ sư năm 2019; tin tuyển dụng ghi 25–100 hoặc 100–200 người); Series B 15 triệu USD (2019), không đạt ngưỡng",
+   "src": "https://hanoitimes.vn/tokyo-and-vietnam-based-ai-startup-cinnamon-raises-us15-million-in-funding-1719.html"
+  },
+  {
+   "name": "VinBigData",
+   "reason": "Đã bị sáp nhập vào CTCP Giải pháp CNTT VinIT theo NQ 25/2025/NQ-HĐQT-VINGROUP (09/2025); VĐL ~535 tỷ (03/2024)",
+   "src": "https://vneconomy.vn/sap-nhap-vinbigdata-vao-vin-it.htm"
+  },
+  {
+   "name": "Kyber Network",
+   "reason": "Sau vụ hack KyberSwap Elastic (11/2023) cắt 50% nhân sự, dừng KyberAI; quy mô nhỏ, không có doanh thu/định giá công ty đạt ngưỡng",
+   "src": "https://cointelegraph.com/news/kyber-network-cuts-workforce-50-percent-following-november-exploit"
+  },
+  {
+   "name": "Coin98 (Ninety Eight)",
+   "reason": "Gọi vốn tổng ~16,5 triệu USD; cắt 20% nhân sự 03/2025; token C98 giảm ~98,8% từ đỉnh; không có định giá/doanh thu đạt ngưỡng",
+   "src": "https://doanhnhan.baophapluat.vn/du-an-blockchain-nhan-duoc-nhieu-su-quan-tam-tai-viet-nam-ninetyeight-cho-sa-thai-20-nhan-su-trong-dot-tinh-gon-quy-mo-lon-81158.html"
+  },
+  {
+   "name": "Ancient8",
+   "reason": "Tổng vốn ~10 triệu USD (vòng 6 triệu USD 2022), không công bố định giá; quy mô nhỏ",
+   "src": "https://www.theblock.co/news/web3/2022-06-09-vietnamese-gamefi-startup-ancient8-fundraise-150990"
+  },
+  {
+   "name": "Funtap",
+   "reason": "Nhà phát hành game (Hà Nội, 2015); nhân sự ~300–500 (tin tuyển dụng; có nguồn ghi giảm từ 660 xuống ~330); không thấy công bố doanh thu ≥1.000 tỷ; Series A chỉ vài triệu USD",
+   "src": "https://jobsgo.vn/brand/cong-ty-co-phan-funtap-45978494.html"
+  },
+  {
+   "name": "SohaGame",
+   "reason": "Vận hành bởi Công ty TNHH Soha (tòa Center Building, Hapulico – trụ sở VCCorp), thuộc hệ sinh thái VCCorp đã có trong danh sách",
+   "src": "https://sohagame.vn/"
+  },
+  {
+   "name": "Wolffun Game (Topebox)",
+   "reason": "Studio PvP (Thetan Arena), VietnamWorks ghi 25–99 nhân sự; không có doanh thu/định giá đạt ngưỡng",
+   "src": "https://www.vietnamworks.com/jobs-at-wolffun-game-e5363751-en"
+  },
+  {
+   "name": "Sipher (Ather Labs)",
+   "reason": "Studio blockchain game TP.HCM, seed 6,8 triệu USD (2021), Sipher Odyssey vẫn open alpha (2025); quy mô nhỏ",
+   "src": "https://e27.co/sipher-closes-us6-8m-seed-round-to-develop-metaverse-game-world-of-sipheria-20211026/"
+  },
+  {
+   "name": "MindX",
+   "reason": "Edtech dạy lập trình, Series B 15 triệu USD, 32 cơ sở; không thấy doanh thu/định giá đạt ngưỡng",
+   "src": "https://theleader.vn/startup-giao-duc-mindx-nhan-von-15-trieu-usd-vong-series-b-d9319.html"
+  },
+  {
+   "name": "Teky",
+   "reason": "Edtech STEAM, Series A 6 triệu USD (2023), ~50.000 học viên/16 trung tâm; quy mô nhỏ",
+   "src": "https://vneconomy.vn/edtech-teky-nhan-them-6-trieu-usd-series-a-tu-sweef-capital-va-strategic-year-holdings.htm"
+  },
+  {
+   "name": "GFT Technologies Vietnam",
+   "reason": "Quy mô VN chỉ ~150 người (tin tuyển dụng; GFT APAC ~200); tập đoàn mẹ cỡ vừa (~870 triệu EUR, ~11.500 người) – không rõ ràng là 'tập đoàn công nghệ toàn cầu lớn'",
+   "src": "https://jobs.gft.com/Vietnam/go/vietnam/4916301/?q="
+  },
+  {
+   "name": "Zühlke Vietnam",
+   "reason": "Không công bố số nhân sự VN (1 văn phòng TP.HCM từ 2021); tập đoàn mẹ nhỏ (~246 triệu CHF, ~1.900 người, 2023) – khó đạt (a)/(b)",
+   "src": "https://de.wikipedia.org/wiki/Zühlke_Group"
+  },
+  {
+   "name": "GMO-Z.com RUNSYSTEM",
+   "reason": "Quy mô tự khai 200–500 người, doanh thu ước ~15,5 triệu USD (ZoomInfo) – dưới ngưỡng (b)/(c); chỉ đạt nếu tính là công ty con GMO Internet Group",
+   "src": "https://jobsgo.vn/tuyen-dung/cong-ty-co-phan-gmo-zcom-runsystem-36391720.html"
+  },
+  {
+   "name": "ELCA Vietnam",
+   "reason": "Dưới ngưỡng: ước 301–500 nhân sự tại VN; công ty Thụy Sĩ quy mô vừa, không phải tập đoàn toàn cầu lớn",
+   "src": "https://itviec.com/nha-tuyen-dung/elca"
+  },
+  {
+   "name": "Faraday Technology Vietnam",
+   "reason": "Dưới ngưỡng: 301–500 nhân sự (ITviec); công ty thiết kế ASIC Đài Loan quy mô vừa",
+   "src": "https://itviec.com/companies/faraday-technology-vietnam"
+  },
+  {
+   "name": "BRAVO (Phần mềm ERP)",
+   "reason": "Chưa đạt ngưỡng: ~600 nhân sự chỉ là mục tiêu cuối 2026, không phải số thực tế; không thấy doanh thu ≥1.000 tỷ",
+   "src": "https://www.bravo.com.vn/gioi-thieu/"
+  },
+  {
+   "name": "Giao Hàng Nhanh (GHN)",
+   "reason": "Doanh nghiệp giao vận (22.000 nhân sự vận hành, không phải nhân sự công nghệ) — cùng cách xử lý với Viettel Post/VNPost",
+   "src": "https://diendandoanhnghiep.vn/ghn-tang-toc-voi-chien-luoc-ai-10182735.html"
+  },
+  {
+   "name": "VinIT (Vingroup)",
+   "reason": "Đơn vị CNTT nội bộ Vingroup, đã nhận sáp nhập VinBigData (NQ 25/2025); không công bố nhân sự/doanh thu riêng",
+   "src": "https://vneconomy.vn/sap-nhap-vinbigdata-vao-vin-it.htm"
+  },
+  {
+   "name": "Newwave Solutions",
+   "reason": "Dưới ngưỡng: ~300+ nhân sự, mục tiêu 2026 là 350 người, doanh thu kế hoạch 140 tỷ",
+   "src": "https://newwavesolution.com/?p=31672"
+  },
+  {
+   "name": "Alchip Technologies Vietnam",
+   "reason": "Trung tâm thiết kế Đà Nẵng/Hà Nội mới mở 6/2025, chưa công bố quy mô",
+   "src": "https://www.globenewswire.com/news-release/2025/06/09/3095630/0/en/Alchip-Technologies-Broadens-Global-Design-Capabilities.html"
+  },
+  {
+   "name": "GUC (Global Unichip) Vietnam",
+   "reason": "Chỉ thấy tin tuyển kỹ sư tại VN, chưa có số nhân sự/pháp nhân xác minh",
+   "src": "https://kr-asia.com/vietnam-turns-chip-sector-magnet-with-affordable-quality-talent-pool"
+  },
+  {
+   "name": "ADTechnology Vietnam",
+   "reason": "2 trung tâm R&D tại TP.HCM, chưa có số nhân sự xác minh",
+   "src": "https://kr-asia.com/vietnam-turns-chip-sector-magnet-with-affordable-quality-talent-pool"
+  },
+  {
+   "name": "Giao Hàng Tiết Kiệm (GHTK) / Scommerce",
+   "reason": "Doanh nghiệp giao vận, không phải công ty công nghệ (cùng cách xử lý với GHN, Viettel Post)",
+   "src": "https://viettimes.vn/giao-hang-tiet-kiem-cong-ty-muon-ipo-voi-dinh-gia-ty-usd-kinh-doanh-ra-sao-post157418.html"
+  },
+  {
+   "name": "VETC",
+   "reason": "Dịch vụ thu phí tự động, không thuộc phạm vi công ty công nghệ; chưa có số liệu đạt ngưỡng",
+   "src": ""
+  },
+  {
+   "name": "iKame / ABI Games / Falcon Game Studio",
+   "reason": "Studio game di động có lượt tải lớn nhưng chưa có số nhân sự/doanh thu xác minh đạt ngưỡng (ABI 51–200 người theo ZoomInfo)",
+   "src": "https://naavik.co/digest/vietnams-mobile-dev-opportunity/"
   }
  ]
 }
